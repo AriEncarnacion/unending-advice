@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T23:44:27.149Z",
-  "count": 9,
+  "generated_at": "2026-12-26T08:48:46.809Z",
+  "count": 10,
   "categories": [
     "ui-craft",
     "design-systems",
@@ -145,6 +145,31 @@
         "plan-files"
       ],
       "path": "design-systems/serval-design-system-foundations.md"
+    },
+    {
+      "id": "boris-cherny-how-i-use-claude-code",
+      "title": "Boris Cherny: How I Use Claude Code Today (12-Part Thread)",
+      "category": "hooks-and-skills",
+      "tags": [
+        "claude-code",
+        "agent-workflows",
+        "routines",
+        "verification",
+        "mcp",
+        "code-review",
+        "design-principles"
+      ],
+      "author": "Boris Cherny (@bcherny)",
+      "source_url": "https://x.com/bcherny/status/2135821781680509089",
+      "date_saved": "2026-12-26",
+      "summary": "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files",
+        "code"
+      ],
+      "path": "hooks-and-skills/boris-cherny-how-i-use-claude-code.md"
     },
     {
       "id": "emil-kowalski-composable-ui-skills",
