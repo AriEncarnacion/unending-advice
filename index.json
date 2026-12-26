@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T23:44:27.149Z",
-  "count": 9,
+  "generated_at": "2026-12-26T19:57:05.655Z",
+  "count": 10,
   "categories": [
     "ui-craft",
     "design-systems",
@@ -168,6 +168,32 @@
         "plan-files"
       ],
       "path": "hooks-and-skills/emil-kowalski-composable-ui-skills.md"
+    },
+    {
+      "id": "theo-claude-codebase-prompts",
+      "title": "Theo: Claude Prompts for Codebase Improvements (10 Prompts)",
+      "category": "hooks-and-skills",
+      "tags": [
+        "claude-code",
+        "prompts",
+        "codebase-improvements",
+        "performance",
+        "ci",
+        "evals",
+        "slop",
+        "agent-history"
+      ],
+      "author": "Theo (@theo)",
+      "source_url": "https://x.com/theo/status/2136193752117252340",
+      "date_saved": "2026-12-26",
+      "summary": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files",
+        "code"
+      ],
+      "path": "hooks-and-skills/theo-claude-codebase-prompts.md"
     },
     {
       "id": "production-evals-and-infra",
