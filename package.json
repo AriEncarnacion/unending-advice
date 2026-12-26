@@ -1,0 +1,11 @@
+{
+  "name": "unending-advice",
+  "private": true,
+  "type": "module",
+  "description": "Personal knowledge repository of UI craft, design systems, agent skills, evals, and legal-tech patterns.",
+  "scripts": {
+    "index": "node scripts/kb.mjs build",
+    "build": "node scripts/kb.mjs build",
+    "search": "node scripts/kb.mjs search"
+  }
+}

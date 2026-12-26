@@ -1,0 +1,220 @@
+{
+  "generated_at": "2026-12-25T23:44:27.149Z",
+  "count": 9,
+  "categories": [
+    "ui-craft",
+    "design-systems",
+    "hooks-and-skills",
+    "agent-evals",
+    "legal-tech"
+  ],
+  "entries": [
+    {
+      "id": "diegohaz-pure-css-rolling-numbers",
+      "title": "Pure CSS rolling number counter",
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "counters",
+        "property",
+        "animation",
+        "accessibility",
+        "math"
+      ],
+      "author": "@diegohaz",
+      "source_url": "https://x.com/diegohaz/status/2131907109495201991",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "path": "ui-craft/diegohaz-pure-css-rolling-numbers.md"
+    },
+    {
+      "id": "diegohaz-pure-css-squircles",
+      "title": "Pure CSS squircles with compensated border-radius",
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "squircles",
+        "corner-shape",
+        "superellipse",
+        "border-radius"
+      ],
+      "author": "@diegohaz",
+      "source_url": "https://x.com/diegohaz/status/2136072237145104403",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "path": "ui-craft/diegohaz-pure-css-squircles.md"
+    },
+    {
+      "id": "diegohaz-css-toolbar-separators",
+      "title": "Pure CSS toolbar separators with flex gap rules",
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "flexbox",
+        "toolbar",
+        "column-rule",
+        "row-rule",
+        "wrap"
+      ],
+      "author": "@diegohaz",
+      "source_url": "https://x.com/diegohaz/status/2131118228088975810",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "path": "ui-craft/diegohaz-css-toolbar-separators.md"
+    },
+    {
+      "id": "diegohaz-oklch-tactile-buttons",
+      "title": "Single-token OKLCH tactile CSS buttons",
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "buttons",
+        "oklch",
+        "relative-colors",
+        "tactile",
+        "shadows"
+      ],
+      "author": "@diegohaz",
+      "source_url": "https://x.com/diegohaz/status/2133743339505651786",
+      "date_saved": "2026-12-25",
+      "summary": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "path": "ui-craft/diegohaz-oklch-tactile-buttons.md"
+    },
+    {
+      "id": "agent-native-ds-compliance-blueprint",
+      "title": "Agent-native design system compliance blueprint",
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "agents",
+        "mcp",
+        "lint",
+        "hooks",
+        "ci"
+      ],
+      "author": "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)",
+      "source_url": "https://designsystem.ny.gov/about/updates/nysds-mcp-server/",
+      "date_saved": "2026-12-25",
+      "summary": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "path": "design-systems/agent-native-ds-compliance-blueprint.md"
+    },
+    {
+      "id": "serval-design-system-foundations",
+      "title": "Serval design system foundations for coding agents",
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "tokens",
+        "surfaces",
+        "oklch",
+        "agents",
+        "skills"
+      ],
+      "author": "Pablo Gupta (@semantic_mess, Serval)",
+      "source_url": "https://www.serval.com/blog/design-system-foundations",
+      "date_saved": "2026-12-25",
+      "summary": "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "path": "design-systems/serval-design-system-foundations.md"
+    },
+    {
+      "id": "emil-kowalski-composable-ui-skills",
+      "title": "Composable UI skills, doctor audits, and disposable tools",
+      "category": "hooks-and-skills",
+      "tags": [
+        "skills",
+        "prompts",
+        "ui",
+        "agents",
+        "doctor",
+        "tools"
+      ],
+      "author": "Emil Kowalski (@emilkowalski)",
+      "source_url": "https://aiforui.dev/",
+      "date_saved": "2026-12-25",
+      "summary": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "path": "hooks-and-skills/emil-kowalski-composable-ui-skills.md"
+    },
+    {
+      "id": "production-evals-and-infra",
+      "title": "Production agent evals and infrastructure",
+      "category": "agent-evals",
+      "tags": [
+        "evals",
+        "agents",
+        "pass-k",
+        "sandboxes",
+        "playwright",
+        "graders"
+      ],
+      "author": "Synthesis (Anthropic, Legora/Modal, OpenAI)",
+      "source_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "date_saved": "2026-12-25",
+      "summary": "Production agent eval patterns: outcome grading over transcripts, pass^k consistency tracking, thousand-scale full-app sandboxed evals, and separated Playwright graders.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "path": "agent-evals/production-evals-and-infra.md"
+    },
+    {
+      "id": "production-agent-patterns",
+      "title": "Production legal agent verification and eval patterns",
+      "category": "legal-tech",
+      "tags": [
+        "legal",
+        "agents",
+        "citations",
+        "evals",
+        "verification",
+        "research"
+      ],
+      "author": "Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)",
+      "source_url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+      "date_saved": "2026-12-25",
+      "summary": "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "path": "legal-tech/production-agent-patterns.md"
+    }
+  ]
+}
