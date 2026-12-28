@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T00:25:10.548Z",
+  "generated_at": "2026-12-28T09:16:52.765Z",
   "kind": "collected",
-  "count": 11,
+  "count": 12,
   "categories": [
     "ui-craft",
     "design-systems",
@@ -202,6 +202,29 @@
         "plan-files"
       ],
       "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md"
+    },
+    {
+      "entry_kind": "collected",
+      "id": "thariq-taste-decisions-prompt",
+      "title": "Thariq: Prompt to surface unstated taste and design decisions",
+      "category": "hooks-and-skills",
+      "tags": [
+        "prompts",
+        "taste",
+        "design-decisions",
+        "slop",
+        "prompt-hygiene"
+      ],
+      "author": "Thariq (@trq212)",
+      "source_url": "https://x.com/trq212/status/2136923689232855137",
+      "date_saved": "2026-12-28",
+      "summary": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each.",
+      "apply_to": [
+        "skills",
+        "plan-files",
+        "code"
+      ],
+      "path": "collected/hooks-and-skills/thariq-taste-decisions-prompt.md"
     },
     {
       "entry_kind": "collected",
