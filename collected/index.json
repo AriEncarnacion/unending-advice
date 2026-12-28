@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:16:52.765Z",
+  "generated_at": "2026-12-28T14:37:01.499Z",
   "kind": "collected",
   "count": 12,
   "categories": [
@@ -177,6 +177,18 @@
         "plan-files",
         "code"
       ],
+      "version": "2",
+      "updated": "2026-12-28",
+      "revisions": [
+        {
+          "version": "2",
+          "date": "2026-12-28",
+          "type": "update",
+          "cause": "https://x.com/bcherny/status/2136639215517786301",
+          "change": "Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases.",
+          "why": "Inference: Boris frames 1b as another version of a big ask (keep every check green and report only when a person is needed), so the reasoning looks like tip 12's: give Claude a large, ongoing outcome instead of a single fix. Past bugs are a concrete record of what the checks missed, and simple type and lint checks are less likely to break as the code changes. Boris does not state this reasoning himself."
+        }
+      ],
       "path": "collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md"
     },
     {
@@ -201,6 +213,18 @@
         "hooks",
         "plan-files"
       ],
+      "version": "2",
+      "updated": "2026-12-28",
+      "revisions": [
+        {
+          "version": "2",
+          "date": "2026-12-28",
+          "type": "update",
+          "cause": "https://github.com/emilkowalski/skills/pull/78",
+          "change": "Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.",
+          "why": "Stated by Emil in PR #78: several animation skills answered the same request, so the agent had to guess which one to load. Narrow skills still help, but skills that overlap on the same request get merged and split by mode instead."
+        }
+      ],
       "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md"
     },
     {
@@ -223,6 +247,23 @@
         "skills",
         "plan-files",
         "code"
+      ],
+      "version": "2",
+      "updated": "2026-12-28",
+      "sources": [
+        "https://x.com/trq212/status/2136923689232855137",
+        "https://x.com/trq212/status/2136923893533376975",
+        "https://x.com/trq212/status/2137014544056676410"
+      ],
+      "revisions": [
+        {
+          "version": "2",
+          "date": "2026-12-28",
+          "type": "update",
+          "cause": "https://x.com/trq212/status/2136923893533376975",
+          "change": "Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness.",
+          "why": "Inference: in his example, Thariq's log adds a Why column that the prompt itself does not ask for, which suggests the reasoning behind each decision is part of what makes the list useful to review. Thariq does not say this outright."
+        }
       ],
       "path": "collected/hooks-and-skills/thariq-taste-decisions-prompt.md"
     },
