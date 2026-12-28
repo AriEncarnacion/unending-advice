@@ -1,5 +1,6 @@
 {
-  "generated_at": "2026-12-26T22:46:50.230Z",
+  "generated_at": "2026-12-28T00:25:10.548Z",
+  "kind": "collected",
   "count": 11,
   "categories": [
     "ui-craft",
@@ -10,6 +11,7 @@
   ],
   "entries": [
     {
+      "entry_kind": "collected",
       "id": "diegohaz-pure-css-rolling-numbers",
       "title": "Pure CSS rolling number counter",
       "category": "ui-craft",
@@ -29,9 +31,10 @@
         "code",
         "skills"
       ],
-      "path": "ui-craft/diegohaz-pure-css-rolling-numbers.md"
+      "path": "collected/ui-craft/diegohaz-pure-css-rolling-numbers.md"
     },
     {
+      "entry_kind": "collected",
       "id": "diegohaz-pure-css-squircles",
       "title": "Pure CSS squircles with compensated border-radius",
       "category": "ui-craft",
@@ -51,9 +54,10 @@
         "skills",
         "plan-files"
       ],
-      "path": "ui-craft/diegohaz-pure-css-squircles.md"
+      "path": "collected/ui-craft/diegohaz-pure-css-squircles.md"
     },
     {
+      "entry_kind": "collected",
       "id": "diegohaz-css-toolbar-separators",
       "title": "Pure CSS toolbar separators with flex gap rules",
       "category": "ui-craft",
@@ -73,9 +77,10 @@
         "code",
         "skills"
       ],
-      "path": "ui-craft/diegohaz-css-toolbar-separators.md"
+      "path": "collected/ui-craft/diegohaz-css-toolbar-separators.md"
     },
     {
+      "entry_kind": "collected",
       "id": "diegohaz-oklch-tactile-buttons",
       "title": "Single-token OKLCH tactile CSS buttons",
       "category": "ui-craft",
@@ -96,9 +101,10 @@
         "skills",
         "plan-files"
       ],
-      "path": "ui-craft/diegohaz-oklch-tactile-buttons.md"
+      "path": "collected/ui-craft/diegohaz-oklch-tactile-buttons.md"
     },
     {
+      "entry_kind": "collected",
       "id": "agent-native-ds-compliance-blueprint",
       "title": "Agent-native design system compliance blueprint",
       "category": "design-systems",
@@ -120,9 +126,10 @@
         "hooks",
         "plan-files"
       ],
-      "path": "design-systems/agent-native-ds-compliance-blueprint.md"
+      "path": "collected/design-systems/agent-native-ds-compliance-blueprint.md"
     },
     {
+      "entry_kind": "collected",
       "id": "serval-design-system-foundations",
       "title": "Serval design system foundations for coding agents",
       "category": "design-systems",
@@ -144,9 +151,10 @@
         "hooks",
         "plan-files"
       ],
-      "path": "design-systems/serval-design-system-foundations.md"
+      "path": "collected/design-systems/serval-design-system-foundations.md"
     },
     {
+      "entry_kind": "collected",
       "id": "boris-cherny-how-i-use-claude-code",
       "title": "Boris Cherny: How I Use Claude Code Today (12-Part Thread)",
       "category": "hooks-and-skills",
@@ -169,9 +177,10 @@
         "plan-files",
         "code"
       ],
-      "path": "hooks-and-skills/boris-cherny-how-i-use-claude-code.md"
+      "path": "collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md"
     },
     {
+      "entry_kind": "collected",
       "id": "emil-kowalski-composable-ui-skills",
       "title": "Composable UI skills, doctor audits, and disposable tools",
       "category": "hooks-and-skills",
@@ -192,9 +201,10 @@
         "hooks",
         "plan-files"
       ],
-      "path": "hooks-and-skills/emil-kowalski-composable-ui-skills.md"
+      "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md"
     },
     {
+      "entry_kind": "collected",
       "id": "theo-claude-codebase-prompts",
       "title": "Theo: Claude Prompts for Codebase Improvements (10 Prompts)",
       "category": "hooks-and-skills",
@@ -218,9 +228,10 @@
         "plan-files",
         "code"
       ],
-      "path": "hooks-and-skills/theo-claude-codebase-prompts.md"
+      "path": "collected/hooks-and-skills/theo-claude-codebase-prompts.md"
     },
     {
+      "entry_kind": "collected",
       "id": "production-evals-and-infra",
       "title": "Production agent evals and infrastructure",
       "category": "agent-evals",
@@ -242,9 +253,10 @@
         "hooks",
         "plan-files"
       ],
-      "path": "agent-evals/production-evals-and-infra.md"
+      "path": "collected/agent-evals/production-evals-and-infra.md"
     },
     {
+      "entry_kind": "collected",
       "id": "production-agent-patterns",
       "title": "Production legal agent verification and eval patterns",
       "category": "legal-tech",
@@ -265,7 +277,12 @@
         "skills",
         "plan-files"
       ],
-      "path": "legal-tech/production-agent-patterns.md"
+      "path": "collected/legal-tech/production-agent-patterns.md"
     }
-  ]
+  ],
+  "compatibility": {
+    "note": "Root index.json is a compatibility alias of collected/index.json. Personal perspectives live in my-perspectives/index.json.",
+    "collected": "collected/index.json",
+    "personal": "my-perspectives/index.json"
+  }
 }

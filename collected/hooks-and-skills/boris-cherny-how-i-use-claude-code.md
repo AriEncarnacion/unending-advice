@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: boris-cherny-how-i-use-claude-code
 title: "Boris Cherny: How I Use Claude Code Today (12-Part Thread)"
 category: hooks-and-skills

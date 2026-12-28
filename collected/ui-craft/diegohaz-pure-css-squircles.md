@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: diegohaz-pure-css-squircles
 title: "Pure CSS squircles with compensated border-radius"
 category: ui-craft

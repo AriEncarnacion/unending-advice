@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: agent-native-ds-compliance-blueprint
 title: "Agent-native design system compliance blueprint"
 category: design-systems

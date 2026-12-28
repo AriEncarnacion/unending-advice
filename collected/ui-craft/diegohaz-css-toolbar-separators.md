@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: diegohaz-css-toolbar-separators
 title: "Pure CSS toolbar separators with flex gap rules"
 category: ui-craft

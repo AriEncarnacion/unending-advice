@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: production-agent-patterns
 title: "Production legal agent verification and eval patterns"
 category: legal-tech

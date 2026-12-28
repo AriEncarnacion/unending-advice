@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: emil-kowalski-composable-ui-skills
 title: "Composable UI skills, doctor audits, and disposable tools"
 category: hooks-and-skills
