@@ -1,0 +1,79 @@
+{
+  "generated_by": "Knowledge base daily sync",
+  "note": "Cursors for the daily sync. last_seen_post_id is the newest post seen from that author, including replies and reposts. authors.json did not exist before Dec 28, 2026; watched authors were derived from collected entry frontmatter.",
+  "last_run": "2026-12-28",
+  "authors": [
+    {
+      "handle": "diegohaz",
+      "last_seen_post_id": "2137258351096414563",
+      "entries": [
+        "diegohaz-pure-css-rolling-numbers",
+        "diegohaz-pure-css-squircles",
+        "diegohaz-css-toolbar-separators",
+        "diegohaz-oklch-tactile-buttons"
+      ]
+    },
+    {
+      "handle": "semantic_mess",
+      "name": "Pablo Gupta (Serval)",
+      "last_seen_post_id": "2136246550083076406",
+      "entries": [
+        "serval-design-system-foundations"
+      ]
+    },
+    {
+      "handle": "bcherny",
+      "name": "Boris Cherny",
+      "last_seen_post_id": "2137291554884870175",
+      "entries": [
+        "boris-cherny-how-i-use-claude-code"
+      ]
+    },
+    {
+      "handle": "emilkowalski",
+      "name": "Emil Kowalski",
+      "last_seen_post_id": "2133911970093154467",
+      "entries": [
+        "emil-kowalski-composable-ui-skills"
+      ]
+    },
+    {
+      "handle": "trq212",
+      "name": "Thariq",
+      "last_seen_post_id": "2137326363421872508",
+      "entries": [
+        "thariq-taste-decisions-prompt"
+      ]
+    },
+    {
+      "handle": "theo",
+      "name": "Theo",
+      "last_seen_post_id": "2137434570396139859",
+      "entries": [
+        "theo-claude-codebase-prompts"
+      ]
+    }
+  ],
+  "github_repos": [
+    {
+      "repo": "emilkowalski/skills",
+      "entries": [
+        "emil-kowalski-composable-ui-skills"
+      ],
+      "last_checked_merged_pr": 82,
+      "last_checked_merged_at": "2026-12-26T23:32:29Z"
+    },
+    {
+      "repo": "sam-b-rose/design-system-harness",
+      "entries": [
+        "agent-native-ds-compliance-blueprint"
+      ],
+      "last_checked_merged_pr": 7,
+      "last_checked_merged_at": "2026-12-12T20:51:51Z"
+    }
+  ],
+  "bookmarks": {
+    "newest_cataloged_bookmark_post_id": "2136923689232855137",
+    "note": "Bookmark scan stops at the newest bookmark whose post id is already a collected source."
+  }
+}

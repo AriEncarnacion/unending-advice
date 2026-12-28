@@ -9,9 +9,20 @@ source_url: "https://x.com/bcherny/status/2135821781680509089"
 date_saved: "2026-12-26"
 summary: "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve."
 apply_to: [skills, hooks, plan-files, code]
+version: 2
+updated: "2026-12-28"
+revisions:
+  - version: 2
+    date: "2026-12-28"
+    type: update
+    cause: "https://x.com/bcherny/status/2136639215517786301"
+    change: "Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases."
+    why: "Inference: Boris frames 1b as another version of a big ask (keep every check green and report only when a person is needed), so the reasoning looks like tip 12's: give Claude a large, ongoing outcome instead of a single fix. Past bugs are a concrete record of what the checks missed, and simple type and lint checks are less likely to break as the code changes. Boris does not state this reasoning himself."
 ---
 
 # Boris Cherny: How I Use Claude Code Today (12-Part Thread)
+
+> Updated 2026-12-28 (v2)
 
 Source: [opening post](https://x.com/bcherny/status/2135821781680509089) · [@bcherny](https://x.com/bcherny) · Dec 23, 2026 · 12 numbered tips plus opening and closing posts
 
@@ -184,6 +195,18 @@ The next time you prompt Claude, try to ask it for an even bigger version of wha
 
 And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.
 
+#### 1b/ Turn past bugs and regressions into CI checks (follow-up, Dec 25, 2026)
+
+[Post](https://x.com/bcherny/status/2136639215517786301) · reposted by Boris on Dec 26 as "[A fun prompt to try on large brownfield codebases](https://x.com/bcherny/status/2136982002243101156)"
+
+Boris replied to a list of bigger asks to try, whose first item was "Keep every check green, and tell me only when a person is needed." He wrote: "This is awesome! Another version of 1 that I like:"
+
+> 1b. Look at every past bug and regression, and implement the ci checks that would have prevented them. Prefer simple checks like using types and lint rules where possible. Make sure your fixes are robust and won't quickly regress as the codebase evolves. Hill climb until you find the guardrails that would have prevented 90% of past breakages.
+>
+> Claude struggles to hit 90% but on the Claude Code codebase it hit like 30-40% pretty easily after working overnight.
+
+**Why (inference):** Boris presents 1b as another version of a big ask rather than a one-off fix, which matches tip 12's advice to ask for a larger, ongoing outcome. Using past bugs as the target gives Claude a concrete record of what existing checks missed, and preferring types and lint rules keeps the new guardrails simple enough not to regress as the codebase evolves. Boris does not state this reasoning himself.
+
 Closing ([post](https://x.com/bcherny/status/2135821806426837235)):
 
 > Hope this was helpful! What are your tips for using Claude Code?
@@ -200,3 +223,7 @@ Boris says there is no one-size-fits-all setup: he barely uses the CLI now, and 
 - **Code / repo docs:** Put product, design, and security principles in the repo (`docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`, or the equivalent `AGENTS.md` router). Document the threat model so Claude knows what security actually cares about. Keep CI, bundle, and docs maintenance as scheduled routines. Ask Claude for explanatory artifacts or videos when reviewing a new or complex system, and include those artifacts in the review.
 - **Routines:** Schedule weekly maintenance: delete dead code, fuzz for crashes, inline shipped experiments, fix flaky tests, optimize CI, reduce bundle size, keep docs current. Start a routine by asking Claude in plain language rather than writing a long prompt.
 - **Scope:** After each model upgrade, retry a task that previously felt too hard: fix and keep all tests green, monitor a feedback queue and verify each bug, or design and build a whole system while staying in the loop on key architecture.
+
+## Revision history
+
+- v2 · 2026-12-28 · update · cause: [Boris's 1b follow-up](https://x.com/bcherny/status/2136639215517786301) (also [reposted Dec 26](https://x.com/bcherny/status/2136982002243101156)). Added 1b under tip 12: turn past bugs and regressions into CI checks, preferring types and lint rules, hill climbing toward 90% of past breakages.
