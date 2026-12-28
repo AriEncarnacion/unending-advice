@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: serval-design-system-foundations
 title: "Serval design system foundations for coding agents"
 category: design-systems

@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: theo-claude-codebase-prompts
 title: "Theo: Claude Prompts for Codebase Improvements (10 Prompts)"
 category: hooks-and-skills

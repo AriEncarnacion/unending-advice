@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: production-evals-and-infra
 title: "Production agent evals and infrastructure"
 category: agent-evals

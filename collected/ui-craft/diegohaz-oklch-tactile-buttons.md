@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: diegohaz-oklch-tactile-buttons
 title: "Single-token OKLCH tactile CSS buttons"
 category: ui-craft

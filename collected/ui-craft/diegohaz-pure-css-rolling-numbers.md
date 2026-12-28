@@ -1,4 +1,5 @@
 ---
+entry_kind: collected
 id: diegohaz-pure-css-rolling-numbers
 title: "Pure CSS rolling number counter"
 category: ui-craft
