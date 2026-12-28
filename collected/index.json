@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:37:01.499Z",
+  "generated_at": "2026-12-28T22:33:53.001Z",
   "kind": "collected",
-  "count": 12,
+  "count": 13,
   "categories": [
     "ui-craft",
     "design-systems",
@@ -293,6 +293,37 @@
         "code"
       ],
       "path": "collected/hooks-and-skills/theo-claude-codebase-prompts.md"
+    },
+    {
+      "entry_kind": "collected",
+      "id": "fin-rewrite-test-suite",
+      "title": "Fin: Rewrite tests from scratch inside an enforced testing harness",
+      "category": "agent-evals",
+      "tags": [
+        "testing",
+        "test-harness",
+        "linting",
+        "testing-pyramid",
+        "mutation-testing",
+        "ci",
+        "claude-code",
+        "agents"
+      ],
+      "author": "Brian Scanlan (@brian_scanlan)",
+      "source_url": "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
+      "date_saved": "2026-12-28",
+      "summary": "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "sources": [
+        "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
+        "https://x.com/brian_scanlan/status/2135348590784442790"
+      ],
+      "path": "collected/agent-evals/fin-rewrite-test-suite.md"
     },
     {
       "entry_kind": "collected",

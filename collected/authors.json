@@ -52,6 +52,14 @@
       "entries": [
         "theo-claude-codebase-prompts"
       ]
+    },
+    {
+      "handle": "brian_scanlan",
+      "name": "Brian Scanlan",
+      "last_seen_post_id": "2135348590784442790",
+      "entries": [
+        "fin-rewrite-test-suite"
+      ]
     }
   ],
   "github_repos": [
