@@ -1,7 +1,7 @@
 {
   "generated_by": "Knowledge base daily sync",
   "note": "Cursors for the daily sync. last_seen_post_id is the newest post seen from that author, including replies and reposts. authors.json did not exist before Dec 28, 2026; watched authors were derived from collected entry frontmatter.",
-  "last_run": "2026-12-28",
+  "last_run": "2026-12-29",
   "authors": [
     {
       "handle": "diegohaz",
@@ -40,7 +40,7 @@
     {
       "handle": "trq212",
       "name": "Thariq",
-      "last_seen_post_id": "2137326363421872508",
+      "last_seen_post_id": "2137766204886409402",
       "entries": [
         "thariq-taste-decisions-prompt"
       ]
@@ -48,7 +48,7 @@
     {
       "handle": "theo",
       "name": "Theo",
-      "last_seen_post_id": "2137434570396139859",
+      "last_seen_post_id": "2137865206839808085",
       "entries": [
         "theo-claude-codebase-prompts"
       ]
@@ -56,9 +56,25 @@
     {
       "handle": "brian_scanlan",
       "name": "Brian Scanlan",
-      "last_seen_post_id": "2135348590784442790",
+      "last_seen_post_id": "2137909430763012455",
       "entries": [
         "fin-rewrite-test-suite"
+      ]
+    },
+    {
+      "handle": "greggberry_",
+      "name": "Gregg Berry",
+      "last_seen_post_id": "2137421895159198183",
+      "entries": [
+        "greggberry-mcp-is-your-website"
+      ]
+    },
+    {
+      "handle": "hewarsaber",
+      "name": "Hewar",
+      "last_seen_post_id": "2137599712412787015",
+      "entries": [
+        "hewar-agent-design-process"
       ]
     }
   ],
@@ -77,11 +93,23 @@
         "agent-native-ds-compliance-blueprint"
       ],
       "last_checked_merged_pr": 7,
-      "last_checked_merged_at": "2026-12-12T20:51:51Z"
+      "last_checked_merged_at": "2026-12-12T20:51:51Z",
+      "last_seen_version": "0.1.0",
+      "version_source": "package.json (no GitHub Releases or tags)"
     }
   ],
   "bookmarks": {
-    "newest_cataloged_bookmark_post_id": "2136923689232855137",
-    "note": "Bookmark scan stops at the newest bookmark whose post id is already a collected source."
+    "newest_cataloged_bookmark_post_id": "2137343237778018380",
+    "processed_bookmark_post_ids": [
+      "2137343237778018380",
+      "2137732748949516356",
+      "2137717905844519226",
+      "2135348590784442790",
+      "2137599712412787015",
+      "2137553458916151307",
+      "2136965333894443166",
+      "2136923689232855137"
+    ],
+    "note": "Daily sync stops only at newest_cataloged_bookmark_post_id, or a fallback id in processed_bookmark_post_ids."
   }
 }
