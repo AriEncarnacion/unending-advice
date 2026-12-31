@@ -1005,8 +1005,8 @@
       "batch": 3
     },
     "2132607485080903734": {
-      "status": "skipped",
-      "reason": "X Article truncated (403, needs browser)",
+      "status": "needs_check",
+      "reason": "article body not readable via API",
       "author": "barskysworld",
       "posted_at": "2026-12-14T22:43:41.000Z",
       "processed_at": "2026-12-30",
@@ -1267,6 +1267,406 @@
       "posted_at": "2026-12-16T12:01:00.000Z",
       "processed_at": "2026-12-30",
       "batch": 3
+    },
+    "2133205506080862687": {
+      "status": "skipped",
+      "reason": "Anime recommendations thread",
+      "author": "FlameKaizerX",
+      "posted_at": "2026-12-16T14:20:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133210595969351832": {
+      "status": "skipped",
+      "reason": "Paper components grid demo (watched)",
+      "author": "agusegui",
+      "posted_at": "2026-12-16T14:40:13.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133211717488283698": {
+      "status": "skipped",
+      "reason": "Micrographics visual art clip",
+      "author": "berriel",
+      "posted_at": "2026-12-16T14:44:41.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133242571098869865": {
+      "status": "skipped",
+      "reason": "Plugin sign-up feature announcement",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-16T16:47:17.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133245112713109840": {
+      "status": "skipped",
+      "reason": "Hermes mobile app launch promo",
+      "author": "NousResearch",
+      "posted_at": "2026-12-16T16:57:23.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133255321644867913": {
+      "status": "skipped",
+      "reason": "Anime fight sakuga clip",
+      "author": "sakugacontent",
+      "posted_at": "2026-12-16T17:37:57.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133260666278416558": {
+      "status": "skipped",
+      "reason": "WebGL glass ribbons demo (watched)",
+      "author": "Jaenam97",
+      "posted_at": "2026-12-16T17:59:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133294813000986746": {
+      "status": "skipped",
+      "reason": "Drawing reference book scans",
+      "author": "blackstarops",
+      "posted_at": "2026-12-16T20:14:52.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133295916090261980": {
+      "status": "skipped",
+      "reason": "Astra 6.3 typing correction demo",
+      "author": "localghost",
+      "posted_at": "2026-12-16T20:19:15.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133316596848562538": {
+      "status": "skipped",
+      "reason": "Glassmorphism visual art shots",
+      "author": "keilethh",
+      "posted_at": "2026-12-16T21:41:26.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133443597924245868": {
+      "status": "skipped",
+      "reason": "Blade Runner title motion study",
+      "author": "chalaska",
+      "posted_at": "2026-12-17T06:06:05.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133475958011166787": {
+      "status": "skipped",
+      "reason": "Indie animated film trailer",
+      "author": "catsuka",
+      "posted_at": "2026-12-17T08:14:41.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133542385980178906": {
+      "status": "skipped",
+      "reason": "Meme / funny video clip",
+      "author": "kasanequinn",
+      "posted_at": "2026-12-17T12:38:38.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133566022347325528": {
+      "status": "skipped",
+      "reason": "Short art / motion clip",
+      "author": "kind_gunjo",
+      "posted_at": "2026-12-17T14:12:34.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133566433695244591": {
+      "status": "skipped",
+      "reason": "Logomarks portfolio showcase",
+      "author": "brandmarkss",
+      "posted_at": "2026-12-17T14:14:12.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133610446536011896": {
+      "status": "skipped",
+      "reason": "Color palettes gallery list",
+      "author": "polymetai",
+      "posted_at": "2026-12-17T17:09:05.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133613117729104271": {
+      "status": "skipped",
+      "reason": "Generative visual art clip",
+      "author": "poetengineer__",
+      "posted_at": "2026-12-17T17:19:42.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133640119160598638": {
+      "status": "added",
+      "entry": "claude-devs-ephemeral-vs-living-artifacts",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-17T19:07:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133656801111679125": {
+      "status": "skipped",
+      "reason": "Claude desktop non-blocking replies launch (watched)",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-17T20:13:17.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133677663692947473": {
+      "status": "added",
+      "entry": "claude-devs-rethinking-long-session-best-practices",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-17T21:36:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133691878038221054": {
+      "status": "skipped",
+      "reason": "90s anime meme clip",
+      "author": "mauthe_doog",
+      "posted_at": "2026-12-17T22:32:40.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133718188466774287": {
+      "status": "skipped",
+      "reason": "Meme / reaction video",
+      "author": "kasanequinn",
+      "posted_at": "2026-12-18T00:17:13.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133772326617702680": {
+      "status": "added",
+      "entry": "savannah-feder-decision-inbox-ux",
+      "author": "SavannahFeder",
+      "posted_at": "2026-12-18T03:52:20.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133833518971252849": {
+      "status": "skipped",
+      "reason": "Indie video game trailer",
+      "author": "GreatZaochen",
+      "posted_at": "2026-12-18T07:55:30.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133909826623181186": {
+      "status": "added",
+      "entry": "jh3yy-webgl-funnel-mesh-deformation",
+      "author": "jh3yy",
+      "posted_at": "2026-12-18T12:58:43.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2133973566676717846": {
+      "status": "skipped",
+      "reason": "Good Rag tool launch promo (watched)",
+      "author": "jeanxcrj",
+      "posted_at": "2026-12-18T17:12:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134032660855218304": {
+      "status": "skipped",
+      "reason": "3D chair eye-tracking demo",
+      "author": "psantloki",
+      "posted_at": "2026-12-18T21:06:49.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134039753381285922": {
+      "status": "skipped",
+      "reason": "Gemini Helium disco coding promo",
+      "author": "Google",
+      "posted_at": "2026-12-18T21:35:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134065075283689691": {
+      "status": "skipped",
+      "reason": "3D shader playground teaser",
+      "author": "pxlpshr",
+      "posted_at": "2026-12-18T23:15:37.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134124669326536989": {
+      "status": "skipped",
+      "reason": "Kagurabachi anime trailer",
+      "author": "kb_anime_en",
+      "posted_at": "2026-12-19T03:12:25.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134133978282033481": {
+      "status": "skipped",
+      "reason": "Cyberpunk visual art reel",
+      "author": "keremcesme",
+      "posted_at": "2026-12-19T03:49:25.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134134948831400440": {
+      "status": "skipped",
+      "reason": "Quote-tweet commentary on AI safety",
+      "author": "poetengineer__",
+      "posted_at": "2026-12-19T03:53:16.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134135853673046061": {
+      "status": "skipped",
+      "reason": "Anime trailer hype reaction",
+      "author": "kelskiYT",
+      "posted_at": "2026-12-19T03:56:52.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134151913591677244": {
+      "status": "skipped",
+      "reason": "Personal animation opening clip",
+      "author": "HAKASE847398",
+      "posted_at": "2026-12-19T05:00:41.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134185105602265481": {
+      "status": "skipped",
+      "reason": "3D bottle VFX art clip",
+      "author": "MajuTworks",
+      "posted_at": "2026-12-19T07:12:35.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134237364851740680": {
+      "status": "skipped",
+      "reason": "Sidebar UI inspiration gallery",
+      "author": "stopslopai",
+      "posted_at": "2026-12-19T10:40:14.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134313591494901938": {
+      "status": "skipped",
+      "reason": "Hardware build reaction quote-tweet",
+      "author": "i2cjak",
+      "posted_at": "2026-12-19T15:43:08.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134326255168237734": {
+      "status": "skipped",
+      "reason": "Novelty MITNC software license repo",
+      "author": "bcardarella",
+      "posted_at": "2026-12-19T16:33:27.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134347295051362402": {
+      "status": "skipped",
+      "reason": "Meme reply to MITNC license",
+      "author": "wavefnx",
+      "posted_at": "2026-12-19T17:57:04.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134434881371258956": {
+      "status": "skipped",
+      "reason": "Free 4K texture pack",
+      "author": "sblngr",
+      "posted_at": "2026-12-19T23:45:06.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134455139948019905": {
+      "status": "skipped",
+      "reason": "Astra 6.3 finger-painting demo",
+      "author": "XRarchitect",
+      "posted_at": "2026-12-20T01:05:36.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134460298321121531": {
+      "status": "skipped",
+      "reason": "Art portfolio introduction thread",
+      "author": "NateDHernandez",
+      "posted_at": "2026-12-20T01:26:06.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134462440645808482": {
+      "status": "skipped",
+      "reason": "2D global illumination math demo (watched)",
+      "author": "OrionReedOne",
+      "posted_at": "2026-12-20T01:34:36.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134544711134085568": {
+      "status": "skipped",
+      "reason": "Audio-reactive AI animation clip",
+      "author": "kentskooking",
+      "posted_at": "2026-12-20T07:01:31.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134617326616191284": {
+      "status": "skipped",
+      "reason": "2027 anime lineup hype post",
+      "author": "AnimexTwts",
+      "posted_at": "2026-12-20T11:50:04.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134660603943829754": {
+      "status": "skipped",
+      "reason": "Reply linking audio-reactive experiment",
+      "author": "hambagugu",
+      "posted_at": "2026-12-20T14:42:02.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134774754129420530": {
+      "status": "skipped",
+      "reason": "Fun anti-scraper Pong toy",
+      "author": "hats_and_stuff",
+      "posted_at": "2026-12-20T22:15:38.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134785933442523243": {
+      "status": "skipped",
+      "reason": "AI hand-tracking 3D animation clip",
+      "author": "TIG_anime",
+      "posted_at": "2026-12-20T23:00:03.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134959564516913285": {
+      "status": "added",
+      "entry": "andreas-user-invalid-form-validation",
+      "author": "andreaskruszaki",
+      "posted_at": "2026-12-21T10:30:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
+    },
+    "2134965691371667522": {
+      "status": "skipped",
+      "reason": "Gradient backgrounds gallery list",
+      "author": "amananimates",
+      "posted_at": "2026-12-21T10:54:21.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 4
     }
   },
   "updated_at": "2026-12-30"

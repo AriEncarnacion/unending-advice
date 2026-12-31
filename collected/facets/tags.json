@@ -4,6 +4,7 @@
     "design-systems": [
       "hewar-agent-design-process",
       "serval-design-system-foundations",
+      "savannah-feder-decision-inbox-ux",
       "faizintifada-sidebar-polish-skill",
       "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
@@ -17,6 +18,8 @@
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
+      "claude-devs-rethinking-long-session-best-practices",
+      "claude-devs-ephemeral-vs-living-artifacts",
       "eric-zakariasson-agent-sdlc-prompt",
       "emil-kowalski-17-ui-prompts",
       "pitus-auto-propose-skills-from-repetition",
@@ -28,6 +31,8 @@
     ],
     "ui-craft": [
       "diegohaz-pure-css-squircles",
+      "andreas-user-invalid-form-validation",
+      "jh3yy-webgl-funnel-mesh-deformation",
       "diegohaz-oklch-tactile-buttons",
       "emil-kowalski-plus-lighter-text",
       "diegohaz-pure-css-rolling-numbers",
@@ -131,6 +136,7 @@
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
       "fin-rewrite-test-suite",
+      "claude-devs-rethinking-long-session-best-practices",
       "raksha-ai-ui-motion-prompts",
       "claude-devs-unhobbling-agent-harnesses",
       "mhenrixon-macos-spotlight-exclude-code"
@@ -146,6 +152,7 @@
     "ci": [
       "theo-claude-codebase-prompts",
       "fin-rewrite-test-suite",
+      "claude-devs-rethinking-long-session-best-practices",
       "claude-devs-approvals-outcome-based-review",
       "agent-native-ds-compliance-blueprint"
     ],
@@ -162,6 +169,7 @@
     ],
     "css": [
       "diegohaz-pure-css-squircles",
+      "andreas-user-invalid-form-validation",
       "diegohaz-oklch-tactile-buttons",
       "emil-kowalski-plus-lighter-text",
       "diegohaz-pure-css-rolling-numbers",
@@ -186,10 +194,12 @@
     ],
     "agent-workflows": [
       "boris-cherny-how-i-use-claude-code",
+      "claude-devs-ephemeral-vs-living-artifacts",
       "eric-zakariasson-agent-sdlc-prompt"
     ],
     "routines": [
-      "boris-cherny-how-i-use-claude-code"
+      "boris-cherny-how-i-use-claude-code",
+      "claude-devs-ephemeral-vs-living-artifacts"
     ],
     "verification": [
       "boris-cherny-how-i-use-claude-code",
@@ -198,6 +208,7 @@
     ],
     "code-review": [
       "boris-cherny-how-i-use-claude-code",
+      "claude-devs-rethinking-long-session-best-practices",
       "claude-devs-approvals-outcome-based-review"
     ],
     "design-principles": [
@@ -205,6 +216,7 @@
     ],
     "design-systems": [
       "serval-design-system-foundations",
+      "savannah-feder-decision-inbox-ux",
       "faizintifada-sidebar-polish-skill",
       "pitus-auto-propose-skills-from-repetition",
       "jaksen-icon-design-skill",
@@ -238,6 +250,7 @@
     ],
     "skills": [
       "serval-design-system-foundations",
+      "claude-devs-ephemeral-vs-living-artifacts",
       "faizintifada-sidebar-polish-skill",
       "claude-devs-eval-design-hillclimbing",
       "emil-kowalski-17-ui-prompts",
@@ -263,6 +276,57 @@
     "mutation-testing": [
       "fin-rewrite-test-suite"
     ],
+    "forms": [
+      "andreas-user-invalid-form-validation"
+    ],
+    "validation": [
+      "andreas-user-invalid-form-validation"
+    ],
+    "ux": [
+      "andreas-user-invalid-form-validation",
+      "andreas-instant-subsequent-tooltips",
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "ui-craft": [
+      "andreas-user-invalid-form-validation",
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "emil-kowalski-plus-lighter-text",
+      "emil-kowalski-17-ui-prompts",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "raksha-ai-ui-motion-prompts",
+      "diegohaz-ui-background-patterns",
+      "birep-llm-ui-smells"
+    ],
+    "webgl": [
+      "jh3yy-webgl-funnel-mesh-deformation"
+    ],
+    "animation": [
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "diegohaz-pure-css-rolling-numbers",
+      "njesenberger-two-shape-heart-animation"
+    ],
+    "motion": [
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "faizintifada-sidebar-polish-skill",
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "shaders": [
+      "jh3yy-webgl-funnel-mesh-deformation"
+    ],
+    "agent-ux": [
+      "savannah-feder-decision-inbox-ux",
+      "pitus-auto-propose-skills-from-repetition"
+    ],
+    "decision-inbox": [
+      "savannah-feder-decision-inbox-ux"
+    ],
+    "human-in-the-loop": [
+      "savannah-feder-decision-inbox-ux"
+    ],
+    "interaction-design": [
+      "savannah-feder-decision-inbox-ux"
+    ],
     "buttons": [
       "diegohaz-oklch-tactile-buttons"
     ],
@@ -275,16 +339,31 @@
     "shadows": [
       "diegohaz-oklch-tactile-buttons"
     ],
+    "agent-harness": [
+      "claude-devs-rethinking-long-session-best-practices",
+      "claude-devs-unhobbling-agent-harnesses",
+      "poteto-determinism-over-software-factory",
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "hooks": [
+      "claude-devs-rethinking-long-session-best-practices",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "sandboxing": [
+      "claude-devs-rethinking-long-session-best-practices"
+    ],
+    "artifacts": [
+      "claude-devs-ephemeral-vs-living-artifacts"
+    ],
+    "dashboards": [
+      "claude-devs-ephemeral-vs-living-artifacts"
+    ],
     "css-tokens": [
       "faizintifada-sidebar-polish-skill"
     ],
     "navigation": [
       "faizintifada-sidebar-polish-skill",
       "diegohaz-nav-link-gap-dead-zones"
-    ],
-    "motion": [
-      "faizintifada-sidebar-polish-skill",
-      "raksha-ai-ui-motion-prompts"
     ],
     "alignment": [
       "faizintifada-sidebar-polish-skill"
@@ -317,15 +396,6 @@
     "typography": [
       "emil-kowalski-plus-lighter-text"
     ],
-    "ui-craft": [
-      "emil-kowalski-plus-lighter-text",
-      "emil-kowalski-17-ui-prompts",
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "raksha-ai-ui-motion-prompts",
-      "diegohaz-ui-background-patterns",
-      "birep-llm-ui-smells"
-    ],
     "visual-polish": [
       "emil-kowalski-plus-lighter-text"
     ],
@@ -340,10 +410,6 @@
     ],
     "property": [
       "diegohaz-pure-css-rolling-numbers"
-    ],
-    "animation": [
-      "diegohaz-pure-css-rolling-numbers",
-      "njesenberger-two-shape-heart-animation"
     ],
     "accessibility": [
       "diegohaz-pure-css-rolling-numbers"
@@ -376,10 +442,6 @@
     "tooltips": [
       "andreas-instant-subsequent-tooltips"
     ],
-    "ux": [
-      "andreas-instant-subsequent-tooltips",
-      "diegohaz-nav-link-gap-dead-zones"
-    ],
     "toolbars": [
       "andreas-instant-subsequent-tooltips"
     ],
@@ -403,9 +465,6 @@
     ],
     "governance": [
       "claude-devs-approvals-outcome-based-review"
-    ],
-    "agent-ux": [
-      "pitus-auto-propose-skills-from-repetition"
     ],
     "workflow": [
       "pitus-auto-propose-skills-from-repetition",
@@ -485,11 +544,6 @@
     "states": [
       "diegohaz-ui-background-patterns"
     ],
-    "agent-harness": [
-      "claude-devs-unhobbling-agent-harnesses",
-      "poteto-determinism-over-software-factory",
-      "eric-zakariasson-agent-harness-token-efficiency"
-    ],
     "tool-design": [
       "claude-devs-unhobbling-agent-harnesses"
     ],
@@ -549,9 +603,6 @@
       "ibelick-extract-taste-skill"
     ],
     "lint": [
-      "agent-native-ds-compliance-blueprint"
-    ],
-    "hooks": [
       "agent-native-ds-compliance-blueprint"
     ],
     "prompt-caching": [

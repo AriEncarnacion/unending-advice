@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 40,
+  "count": 45,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -461,6 +461,143 @@
       "summary": "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts."
     },
     {
+      "id": "andreas-user-invalid-form-validation",
+      "concept_id": "ui-craft/andreas-user-invalid-form-validation",
+      "path": "collected/ui-craft/andreas-user-invalid-form-validation.md",
+      "type": "Collected Advice",
+      "title": "Andreas Kruszaki: Use input:user-invalid so forms don't scold users mid-typing",
+      "description": "Styling invalid form states with :invalid flashes harsh errors while a user is still typing an email or field; switching to native CSS :user-invalid waits until the user has interacted with and left the field before showing error styling.",
+      "author": {
+        "display": "Andreas Kruszaki (@andreaskruszaki)",
+        "handle": "andreaskruszaki",
+        "x_user_id": "1188153437562855426",
+        "actor": "human:andreaskruszaki"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "forms",
+        "validation",
+        "ux",
+        "ui-craft"
+      ],
+      "posted_at": "2026-12-21T10:30:00.000Z",
+      "latest_source_at": "2026-12-21T10:30:00.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Standard CSS :invalid fires on the very first keystroke (or even before typing on required fields), punishing users for being partway through a valid input; native :user-invalid defers error styling until after the user has finished interacting and left the field (or submitted), eliminating premature red borders without custom JS touched-state boilerplate.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/andreaskruszaki/status/2134959564516913285"
+      ],
+      "post_ids": [
+        "2134959564516913285"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/andreas-user-invalid-form-validation.png",
+        "alt": "Dithered blue ink drawing of a horizontal input-field slot with a pen nib exiting the right boundary gate and raising a pink-highlighted indicator flag outside the border."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/andreaskruszaki/status/2134959564516913285",
+      "date_saved": "2026-12-30",
+      "summary": "Styling invalid form states with :invalid flashes harsh errors while a user is still typing an email or field; switching to native CSS :user-invalid waits until the user has interacted with and left the field before showing error styling."
+    },
+    {
+      "id": "jh3yy-webgl-funnel-mesh-deformation",
+      "concept_id": "ui-craft/jh3yy-webgl-funnel-mesh-deformation",
+      "path": "collected/ui-craft/jh3yy-webgl-funnel-mesh-deformation.md",
+      "type": "Collected Advice",
+      "title": "Jhey Tompkins: Slide mesh rows together through a WebGL funnel instead of stretching",
+      "description": "When recreating macOS Genie-style funnel animations with a WebGL mesh grid, moving bottom rows first while top rows lag stretches the dialog awkwardly; translating all rows downward together while narrowing each row to match the funnel width at its Y position creates an authentic sliding motion.",
+      "author": {
+        "display": "Jhey Tompkins (@jh3yy)",
+        "handle": "jh3yy",
+        "x_user_id": "2396811776",
+        "actor": "human:jh3yy"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "webgl",
+        "animation",
+        "motion",
+        "shaders",
+        "ui-craft"
+      ],
+      "posted_at": "2026-12-18T12:58:43.000Z",
+      "latest_source_at": "2026-12-18T12:58:43.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Moving bottom mesh vertices earlier than top vertices makes a minimizing dialog elongate and warp like rubber instead of gliding; advancing every horizontal mesh row downward together while constraining each row's X width to the funnel profile at its current Y coordinate produces the crisp, physical macOS Genie slide—verified by overlaying screen recordings of macOS itself.",
+      "apply_to": [
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/jh3yy/status/2133909826623181186"
+      ],
+      "post_ids": [
+        "2133909826623181186"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/jh3yy-webgl-funnel-mesh-deformation.png",
+        "alt": "Dithered blue ink drawing of a rectangular drafting wireframe mesh grid descending into a tapered funnel with pink-highlighted narrowing horizontal rows."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/jh3yy/status/2133909826623181186",
+      "date_saved": "2026-12-30",
+      "summary": "When recreating macOS Genie-style funnel animations with a WebGL mesh grid, moving bottom rows first while top rows lag stretches the dialog awkwardly; translating all rows downward together while narrowing each row to match the funnel width at its Y position creates an authentic sliding motion."
+    },
+    {
+      "id": "savannah-feder-decision-inbox-ux",
+      "concept_id": "design-systems/savannah-feder-decision-inbox-ux",
+      "path": "collected/design-systems/savannah-feder-decision-inbox-ux.md",
+      "type": "Collected Advice",
+      "title": "Savannah Feder: The Decision Inbox UX pattern for agent-scale human attention",
+      "description": "When intelligence scales exponentially while human attention stays fixed, one-at-a-time chat windows break down; a Decision Inbox replaces chat threads with a ranked queue of structured decision cards (visual diffs, options, keyboard triage) filtered from every agent and channel.",
+      "author": {
+        "display": "Savannah Feder (@SavannahFeder)",
+        "handle": "SavannahFeder",
+        "x_user_id": "290155908",
+        "actor": "human:SavannahFeder"
+      },
+      "category": "design-systems",
+      "tags": [
+        "agent-ux",
+        "design-systems",
+        "decision-inbox",
+        "human-in-the-loop",
+        "interaction-design"
+      ],
+      "posted_at": "2026-12-18T03:52:20.000Z",
+      "latest_source_at": "2026-12-18T03:52:20.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Chat windows were built for one synchronous conversation at a time with no hierarchy for human attention, so they collapse once dozens of background agents run in parallel; an ordered Decision Inbox surfaces only items needing human judgment as visual, keyboard-triageable cards and learns your taste from every decision so fixed attention covers exponentially more work.",
+      "apply_to": [
+        "plan-files",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/SavannahFeder/status/2133772326617702680"
+      ],
+      "post_ids": [
+        "2133772326617702680"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/savannah-feder-decision-inbox-ux.png",
+        "alt": "Dithered blue ink drawing of an angled desktop metal inbox tray holding ranked decision cards with the frontmost pink-highlighted card lifted above a mechanical toggle lever."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/SavannahFeder/status/2133772326617702680",
+      "date_saved": "2026-12-30",
+      "summary": "When intelligence scales exponentially while human attention stays fixed, one-at-a-time chat windows break down; a Decision Inbox replaces chat threads with a ranked queue of structured decision cards (visual diffs, options, keyboard triage) filtered from every agent and channel."
+    },
+    {
       "id": "diegohaz-oklch-tactile-buttons",
       "concept_id": "ui-craft/diegohaz-oklch-tactile-buttons",
       "path": "collected/ui-craft/diegohaz-oklch-tactile-buttons.md",
@@ -507,6 +644,103 @@
       "source_url": "https://x.com/diegohaz/status/2133743339505651786",
       "date_saved": "2026-12-25",
       "summary": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish."
+    },
+    {
+      "id": "claude-devs-rethinking-long-session-best-practices",
+      "concept_id": "hooks-and-skills/claude-devs-rethinking-long-session-best-practices",
+      "path": "collected/hooks-and-skills/claude-devs-rethinking-long-session-best-practices.md",
+      "type": "Collected Advice",
+      "title": "ClaudeDevs: Rethinking Claude Code best practices for long-running sessions",
+      "description": "As models improve and sessions run longer autonomously, best practices move out of the prompt and into the repo setup: strip stale CLAUDE.md instructions, use auto mode plus deterministic deny rules, sandbox shell commands and run long jobs in the cloud, enforce checks in a capped on-stop hook and CODEOWNERS-protected CI, and have a fresh Claude session review every PR first.",
+      "author": {
+        "display": "ClaudeDevs (@ClaudeDevs)",
+        "handle": "ClaudeDevs",
+        "x_user_id": "2024518793679294464",
+        "actor": "human:ClaudeDevs"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "agent-harness",
+        "claude-code",
+        "hooks",
+        "sandboxing",
+        "ci",
+        "code-review"
+      ],
+      "posted_at": "2026-12-17T21:36:11.000Z",
+      "latest_source_at": "2026-12-17T21:36:11.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "When sessions run autonomously for hours, humans can no longer steer every turn or read every line; shifting control from prose prompts into the harness and environment (auto mode, deterministic deny rules, sandboxes/cloud isolation, capped on-stop verification hooks, CODEOWNERS-protected CI, and fresh-context PR reviewers) keeps long sessions safe and trustworthy without micromanagement.",
+      "apply_to": [
+        "hooks",
+        "plan-files",
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2133677663692947473",
+        "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+      ],
+      "post_ids": [
+        "2133677663692947473"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/claude-devs-rethinking-long-session-best-practices.png",
+        "alt": "Dithered blue ink drawing of a mechanical circular relay track with three test checkpoints and a pink-highlighted spring-loaded stop-hook latch guarding the exit lock."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "date_saved": "2026-12-30",
+      "summary": "As models improve and sessions run longer autonomously, best practices move out of the prompt and into the repo setup: strip stale CLAUDE.md instructions, use auto mode plus deterministic deny rules, sandbox shell commands and run long jobs in the cloud, enforce checks in a capped on-stop hook and CODEOWNERS-protected CI, and have a fresh Claude session review every PR first."
+    },
+    {
+      "id": "claude-devs-ephemeral-vs-living-artifacts",
+      "concept_id": "hooks-and-skills/claude-devs-ephemeral-vs-living-artifacts",
+      "path": "collected/hooks-and-skills/claude-devs-ephemeral-vs-living-artifacts.md",
+      "type": "Collected Advice",
+      "title": "ClaudeDevs: Ephemeral vs. living artifacts and saving reusable midputs",
+      "description": "Before generating an artifact, ask how long it will stay relevant: keep ephemeral snapshots (briefs, hypothesis checks, decision midputs) maintenance-free while giving living artifacts (trackers, dashboards, review queues) one stable link, live connectors or cloud routines, and a named owner.",
+      "author": {
+        "display": "ClaudeDevs (@ClaudeDevs)",
+        "handle": "ClaudeDevs",
+        "x_user_id": "2024518793679294464",
+        "actor": "human:ClaudeDevs"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "artifacts",
+        "routines",
+        "agent-workflows",
+        "dashboards",
+        "skills"
+      ],
+      "posted_at": "2026-12-17T19:07:00.000Z",
+      "latest_source_at": "2026-12-17T19:07:00.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Teams waste upkeep maintaining throwaway snapshots and let lasting tools go stale when they blur the two; deciding upfront whether an artifact is ephemeral or living lets throwaway 'midputs' stay lightweight (while saving their best layouts as skills) and ensures living artifacts stay trustworthy via one stable URL, live connectors, or cloud routines.",
+      "apply_to": [
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2133640119160598638",
+        "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+      ],
+      "post_ids": [
+        "2133640119160598638"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/claude-devs-ephemeral-vs-living-artifacts.png",
+        "alt": "Dithered blue ink drawing of a pink-highlighted hourglass resting beside an open hardcover reference ledger with a woven bookmark ribbon."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "date_saved": "2026-12-30",
+      "summary": "Before generating an artifact, ask how long it will stay relevant: keep ephemeral snapshots (briefs, hypothesis checks, decision midputs) maintenance-free while giving living artifacts (trackers, dashboards, review queues) one stable link, live connectors or cloud routines, and a named owner."
     },
     {
       "id": "faizintifada-sidebar-polish-skill",
