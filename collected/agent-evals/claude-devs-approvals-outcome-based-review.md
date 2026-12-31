@@ -31,6 +31,14 @@ sources:
     title: Claude Approvals setup docs
     author: org:Anthropic
     x-ua-published-at: 2026-12-10
+  - id: x-2132635379463537078
+    resource: https://x.com/ClaudeDevs/status/2132635379463537078
+    title: ClaudeDevs (@ClaudeDevs) thread on /eval-builder for code review evals
+    author: human:ClaudeDevs
+    x-ua-post-id: "2132635379463537078"
+    x-ua-published-at: 2026-12-15T00:34:31.000Z
+    x-ua-author-id: "2024518793679294464"
+    x-ua-conversation-id: "2132635379463537078"
 x-ua-id: claude-devs-approvals-outcome-based-review
 x-ua-entry-kind: collected
 x-ua-category: agent-evals
@@ -41,7 +49,7 @@ x-ua-author:
   actor: human:ClaudeDevs
 x-ua-posted-at: 2026-12-10T19:51:12.000Z
 x-ua-posted-at-basis: x-2131114528100237504
-x-ua-latest-source-at: 2026-12-10T19:51:14.000Z
+x-ua-latest-source-at: 2026-12-15T00:34:32.000Z
 x-ua-saved-at: 2026-12-30
 x-ua-apply-to:
   - plan-files
@@ -53,7 +61,7 @@ x-ua-why:
 x-ua-thumbnail:
   resource: /assets/thumbnails/claude-devs-approvals-outcome-based-review.png
   alt: Dithered blue ink drawing of a pink-highlighted brass railroad switch lever sorting blueprints onto an open express track and a twin-padlock vault gate beside a tally counter.
-x-ua-version: 1
+x-ua-version: 2
 x-ua-revisions:
   - version: 1
     type: create
@@ -62,7 +70,19 @@ x-ua-revisions:
     recorded-at: 2026-12-30
     author: human:ClaudeDevs
     why: Adding an AI code reviewer alone still leaves humans as the merge bottleneck (and pushes teams into rubber-stamping); deterministic approval policies with risk classifiers, observe-mode rollout, and evals grounded in real user-impact incidents cut Anthropic's revert rate by ~2/3 while landing 7x more changes.
+  - version: 2
+    type: update
+    source: x-2132635379463537078
+    posted-at: 2026-12-15T00:34:31.000Z
+    recorded-at: 2026-12-30
+    author: human:ClaudeDevs
+    why: Automated the outcome-based code-review eval loop with /eval-builder in Claude Code, which mines git history for bug-introducing PRs plus matched healthy PRs to measure Recall and Noise on /code-review, REVIEW.md rules, and Claude Approvals classifiers before team rollout.
+    snapshot: /history/claude-devs-approvals-outcome-based-review/v1.md
 x-ua-relations:
+  - type: see_also
+    id: claude-devs-eval-design-hillclimbing
+    path: /agent-evals/claude-devs-eval-design-hillclimbing.md
+    note: General Claude Code eval design and hillclimbing methodology (/claude-api build-eval & hillclimb)
   - type: see_also
     id: claude-devs-unhobbling-agent-harnesses
     path: /hooks-and-skills/claude-devs-unhobbling-agent-harnesses.md
@@ -100,6 +120,12 @@ Optimizing Code Review on that dataset reached **~80% real-incident catch rate**
 1. **Start with a policy file in `observe` mode** (drafted from `CODEOWNERS` if you have one) to see what it would decide on real PRs before enforcing.
 2. **Add path-specific rules:** e.g., default PRs need 2 people, `payments/` always requires a payments-team reviewer and Claude can only comment, never approve.
 3. **Add a risk classifier prompt:** allow low-risk PRs that pass Code Review to skip a second human approver while high-risk paths stay strictly human-gated.
+
+## Update (Dec 15, 2026): Automating PR bug evals with `/eval-builder`
+
+- Anthropic shipped `/eval-builder` in Claude Code (public beta) to automate building these exact outcome-based evals directly from a repository's git history.
+- **How it works:** Running `/eval-builder` scans git history for past fixes and reverts, traces them back to the PRs that introduced the bugs, selects clear bug cases, and pairs them with a matched set of similar healthy PRs.
+- **Recall + Noise loop:** It runs `/code-review` (or Claude Approvals classifiers) across both buggy and healthy PRs and reports **Recall** (e.g., 8 of 10 known bugs caught) alongside **Noise** (comments per healthy PR). When a real bug is missed, you add a rule to `REVIEW.md` and re-run the eval to verify the rule improved recall without inflating noise before rolling out to the team.
 
 ## How to Apply
 

@@ -32,6 +32,23 @@
     "brian_scanlan": [
       "fin-rewrite-test-suite"
     ],
+    "faizintifada": [
+      "faizintifada-sidebar-polish-skill"
+    ],
+    "ClaudeDevs": [
+      "claude-devs-eval-design-hillclimbing",
+      "claude-devs-approvals-outcome-based-review",
+      "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "ericzakariasson": [
+      "eric-zakariasson-agent-sdlc-prompt",
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "emilkowalski": [
+      "emil-kowalski-plus-lighter-text",
+      "emil-kowalski-17-ui-prompts",
+      "emil-kowalski-composable-ui-skills"
+    ],
     "njesenberger": [
       "njesenberger-two-shape-heart-animation"
     ],
@@ -41,10 +58,6 @@
     "andreaskruszaki": [
       "andreas-instant-subsequent-tooltips"
     ],
-    "ClaudeDevs": [
-      "claude-devs-approvals-outcome-based-review",
-      "claude-devs-unhobbling-agent-harnesses"
-    ],
     "pitus_": [
       "pitus-auto-propose-skills-from-repetition"
     ],
@@ -53,9 +66,6 @@
     ],
     "aecyydesign": [
       "aecyy-two-step-3d-glass-icon-prompts"
-    ],
-    "emilkowalski": [
-      "emil-kowalski-composable-ui-skills"
     ],
     "ai_ftw_": [
       "sanity-files-in-mcp"
@@ -80,9 +90,6 @@
     ],
     "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)": [
       "agent-native-ds-compliance-blueprint"
-    ],
-    "ericzakariasson": [
-      "eric-zakariasson-agent-harness-token-efficiency"
     ],
     "Synthesis (Anthropic, Legora/Modal, OpenAI)": [
       "production-evals-and-infra"

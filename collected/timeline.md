@@ -25,11 +25,17 @@ Generated from original post dates (collected) or creation dates (personal). Old
   * 2026-12-12T01:29:01.000Z — update v2: Added multi-family proof across 5 distinct icon systems (Lucide, Phosphor, Tabler, Pixelarticons, Phosphor Duotone), reusing 8 existing icons and drawing 4 missing ones to match each system.
 * 2026-12-10T14:51:31.000Z — [Phil Pitus: Surface an inline 'Turn this into a skill?' card when users repeat tasks](hooks-and-skills/pitus-auto-propose-skills-from-repetition.md) — Phil Pitus (@pitus_)
 * 2026-12-10T19:51:12.000Z — [ClaudeDevs: Claude Approvals and building code-review evals from real incidents](agent-evals/claude-devs-approvals-outcome-based-review.md) — ClaudeDevs (@ClaudeDevs)
+  * 2026-12-15T00:34:31.000Z — update v2: Automated the outcome-based code-review eval loop with /eval-builder in Claude Code, which mines git history for bug-introducing PRs plus matched healthy PRs to measure Recall and Noise on /code-review, REVIEW.md rules, and Claude Approvals classifiers before team rollout.
 * 2026-12-10T20:05:54.000Z — [Pure CSS toolbar separators with flex gap rules](ui-craft/diegohaz-css-toolbar-separators.md) — @diegohaz
 * 2026-12-11T10:49:00.000Z — [Andreas: Wait on the first tooltip, then show subsequent tooltips at 0ms](ui-craft/andreas-instant-subsequent-tooltips.md) — Andreas (@andreaskruszaki)
 * 2026-12-11T12:25:11.000Z — [Dmitrii Bunin: Six concrete refinements that make UI toasts calmer and harder to misclick](ui-craft/buninux-make-better-toasts.md) — Dmitrii Bunin (@buninux)
 * 2026-12-11T16:05:40.000Z — [Nicolas Jesenberger: Build animated hearts from two overlapping wing halves instead of circles + triangle](ui-craft/njesenberger-two-shape-heart-animation.md) — Nicolas Jesenberger (@njesenberger)
 * 2026-12-13T00:20:38.000Z — [Pure CSS rolling number counter](ui-craft/diegohaz-pure-css-rolling-numbers.md) — @diegohaz
+* 2026-12-14T12:24:09.000Z — [Emil Kowalski: 18 targeted UI prompts across five build-and-review phases](hooks-and-skills/emil-kowalski-17-ui-prompts.md) — Emil Kowalski (@emilkowalski)
+* 2026-12-14T16:20:11.000Z — [Emil Kowalski: Use mix-blend-mode: plus-lighter for text over colorful backgrounds](ui-craft/emil-kowalski-plus-lighter-text.md) — Emil Kowalski (@emilkowalski)
+* 2026-12-14T22:34:49.000Z — [Eric Zakariasson: Reinventing a repo's SDLC with the Inverted Pyramid of Constraints](hooks-and-skills/eric-zakariasson-agent-sdlc-prompt.md) — Eric Zakariasson (@ericzakariasson)
+* 2026-12-15T17:34:00.000Z — [ClaudeDevs: Automating eval design and hillclimbing without fooling yourself](agent-evals/claude-devs-eval-design-hillclimbing.md) — ClaudeDevs (@ClaudeDevs)
+* 2026-12-16T07:12:53.000Z — [Faiz Intifada: Parametric sidebar polish from five base CSS knobs](design-systems/faizintifada-sidebar-polish-skill.md) — Faiz Intifada (@faizintifada)
 * 2026-12-18T01:57:09.000Z — [Single-token OKLCH tactile CSS buttons](ui-craft/diegohaz-oklch-tactile-buttons.md) — @diegohaz
 * 2026-12-22T12:15:51.000Z — [Fin: Rewrite tests from scratch inside an enforced testing harness](agent-evals/fin-rewrite-test-suite.md) — Brian Scanlan (@brian_scanlan)
 * 2026-12-23 — [Serval design system foundations for coding agents](design-systems/serval-design-system-foundations.md) — Pablo Gupta (@semantic_mess, Serval)

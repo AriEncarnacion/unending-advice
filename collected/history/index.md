@@ -3,6 +3,7 @@
 Immutable snapshots of previous collected entry versions. Search excludes these unless `--history` is set.
 
 * [boris-cherny-how-i-use-claude-code v1](boris-cherny-how-i-use-claude-code/v1.md) - Version 1 snapshot.
+* [claude-devs-approvals-outcome-based-review v1](claude-devs-approvals-outcome-based-review/v1.md) - Version 1 snapshot.
 * [emil-kowalski-composable-ui-skills v1](emil-kowalski-composable-ui-skills/v1.md) - Version 1 snapshot.
 * [jaksen-icon-design-skill v1](jaksen-icon-design-skill/v1.md) - Version 1 snapshot.
 * [thariq-taste-decisions-prompt v1](thariq-taste-decisions-prompt/v1.md) - Version 1 snapshot.

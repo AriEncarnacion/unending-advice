@@ -867,6 +867,407 @@
       "outcome": "skipped",
       "reason": "Closed-source game-dev 2D sprite-stacking showcase with no code release",
       "resource": "https://x.com/BeyondTheBoxCN/status/2132076497749917759"
+    },
+    "2132133101765529905": {
+      "status": "skipped",
+      "reason": "Visual inspiration dump",
+      "author": "poellll",
+      "posted_at": "2026-12-13T15:18:39.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132177275806241047": {
+      "status": "skipped",
+      "reason": "Website mockup video (watched)",
+      "author": "deaconu_victor",
+      "posted_at": "2026-12-13T18:14:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132229864845693385": {
+      "status": "skipped",
+      "reason": "Midjourney aesthetic image showcase",
+      "author": "The_Sycomore",
+      "posted_at": "2026-12-13T21:43:09.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132294232258023530": {
+      "status": "skipped",
+      "reason": "Short whimsical sheep animation",
+      "author": "imcharlsy",
+      "posted_at": "2026-12-14T01:58:55.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132309618462253399": {
+      "status": "skipped",
+      "reason": "UI gimmick showcase, no code (watched)",
+      "author": "yu1dot",
+      "posted_at": "2026-12-14T03:00:04.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132320688971080096": {
+      "status": "skipped",
+      "reason": "zerolang.ai concept teaser (watched)",
+      "author": "ctatedev",
+      "posted_at": "2026-12-14T03:44:03.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132386556660859266": {
+      "status": "skipped",
+      "reason": "2026 rebrands visual roundup",
+      "author": "avstorm",
+      "posted_at": "2026-12-14T08:05:47.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132451577638044081": {
+      "status": "added",
+      "entry": "emil-kowalski-17-ui-prompts",
+      "author": "emilkowalski",
+      "posted_at": "2026-12-14T12:24:09.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132457500255674868": {
+      "status": "skipped",
+      "reason": "Poster artwork showcase",
+      "author": "aest1111",
+      "posted_at": "2026-12-14T12:47:41.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132489196191252992": {
+      "status": "skipped",
+      "reason": "Opinion take on software cloning",
+      "author": "jonallie",
+      "posted_at": "2026-12-14T14:53:38.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132498346229248504": {
+      "status": "skipped",
+      "reason": "2027 design trends image collage",
+      "author": "MotreskuKosta",
+      "posted_at": "2026-12-14T15:30:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132505984111378931": {
+      "status": "skipped",
+      "reason": "Generative artwork piece",
+      "author": "nucleo_art",
+      "posted_at": "2026-12-14T16:00:21.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132510977698783668": {
+      "status": "added",
+      "entry": "emil-kowalski-plus-lighter-text",
+      "author": "emilkowalski",
+      "posted_at": "2026-12-14T16:20:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132541436075950490": {
+      "status": "skipped",
+      "reason": "Android Arch Linux home screen demo",
+      "author": "simonschubert",
+      "posted_at": "2026-12-14T18:21:13.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132547001770181084": {
+      "status": "skipped",
+      "reason": "Personal Claude widget showcase",
+      "author": "dfeinition",
+      "posted_at": "2026-12-14T18:43:20.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132588948274950643": {
+      "status": "skipped",
+      "reason": "One-line quote-tweet reaction",
+      "author": "shadcn",
+      "posted_at": "2026-12-14T21:30:01.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132605256504955043": {
+      "status": "added",
+      "entry": "eric-zakariasson-agent-sdlc-prompt",
+      "author": "ericzakariasson",
+      "posted_at": "2026-12-14T22:34:49.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132607485080903734": {
+      "status": "skipped",
+      "reason": "X Article truncated (403, needs browser)",
+      "author": "barskysworld",
+      "posted_at": "2026-12-14T22:43:41.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132626704933781604": {
+      "status": "skipped",
+      "reason": "Photography / visual art showcase",
+      "author": "solisolsoli",
+      "posted_at": "2026-12-15T00:00:03.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132630514418974764": {
+      "status": "skipped",
+      "reason": "Artwork piece",
+      "author": "safehaven",
+      "posted_at": "2026-12-15T00:15:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132630715208802486": {
+      "status": "skipped",
+      "reason": "Artwork piece",
+      "author": "safehaven",
+      "posted_at": "2026-12-15T00:15:59.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132630862797914304": {
+      "status": "skipped",
+      "reason": "Artwork piece",
+      "author": "safehaven",
+      "posted_at": "2026-12-15T00:16:34.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132634879250645452": {
+      "status": "skipped",
+      "reason": "Opinion reply on app cloning",
+      "author": "ollyrobot",
+      "posted_at": "2026-12-15T00:32:32.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132635379463537078": {
+      "status": "updated",
+      "entry": "claude-devs-approvals-outcome-based-review",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-15T00:34:31.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132683340495175774": {
+      "status": "skipped",
+      "reason": "Physical gadget / toy clip",
+      "author": "jon_408",
+      "posted_at": "2026-12-15T03:45:06.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132725267982626908": {
+      "status": "skipped",
+      "reason": "Art portfolio showcase",
+      "author": "louisdazy",
+      "posted_at": "2026-12-15T06:31:42.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132730173841936894": {
+      "status": "skipped",
+      "reason": "Animated sequence diagram showcase (watched)",
+      "author": "rs545837",
+      "posted_at": "2026-12-15T06:51:12.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132734287703388201": {
+      "status": "skipped",
+      "reason": "Reaction quote-tweet, no technique",
+      "author": "NewUsernameThat",
+      "posted_at": "2026-12-15T07:07:33.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132752711846400049": {
+      "status": "skipped",
+      "reason": "Frosted squircle motion demo (watched)",
+      "author": "craft_120",
+      "posted_at": "2026-12-15T08:20:45.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132778488377565545": {
+      "status": "skipped",
+      "reason": "DialKit curved card prototype (watched)",
+      "author": "greglalle",
+      "posted_at": "2026-12-15T10:03:11.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132780215038571005": {
+      "status": "skipped",
+      "reason": "10 nav ideas visual reel",
+      "author": "koppkev",
+      "posted_at": "2026-12-15T10:10:03.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132781865123840060": {
+      "status": "skipped",
+      "reason": "GM artwork post",
+      "author": "louisdazy",
+      "posted_at": "2026-12-15T10:16:36.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132800357726310692": {
+      "status": "skipped",
+      "reason": "Generic design resource link list",
+      "author": "kail_designs",
+      "posted_at": "2026-12-15T11:30:05.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132812243649896488": {
+      "status": "skipped",
+      "reason": "Clipo product promo video (watched)",
+      "author": "BausPjam",
+      "posted_at": "2026-12-15T12:17:19.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132826027072377036": {
+      "status": "skipped",
+      "reason": "Micrographics visual art showcase",
+      "author": "rafcespedes",
+      "posted_at": "2026-12-15T13:12:05.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132868349537263904": {
+      "status": "skipped",
+      "reason": "GitHub PR artifacts feature announcement",
+      "author": "GHchangelog",
+      "posted_at": "2026-12-15T16:00:15.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132886764851462572": {
+      "status": "skipped",
+      "reason": "Paper components product launch",
+      "author": "stephenhaney",
+      "posted_at": "2026-12-15T17:13:26.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132891939620225367": {
+      "status": "added",
+      "entry": "claude-devs-eval-design-hillclimbing",
+      "author": "ClaudeDevs",
+      "posted_at": "2026-12-15T17:34:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132893694613221523": {
+      "status": "skipped",
+      "reason": "10 glass effects visual gallery",
+      "author": "polymetai",
+      "posted_at": "2026-12-15T17:40:58.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132898005913346269": {
+      "status": "skipped",
+      "reason": "Claude Code /buddy easter egg",
+      "author": "alistaiir",
+      "posted_at": "2026-12-15T17:58:06.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132938328899002600": {
+      "status": "skipped",
+      "reason": "Early visual concept mockups",
+      "author": "keilethh",
+      "posted_at": "2026-12-15T20:38:20.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132939013879435774": {
+      "status": "skipped",
+      "reason": "Generative 3D attention art (watched)",
+      "author": "poetengineer__",
+      "posted_at": "2026-12-15T20:41:03.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2132955113333629352": {
+      "status": "skipped",
+      "reason": "OpenPiano WebGL project launch",
+      "author": "xueqiaoxu",
+      "posted_at": "2026-12-15T21:45:02.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133007274528379291": {
+      "status": "skipped",
+      "reason": "Shopify PR velocity vs incidents chart",
+      "author": "jmwind",
+      "posted_at": "2026-12-16T01:12:18.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133038098212684116": {
+      "status": "skipped",
+      "reason": "Caramel-2 local voice model launch",
+      "author": "naklecha",
+      "posted_at": "2026-12-16T03:14:47.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133098019855782207": {
+      "status": "added",
+      "entry": "faizintifada-sidebar-polish-skill",
+      "author": "faizintifada",
+      "posted_at": "2026-12-16T07:12:53.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133114188453290481": {
+      "status": "skipped",
+      "reason": "Ditther 3D ASCII tool launch",
+      "author": "blurrhaus",
+      "posted_at": "2026-12-16T08:17:08.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133135939358920968": {
+      "status": "skipped",
+      "reason": "Photography / visual art post",
+      "author": "elfilter_a",
+      "posted_at": "2026-12-16T09:43:34.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133170190388981919": {
+      "status": "skipped",
+      "reason": "AI for UI course promo (watched)",
+      "author": "emilkowalski",
+      "posted_at": "2026-12-16T11:59:40.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
+    },
+    "2133170527464464566": {
+      "status": "skipped",
+      "reason": "Sentinel 2 product announcement",
+      "author": "cerspense",
+      "posted_at": "2026-12-16T12:01:00.000Z",
+      "processed_at": "2026-12-30",
+      "batch": 3
     }
-  }
+  },
+  "updated_at": "2026-12-30"
 }
