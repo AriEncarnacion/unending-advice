@@ -46,10 +46,14 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-23 — [Serval design system foundations for coding agents](design-systems/serval-design-system-foundations.md) — Pablo Gupta (@semantic_mess, Serval)
 * 2026-12-23T19:36:09.000Z — [Boris Cherny: How I Use Claude Code Today (12-Part Thread)](hooks-and-skills/boris-cherny-how-i-use-claude-code.md) — Boris Cherny (@bcherny)
   * 2026-12-26T01:44:20.000Z — update v2: Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases.
+* 2026-12-24T09:57:44.000Z — [Luckforest: UI micro-details AI skips by default — safe triangles, hold-to-delete, concentric radii, and tabular-nums](ui-craft/the-luckforest-ui-details-ai-skips.md) — Luckforest (@the_luckforest)
 * 2026-12-24T12:11:22.000Z — [Pure CSS squircles with compensated border-radius](ui-craft/diegohaz-pure-css-squircles.md) — @diegohaz
 * 2026-12-24T20:14:13.000Z — [Theo: Claude Prompts for Codebase Improvements (10 Prompts)](hooks-and-skills/theo-claude-codebase-prompts.md) — Theo (@theo)
+* 2026-12-25T11:35:39.000Z — [Eduard Bodak: Clip-path card slider with position-history lag](ui-craft/eduard-bodak-clip-path-and-history-lag-slider.md) — Eduard Bodak (@eduardbodak)
+  * 2026-12-25T11:35:39.000Z — update v2: Added position-history lag (10ms per slot from center) so flanking cards replay the center card's trajectory like a pulled chain without ever swapping order.
 * 2026-12-26T20:34:44.000Z — [Thariq: Prompt to surface unstated taste and design decisions](hooks-and-skills/thariq-taste-decisions-prompt.md) — Thariq (@trq212)
   * 2026-12-26T20:35:33.000Z — update v2: Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness.
+* 2026-12-27T10:11:28.000Z — [alex (@kostyniuk00): Single-source-of-truth type derivation audit prompt](hooks-and-skills/kostyniuk-derive-types-prompt.md) — alex (@kostyniuk00)
 * 2026-12-28T00:21:52.000Z — [Gregg Berry: Treat your MCP as your company's website for agents](hooks-and-skills/greggberry-mcp-is-your-website.md) — Gregg Berry (@greggberry_)
 * 2026-12-28T17:11:32.000Z — [Hewar: A 13-step agent design process that replaces Figma handoffs](design-systems/hewar-agent-design-process.md) — Hewar (@hewarsaber)
 

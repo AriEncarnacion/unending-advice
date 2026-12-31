@@ -15,6 +15,7 @@
     ],
     "hooks-and-skills": [
       "greggberry-mcp-is-your-website",
+      "kostyniuk-derive-types-prompt",
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
@@ -30,7 +31,9 @@
       "eric-zakariasson-agent-harness-token-efficiency"
     ],
     "ui-craft": [
+      "eduard-bodak-clip-path-and-history-lag-slider",
       "diegohaz-pure-css-squircles",
+      "the-luckforest-ui-details-ai-skips",
       "andreas-user-invalid-form-validation",
       "jh3yy-webgl-funnel-mesh-deformation",
       "diegohaz-oklch-tactile-buttons",
@@ -111,12 +114,25 @@
       "greggberry-mcp-is-your-website"
     ],
     "prompts": [
+      "kostyniuk-derive-types-prompt",
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "claude-devs-eval-design-hillclimbing",
       "eric-zakariasson-agent-sdlc-prompt",
       "emil-kowalski-17-ui-prompts",
       "emil-kowalski-composable-ui-skills"
+    ],
+    "typescript": [
+      "kostyniuk-derive-types-prompt"
+    ],
+    "refactoring": [
+      "kostyniuk-derive-types-prompt"
+    ],
+    "code-quality": [
+      "kostyniuk-derive-types-prompt"
+    ],
+    "type-safety": [
+      "kostyniuk-derive-types-prompt"
     ],
     "taste": [
       "thariq-taste-decisions-prompt",
@@ -131,6 +147,51 @@
     ],
     "prompt-hygiene": [
       "thariq-taste-decisions-prompt"
+    ],
+    "ui-craft": [
+      "eduard-bodak-clip-path-and-history-lag-slider",
+      "the-luckforest-ui-details-ai-skips",
+      "andreas-user-invalid-form-validation",
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "emil-kowalski-plus-lighter-text",
+      "emil-kowalski-17-ui-prompts",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "raksha-ai-ui-motion-prompts",
+      "diegohaz-ui-background-patterns",
+      "birep-llm-ui-smells"
+    ],
+    "css": [
+      "eduard-bodak-clip-path-and-history-lag-slider",
+      "diegohaz-pure-css-squircles",
+      "andreas-user-invalid-form-validation",
+      "diegohaz-oklch-tactile-buttons",
+      "emil-kowalski-plus-lighter-text",
+      "diegohaz-pure-css-rolling-numbers",
+      "andreas-instant-subsequent-tooltips",
+      "diegohaz-css-toolbar-separators",
+      "diegohaz-border-shape-checkbox-card",
+      "diegohaz-ui-background-patterns",
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "clip-path": [
+      "eduard-bodak-clip-path-and-history-lag-slider"
+    ],
+    "animation": [
+      "eduard-bodak-clip-path-and-history-lag-slider",
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "diegohaz-pure-css-rolling-numbers",
+      "njesenberger-two-shape-heart-animation"
+    ],
+    "motion": [
+      "eduard-bodak-clip-path-and-history-lag-slider",
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "faizintifada-sidebar-polish-skill",
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "sliders": [
+      "eduard-bodak-clip-path-and-history-lag-slider"
     ],
     "claude-code": [
       "theo-claude-codebase-prompts",
@@ -167,19 +228,6 @@
     "agent-history": [
       "theo-claude-codebase-prompts"
     ],
-    "css": [
-      "diegohaz-pure-css-squircles",
-      "andreas-user-invalid-form-validation",
-      "diegohaz-oklch-tactile-buttons",
-      "emil-kowalski-plus-lighter-text",
-      "diegohaz-pure-css-rolling-numbers",
-      "andreas-instant-subsequent-tooltips",
-      "diegohaz-css-toolbar-separators",
-      "diegohaz-border-shape-checkbox-card",
-      "diegohaz-ui-background-patterns",
-      "diegohaz-nav-link-gap-dead-zones",
-      "diegohaz-folder-tab-outward-curves"
-    ],
     "squircles": [
       "diegohaz-pure-css-squircles"
     ],
@@ -190,7 +238,21 @@
       "diegohaz-pure-css-squircles"
     ],
     "border-radius": [
-      "diegohaz-pure-css-squircles"
+      "diegohaz-pure-css-squircles",
+      "the-luckforest-ui-details-ai-skips"
+    ],
+    "micro-interactions": [
+      "the-luckforest-ui-details-ai-skips",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "typography": [
+      "the-luckforest-ui-details-ai-skips",
+      "emil-kowalski-plus-lighter-text"
+    ],
+    "menus": [
+      "the-luckforest-ui-details-ai-skips"
     ],
     "agent-workflows": [
       "boris-cherny-how-i-use-claude-code",
@@ -287,29 +349,8 @@
       "andreas-instant-subsequent-tooltips",
       "diegohaz-nav-link-gap-dead-zones"
     ],
-    "ui-craft": [
-      "andreas-user-invalid-form-validation",
-      "jh3yy-webgl-funnel-mesh-deformation",
-      "emil-kowalski-plus-lighter-text",
-      "emil-kowalski-17-ui-prompts",
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "raksha-ai-ui-motion-prompts",
-      "diegohaz-ui-background-patterns",
-      "birep-llm-ui-smells"
-    ],
     "webgl": [
       "jh3yy-webgl-funnel-mesh-deformation"
-    ],
-    "animation": [
-      "jh3yy-webgl-funnel-mesh-deformation",
-      "diegohaz-pure-css-rolling-numbers",
-      "njesenberger-two-shape-heart-animation"
-    ],
-    "motion": [
-      "jh3yy-webgl-funnel-mesh-deformation",
-      "faizintifada-sidebar-polish-skill",
-      "raksha-ai-ui-motion-prompts"
     ],
     "shaders": [
       "jh3yy-webgl-funnel-mesh-deformation"
@@ -393,9 +434,6 @@
     "blend-modes": [
       "emil-kowalski-plus-lighter-text"
     ],
-    "typography": [
-      "emil-kowalski-plus-lighter-text"
-    ],
     "visual-polish": [
       "emil-kowalski-plus-lighter-text"
     ],
@@ -420,11 +458,6 @@
     "svg": [
       "njesenberger-two-shape-heart-animation",
       "jaksen-icon-design-skill"
-    ],
-    "micro-interactions": [
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "andreas-instant-subsequent-tooltips"
     ],
     "vector-geometry": [
       "njesenberger-two-shape-heart-animation"

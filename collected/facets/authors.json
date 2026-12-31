@@ -7,8 +7,14 @@
     "greggberry_": [
       "greggberry-mcp-is-your-website"
     ],
+    "kostyniuk00": [
+      "kostyniuk-derive-types-prompt"
+    ],
     "trq212": [
       "thariq-taste-decisions-prompt"
+    ],
+    "eduardbodak": [
+      "eduard-bodak-clip-path-and-history-lag-slider"
     ],
     "theo": [
       "theo-claude-codebase-prompts"
@@ -22,6 +28,9 @@
       "diegohaz-ui-background-patterns",
       "diegohaz-nav-link-gap-dead-zones",
       "diegohaz-folder-tab-outward-curves"
+    ],
+    "the_luckforest": [
+      "the-luckforest-ui-details-ai-skips"
     ],
     "bcherny": [
       "boris-cherny-how-i-use-claude-code"

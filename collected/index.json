@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 45,
+  "count": 48,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -107,6 +107,52 @@
       "summary": "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how."
     },
     {
+      "id": "kostyniuk-derive-types-prompt",
+      "concept_id": "hooks-and-skills/kostyniuk-derive-types-prompt",
+      "path": "collected/hooks-and-skills/kostyniuk-derive-types-prompt.md",
+      "type": "Collected Advice",
+      "title": "alex (@kostyniuk00): Single-source-of-truth type derivation audit prompt",
+      "description": "A concise post-feature refactoring prompt instructing coding agents to replace unnecessarily redefined types with derived ones (extends, narrowing, Pick, Omit) while explicitly avoiding unnecessary coupling across domain boundaries.",
+      "author": {
+        "display": "alex (@kostyniuk00)",
+        "handle": "kostyniuk00",
+        "x_user_id": "1780250022006665216",
+        "actor": "human:kostyniuk00"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "prompts",
+        "typescript",
+        "refactoring",
+        "code-quality",
+        "type-safety"
+      ],
+      "posted_at": "2026-12-27T10:11:28.000Z",
+      "latest_source_at": "2026-12-27T10:11:28.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "AI coding agents routinely copy-paste and slightly tweak interfaces across API, store, and UI layers, causing silent type drift; instructing the agent to derive types via extends/Pick/Omit while explicitly forbidding unnecessary coupling collapses duplicate definitions without tangling unrelated domains.",
+      "apply_to": [
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/kostyniuk00/status/2137129226398470184"
+      ],
+      "post_ids": [
+        "2137129226398470184"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/kostyniuk-derive-types-prompt.png",
+        "alt": "Dithered blue ink architectural master blueprint prism at top center highlighted in pink, with crisp projection lines branching down into three derived stencil blocks below."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/kostyniuk00/status/2137129226398470184",
+      "date_saved": "2026-12-30",
+      "summary": "A concise post-feature refactoring prompt instructing coding agents to replace unnecessarily redefined types with derived ones (extends, narrowing, Pick, Omit) while explicitly avoiding unnecessary coupling across domain boundaries."
+    },
+    {
       "id": "thariq-taste-decisions-prompt",
       "concept_id": "hooks-and-skills/thariq-taste-decisions-prompt",
       "path": "collected/hooks-and-skills/thariq-taste-decisions-prompt.md",
@@ -156,6 +202,54 @@
       "source_url": "https://x.com/trq212/status/2136923689232855137",
       "date_saved": "2026-12-28",
       "summary": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each."
+    },
+    {
+      "id": "eduard-bodak-clip-path-and-history-lag-slider",
+      "concept_id": "ui-craft/eduard-bodak-clip-path-and-history-lag-slider",
+      "path": "collected/ui-craft/eduard-bodak-clip-path-and-history-lag-slider.md",
+      "type": "Collected Advice",
+      "title": "Eduard Bodak: Clip-path card slider with position-history lag",
+      "description": "Keep every slider card permanently at full size and mask it with clip-path: inset(), then sample a timestamped position history at 10ms per slot from center so outer cards follow the center card like a physical chain without reordering.",
+      "author": {
+        "display": "Eduard Bodak (@eduardbodak)",
+        "handle": "eduardbodak",
+        "x_user_id": "1630698422129897479",
+        "actor": "human:eduardbodak"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "ui-craft",
+        "css",
+        "clip-path",
+        "animation",
+        "motion",
+        "sliders"
+      ],
+      "posted_at": "2026-12-25T11:35:39.000Z",
+      "latest_source_at": "2026-12-25T11:35:39.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 2,
+      "why": "Resizing slider cards distorts embedded media, while lockstep translation feels mechanical and independent springs can overtake each other out of order; pairing full-size clip-path: inset() masking with time-delayed position history gives media-safe expansion plus order-preserving chain follow-through.",
+      "apply_to": [
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/eduardbodak/status/2136051105914130679",
+        "https://x.com/eduardbodak/status/2136425637116072378"
+      ],
+      "post_ids": [
+        "2136051105914130679",
+        "2136425637116072378"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/eduard-bodak-clip-path-and-history-lag-slider.png",
+        "alt": "Dithered blue ink horizontal row of tall film cards viewed through stepped aperture masks, with the center full-height card highlighted in pink leading progressively clipped flanking cards along a trailing motion curve."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/eduardbodak/status/2136425637116072378",
+      "date_saved": "2026-12-30",
+      "summary": "Keep every slider card permanently at full size and mask it with clip-path: inset(), then sample a timestamped position history at 10ms per slot from center so outer cards follow the center card like a physical chain without reordering."
     },
     {
       "id": "theo-claude-codebase-prompts",
@@ -276,6 +370,52 @@
       "source_url": "https://x.com/diegohaz/status/2136072237145104403",
       "date_saved": "2026-12-25",
       "summary": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk."
+    },
+    {
+      "id": "the-luckforest-ui-details-ai-skips",
+      "concept_id": "ui-craft/the-luckforest-ui-details-ai-skips",
+      "path": "collected/ui-craft/the-luckforest-ui-details-ai-skips.md",
+      "type": "Collected Advice",
+      "title": "Luckforest: UI micro-details AI skips by default — safe triangles, hold-to-delete, concentric radii, and tabular-nums",
+      "description": "LLMs ship structurally valid UI that still feels subtly generic because they skip physical and perceptual guardrails: submenu safe triangles, asymmetric hold-to-delete friction, concentric border radii, and tabular-nums for live counters.",
+      "author": {
+        "display": "Luckforest (@the_luckforest)",
+        "handle": "the_luckforest",
+        "x_user_id": "1825395814463868928",
+        "actor": "human:the_luckforest"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "ui-craft",
+        "micro-interactions",
+        "border-radius",
+        "typography",
+        "menus"
+      ],
+      "posted_at": "2026-12-24T09:57:44.000Z",
+      "latest_source_at": "2026-12-24T09:57:44.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "AI-generated interfaces look generically assembled because models omit perceptual and motor-control guardrails humans expect: hover submenus collapse on diagonal cursor travel, destructive clicks fire without friction, nested equal radii bulge at the corners, and live counters jitter horizontally.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/the_luckforest/status/2136038606888481261"
+      ],
+      "post_ids": [
+        "2136038606888481261"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/the-luckforest-ui-details-ai-skips.png",
+        "alt": "Dithered blue ink drafting study pairing nested concentric rounded-corner arcs with a menu box and a pink-highlighted triangular hover-corridor wedge extending toward a submenu."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/the_luckforest/status/2136038606888481261",
+      "date_saved": "2026-12-30",
+      "summary": "LLMs ship structurally valid UI that still feels subtly generic because they skip physical and perceptual guardrails: submenu safe triangles, asymmetric hold-to-delete friction, concentric border radii, and tabular-nums for live counters."
     },
     {
       "id": "boris-cherny-how-i-use-claude-code",
