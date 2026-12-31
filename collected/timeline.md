@@ -34,6 +34,7 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-14T12:24:09.000Z — [Emil Kowalski: 18 targeted UI prompts across five build-and-review phases](hooks-and-skills/emil-kowalski-17-ui-prompts.md) — Emil Kowalski (@emilkowalski)
 * 2026-12-14T16:20:11.000Z — [Emil Kowalski: Use mix-blend-mode: plus-lighter for text over colorful backgrounds](ui-craft/emil-kowalski-plus-lighter-text.md) — Emil Kowalski (@emilkowalski)
 * 2026-12-14T22:34:49.000Z — [Eric Zakariasson: Reinventing a repo's SDLC with the Inverted Pyramid of Constraints](hooks-and-skills/eric-zakariasson-agent-sdlc-prompt.md) — Eric Zakariasson (@ericzakariasson)
+* 2026-12-14T22:43:41.000Z — [Michael Barsky: Give agents six ordered questions to choose spacing](design-systems/barsky-agent-spacing-decision-order.md) — Michael Barsky (@barskysworld)
 * 2026-12-15T17:34:00.000Z — [ClaudeDevs: Automating eval design and hillclimbing without fooling yourself](agent-evals/claude-devs-eval-design-hillclimbing.md) — ClaudeDevs (@ClaudeDevs)
 * 2026-12-16T07:12:53.000Z — [Faiz Intifada: Parametric sidebar polish from five base CSS knobs](design-systems/faizintifada-sidebar-polish-skill.md) — Faiz Intifada (@faizintifada)
 * 2026-12-17T19:07:00.000Z — [ClaudeDevs: Ephemeral vs. living artifacts and saving reusable midputs](hooks-and-skills/claude-devs-ephemeral-vs-living-artifacts.md) — ClaudeDevs (@ClaudeDevs)
@@ -51,6 +52,7 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-24T20:14:13.000Z — [Theo: Claude Prompts for Codebase Improvements (10 Prompts)](hooks-and-skills/theo-claude-codebase-prompts.md) — Theo (@theo)
 * 2026-12-25T11:35:39.000Z — [Eduard Bodak: Clip-path card slider with position-history lag](ui-craft/eduard-bodak-clip-path-and-history-lag-slider.md) — Eduard Bodak (@eduardbodak)
   * 2026-12-25T11:35:39.000Z — update v2: Added position-history lag (10ms per slot from center) so flanking cards replay the center card's trajectory like a pulled chain without ever swapping order.
+* 2026-12-26T07:18:29.000Z — [Addy Osmani: Hand Claude Code bigger work by letting it verify its own results](hooks-and-skills/addyosmani-delegate-bigger-work-to-claude-code.md) — Addy Osmani (@addyosmani)
 * 2026-12-26T20:34:44.000Z — [Thariq: Prompt to surface unstated taste and design decisions](hooks-and-skills/thariq-taste-decisions-prompt.md) — Thariq (@trq212)
   * 2026-12-26T20:35:33.000Z — update v2: Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness.
 * 2026-12-27T10:11:28.000Z — [alex (@kostyniuk00): Single-source-of-truth type derivation audit prompt](hooks-and-skills/kostyniuk-derive-types-prompt.md) — alex (@kostyniuk00)

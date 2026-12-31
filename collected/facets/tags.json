@@ -6,6 +6,7 @@
       "serval-design-system-foundations",
       "savannah-feder-decision-inbox-ux",
       "faizintifada-sidebar-polish-skill",
+      "barsky-agent-spacing-decision-order",
       "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
       "systomic-design-system-lint-rules",
@@ -17,6 +18,7 @@
       "greggberry-mcp-is-your-website",
       "kostyniuk-derive-types-prompt",
       "thariq-taste-decisions-prompt",
+      "addyosmani-delegate-bigger-work-to-claude-code",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
       "claude-devs-rethinking-long-session-best-practices",
@@ -148,6 +150,52 @@
     "prompt-hygiene": [
       "thariq-taste-decisions-prompt"
     ],
+    "claude-code": [
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "theo-claude-codebase-prompts",
+      "boris-cherny-how-i-use-claude-code",
+      "fin-rewrite-test-suite",
+      "claude-devs-rethinking-long-session-best-practices",
+      "raksha-ai-ui-motion-prompts",
+      "claude-devs-unhobbling-agent-harnesses",
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
+    "verification": [
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "boris-cherny-how-i-use-claude-code",
+      "claude-devs-unhobbling-agent-harnesses",
+      "production-agent-patterns"
+    ],
+    "delegation": [
+      "addyosmani-delegate-bigger-work-to-claude-code"
+    ],
+    "skills": [
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "serval-design-system-foundations",
+      "claude-devs-ephemeral-vs-living-artifacts",
+      "faizintifada-sidebar-polish-skill",
+      "claude-devs-eval-design-hillclimbing",
+      "barsky-agent-spacing-decision-order",
+      "emil-kowalski-17-ui-prompts",
+      "pitus-auto-propose-skills-from-repetition",
+      "jaksen-icon-design-skill",
+      "emil-kowalski-composable-ui-skills",
+      "ibelick-extract-taste-skill"
+    ],
+    "hooks": [
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "claude-devs-rethinking-long-session-best-practices",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "cloud-sessions": [
+      "addyosmani-delegate-bigger-work-to-claude-code"
+    ],
+    "code-review": [
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "boris-cherny-how-i-use-claude-code",
+      "claude-devs-rethinking-long-session-best-practices",
+      "claude-devs-approvals-outcome-based-review"
+    ],
     "ui-craft": [
       "eduard-bodak-clip-path-and-history-lag-slider",
       "the-luckforest-ui-details-ai-skips",
@@ -192,15 +240,6 @@
     ],
     "sliders": [
       "eduard-bodak-clip-path-and-history-lag-slider"
-    ],
-    "claude-code": [
-      "theo-claude-codebase-prompts",
-      "boris-cherny-how-i-use-claude-code",
-      "fin-rewrite-test-suite",
-      "claude-devs-rethinking-long-session-best-practices",
-      "raksha-ai-ui-motion-prompts",
-      "claude-devs-unhobbling-agent-harnesses",
-      "mhenrixon-macos-spotlight-exclude-code"
     ],
     "codebase-improvements": [
       "theo-claude-codebase-prompts"
@@ -263,16 +302,6 @@
       "boris-cherny-how-i-use-claude-code",
       "claude-devs-ephemeral-vs-living-artifacts"
     ],
-    "verification": [
-      "boris-cherny-how-i-use-claude-code",
-      "claude-devs-unhobbling-agent-harnesses",
-      "production-agent-patterns"
-    ],
-    "code-review": [
-      "boris-cherny-how-i-use-claude-code",
-      "claude-devs-rethinking-long-session-best-practices",
-      "claude-devs-approvals-outcome-based-review"
-    ],
     "design-principles": [
       "boris-cherny-how-i-use-claude-code"
     ],
@@ -280,6 +309,7 @@
       "serval-design-system-foundations",
       "savannah-feder-decision-inbox-ux",
       "faizintifada-sidebar-polish-skill",
+      "barsky-agent-spacing-decision-order",
       "pitus-auto-propose-skills-from-repetition",
       "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
@@ -290,6 +320,7 @@
     ],
     "tokens": [
       "serval-design-system-foundations",
+      "barsky-agent-spacing-decision-order",
       "ibelick-extract-taste-skill"
     ],
     "surfaces": [
@@ -309,17 +340,6 @@
       "agent-native-ds-compliance-blueprint",
       "production-evals-and-infra",
       "production-agent-patterns"
-    ],
-    "skills": [
-      "serval-design-system-foundations",
-      "claude-devs-ephemeral-vs-living-artifacts",
-      "faizintifada-sidebar-polish-skill",
-      "claude-devs-eval-design-hillclimbing",
-      "emil-kowalski-17-ui-prompts",
-      "pitus-auto-propose-skills-from-repetition",
-      "jaksen-icon-design-skill",
-      "emil-kowalski-composable-ui-skills",
-      "ibelick-extract-taste-skill"
     ],
     "testing": [
       "fin-rewrite-test-suite",
@@ -386,10 +406,6 @@
       "poteto-determinism-over-software-factory",
       "eric-zakariasson-agent-harness-token-efficiency"
     ],
-    "hooks": [
-      "claude-devs-rethinking-long-session-best-practices",
-      "agent-native-ds-compliance-blueprint"
-    ],
     "sandboxing": [
       "claude-devs-rethinking-long-session-best-practices"
     ],
@@ -417,6 +433,12 @@
     ],
     "cost-optimization": [
       "claude-devs-eval-design-hillclimbing"
+    ],
+    "spacing": [
+      "barsky-agent-spacing-decision-order"
+    ],
+    "layout": [
+      "barsky-agent-spacing-decision-order"
     ],
     "sdlc": [
       "eric-zakariasson-agent-sdlc-prompt"

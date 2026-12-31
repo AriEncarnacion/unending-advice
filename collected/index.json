@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 48,
+  "count": 50,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -202,6 +202,56 @@
       "source_url": "https://x.com/trq212/status/2136923689232855137",
       "date_saved": "2026-12-28",
       "summary": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each."
+    },
+    {
+      "id": "addyosmani-delegate-bigger-work-to-claude-code",
+      "concept_id": "hooks-and-skills/addyosmani-delegate-bigger-work-to-claude-code",
+      "path": "collected/hooks-and-skills/addyosmani-delegate-bigger-work-to-claude-code.md",
+      "type": "Collected Advice",
+      "title": "Addy Osmani: Hand Claude Code bigger work by letting it verify its own results",
+      "description": "Twelve practices for delegating larger tasks to Claude Code: teach it to run and test the app, define measurable outcomes, settle unclear decisions up front, run long jobs in the cloud, and review the riskiest changes first.",
+      "author": {
+        "display": "Addy Osmani (@addyosmani)",
+        "handle": "addyosmani",
+        "x_user_id": "35432643",
+        "actor": "human:addyosmani"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "claude-code",
+        "verification",
+        "delegation",
+        "skills",
+        "hooks",
+        "cloud-sessions",
+        "code-review"
+      ],
+      "posted_at": "2026-12-26T07:18:29.000Z",
+      "latest_source_at": "2026-12-26T07:18:29.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Passing tests do not prove that an application starts or works, and every check that only a person can run keeps that person in the loop. Giving Claude the means to start, test, and verify the app itself lets it take on larger outcomes. Broad delegation also risks early wrong guesses and more output than a person can review, so Osmani settles design questions before the run, sets permission boundaries, and reviews the hardest-to-undo changes first.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/addyosmani/status/2136723307953262903"
+      ],
+      "post_ids": [
+        "2136723307953262903"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/addyosmani-delegate-bigger-work-to-claude-code.png",
+        "alt": "Dithered flat blue ink drawing of a closed laptop cabled to a cloud beside a conveyor carrying packages through an inspection gate, with the package under inspection highlighted in pink."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/addyosmani/status/2136723307953262903",
+      "date_saved": "2026-12-30",
+      "summary": "Twelve practices for delegating larger tasks to Claude Code: teach it to run and test the app, define measurable outcomes, settle unclear decisions up front, run long jobs in the cloud, and review the riskiest changes first."
     },
     {
       "id": "eduard-bodak-clip-path-and-history-lag-slider",
@@ -981,6 +1031,52 @@
       "source_url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
       "date_saved": "2026-12-30",
       "summary": "Principles and Claude Code workflows (/claude-api build-eval and /claude-api hillclimb) for building production-mirrored evals with low variance and iteratively optimizing prompts, skills, or model/effort choices against a held-out test set to catch overfitting and broken graders."
+    },
+    {
+      "id": "barsky-agent-spacing-decision-order",
+      "concept_id": "design-systems/barsky-agent-spacing-decision-order",
+      "path": "collected/design-systems/barsky-agent-spacing-decision-order.md",
+      "type": "Collected Advice",
+      "title": "Michael Barsky: Give agents six ordered questions to choose spacing",
+      "description": "Rogo replaced 'keep spacing consistent and use the scale' with six ordered questions that map each relationship between UI elements to one spacing value, then tested the guide both by counting values and through blind design comparisons.",
+      "author": {
+        "display": "Michael Barsky (@barskysworld)",
+        "handle": "barskysworld",
+        "x_user_id": "2100601642290712576",
+        "actor": "human:barskysworld"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "spacing",
+        "tokens",
+        "skills",
+        "layout"
+      ],
+      "posted_at": "2026-12-14T22:43:41.000Z",
+      "latest_source_at": "2026-12-14T22:43:41.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "A numeric spacing scale only limits which values are allowed; it does not say which value to use for which relationship. Designers judge the result visually, while agents treat every value on the scale as equally valid and optimize one screen at a time, so the same icon-and-label pattern ended up with four different gaps across Rogo. Each kind of relationship now has a single spacing value, and the decision depends on the structure of the markup, which an agent can read.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/barskysworld/status/2132607485080903734"
+      ],
+      "post_ids": [
+        "2132607485080903734"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/barsky-agent-spacing-decision-order.png",
+        "alt": "Dithered flat blue ink drawing of four rectangular blocks resting above a ruler, with a pink drafting compass measuring the wide middle gap between them."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/barskysworld/status/2132607485080903734",
+      "date_saved": "2026-12-30",
+      "summary": "Rogo replaced 'keep spacing consistent and use the scale' with six ordered questions that map each relationship between UI elements to one spacing value, then tested the guide both by counting values and through blind design comparisons."
     },
     {
       "id": "eric-zakariasson-agent-sdlc-prompt",
