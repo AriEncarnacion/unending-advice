@@ -1667,7 +1667,631 @@
       "posted_at": "2026-12-21T10:54:21.000Z",
       "processed_at": "2026-12-30",
       "batch": 4
+    },
+    "2135029984951480520": {
+      "status": "skipped",
+      "reason": "indie game dev progress showcase",
+      "author": "@MolemanStudios",
+      "posted_at": "2026-12-21T15:09:50.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135031079199265048": {
+      "status": "skipped",
+      "reason": "Y2K color palette moodboard",
+      "author": "@luusssso",
+      "posted_at": "2026-12-21T15:14:10.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135047100719100274": {
+      "status": "skipped",
+      "reason": "media-only art/visual post",
+      "author": "@UMA_Nero",
+      "posted_at": "2026-12-21T16:17:50.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135050237270274422": {
+      "status": "skipped",
+      "reason": "GitHub commit racing novelty game",
+      "author": "@handotdev",
+      "posted_at": "2026-12-21T16:30:18.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135058569057964237": {
+      "status": "skipped",
+      "reason": "anime fanart illustration",
+      "author": "@khyleri",
+      "posted_at": "2026-12-21T17:03:24.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135099285721289000": {
+      "status": "skipped",
+      "reason": "temporary holiday usage promo",
+      "author": "@ClaudeDevs",
+      "posted_at": "2026-12-21T19:45:12.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135115895060250808": {
+      "status": "skipped",
+      "reason": "reaction/meme post",
+      "author": "@powerbottomdad1",
+      "posted_at": "2026-12-21T20:51:12.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135116727851593773": {
+      "status": "skipped",
+      "reason": "anime soundtrack appreciation clip",
+      "author": "@tiredandlazyass",
+      "posted_at": "2026-12-21T20:54:31.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135131770118909999": {
+      "status": "skipped",
+      "reason": "local Mac computer-use tool launch",
+      "author": "@KamilPyc",
+      "posted_at": "2026-12-21T21:54:17.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135181650703339996": {
+      "status": "skipped",
+      "reason": "visual aesthetic reference thread",
+      "author": "@berriel",
+      "posted_at": "2026-12-22T01:12:29.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135190532184006889": {
+      "status": "skipped",
+      "reason": "hardware/device theming showcase",
+      "author": "@TheReal1000Gex",
+      "posted_at": "2026-12-22T01:47:47.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135224729317638589": {
+      "status": "skipped",
+      "reason": "brand visual teaser",
+      "author": "@unfnshedco",
+      "posted_at": "2026-12-22T04:03:40.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135310663564382463": {
+      "status": "skipped",
+      "reason": "IDM music clip",
+      "author": "@ACIDCLANK",
+      "posted_at": "2026-12-22T09:45:09.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135351189789163930": {
+      "status": "skipped",
+      "reason": "visual art piece",
+      "author": "@poellll",
+      "posted_at": "2026-12-22T12:26:11.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135418085029085250": {
+      "status": "skipped",
+      "reason": "Good Rag v0.4.3 open-source release (watched)",
+      "author": "@jeanxcrj",
+      "posted_at": "2026-12-22T16:52:00.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135421958728647137": {
+      "status": "skipped",
+      "reason": "anime storyboarding appreciation",
+      "author": "@Paccat0",
+      "posted_at": "2026-12-22T17:07:23.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135442430363377797": {
+      "status": "skipped",
+      "reason": "creative art-project tiny LM",
+      "author": "@poetengineer__",
+      "posted_at": "2026-12-22T18:28:44.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135554079753711864": {
+      "status": "skipped",
+      "reason": "Slop Sans novelty OpenType font launch (watched)",
+      "author": "@michael_chomsky",
+      "posted_at": "2026-12-23T01:52:23.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135623395534610462": {
+      "status": "skipped",
+      "reason": "printable sticker pack freebie",
+      "author": "@avikshithrao",
+      "posted_at": "2026-12-23T06:27:50.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135682956836630764": {
+      "status": "skipped",
+      "reason": "Sekiro anime trailer",
+      "author": "@catsuka",
+      "posted_at": "2026-12-23T10:24:30.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135689349635457342": {
+      "status": "skipped",
+      "reason": "Paper micrographics pack promo",
+      "author": "@dariusdan",
+      "posted_at": "2026-12-23T10:49:54.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135843352612327877": {
+      "status": "skipped",
+      "reason": "Paper visual experiment clip",
+      "author": "@JustinPerea",
+      "posted_at": "2026-12-23T21:01:51.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135849436588740867": {
+      "status": "skipped",
+      "reason": "Paper micrographics showcase",
+      "author": "@dariusdan",
+      "posted_at": "2026-12-23T21:26:02.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135855805366997501": {
+      "status": "skipped",
+      "reason": "3D web scene realism showcase",
+      "author": "@plurvlism",
+      "posted_at": "2026-12-23T21:51:20.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135896712476762437": {
+      "status": "skipped",
+      "reason": "Three.js tornado shader showcase",
+      "author": "@threejs",
+      "posted_at": "2026-12-24T00:33:53.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135911141037445429": {
+      "status": "skipped",
+      "reason": "Hatsune Miku media post",
+      "author": "@HatsuneMiku",
+      "posted_at": "2026-12-24T01:31:13.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135938731714740355": {
+      "status": "skipped",
+      "reason": "CRT scanline visual aesthetic clip",
+      "author": "@nuevo_tokyo",
+      "posted_at": "2026-12-24T03:20:52.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2135992301625205145": {
+      "status": "skipped",
+      "reason": "retro anime animation clip",
+      "author": "@MagicalGirlOTD",
+      "posted_at": "2026-12-24T06:53:44.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136027931671666996": {
+      "status": "skipped",
+      "reason": "visual design showcase without technique",
+      "author": "@jolayemiiii",
+      "posted_at": "2026-12-24T09:15:19.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136038606888481261": {
+      "status": "added",
+      "entry": "the-luckforest-ui-details-ai-skips",
+      "author": "@the_luckforest",
+      "posted_at": "2026-12-24T09:57:44.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136051105914130679": {
+      "status": "added",
+      "entry": "eduard-bodak-clip-path-and-history-lag-slider",
+      "author": "@eduardbodak",
+      "posted_at": "2026-12-24T10:47:24.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136059642488738163": {
+      "status": "skipped",
+      "reason": "industrial design color moodboard",
+      "author": "@Saint_n0mad",
+      "posted_at": "2026-12-24T11:21:19.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136059940510777375": {
+      "status": "skipped",
+      "reason": "Blood Native Kit launch announcement",
+      "author": "@dwhitedesign",
+      "posted_at": "2026-12-24T11:22:30.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136065279038029899": {
+      "status": "skipped",
+      "reason": "novelty cat-sound cursor toy",
+      "author": "@bitan_builds",
+      "posted_at": "2026-12-24T11:43:43.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136102568011157818": {
+      "status": "skipped",
+      "reason": "micrographics visual toy",
+      "author": "@DmitryKurash",
+      "posted_at": "2026-12-24T14:11:53.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136114683748761775": {
+      "status": "skipped",
+      "reason": "holiday greeting visual",
+      "author": "@nono_ai_archive",
+      "posted_at": "2026-12-24T15:00:02.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136145543600455753": {
+      "status": "skipped",
+      "reason": "Soft Chrome visual moodboard",
+      "author": "@ljyjeffrey",
+      "posted_at": "2026-12-24T17:02:39.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136149458840911903": {
+      "status": "skipped",
+      "reason": "brand identity showcase",
+      "author": "@jatinthakur009",
+      "posted_at": "2026-12-24T17:18:13.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136156928644698159": {
+      "status": "skipped",
+      "reason": "generative gadget drawing toy",
+      "author": "@pierscowburn",
+      "posted_at": "2026-12-24T17:47:54.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136208420994961522": {
+      "status": "skipped",
+      "reason": "brief opinion on design systems as APIs (no method)",
+      "author": "@dotmariusz",
+      "posted_at": "2026-12-24T21:12:31.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136261210106638686": {
+      "status": "skipped",
+      "reason": "early impression of Blood language",
+      "author": "@mjackson",
+      "posted_at": "2026-12-25T00:42:16.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136388552913261000": {
+      "status": "skipped",
+      "reason": "anime cinematography appreciation",
+      "author": "@eulorei",
+      "posted_at": "2026-12-25T09:08:17.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136398591795384798": {
+      "status": "skipped",
+      "reason": "opal gradient color palette gallery",
+      "author": "@guanmo_ai",
+      "posted_at": "2026-12-25T09:48:11.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136425637116072378": {
+      "status": "added",
+      "entry": "eduard-bodak-clip-path-and-history-lag-slider",
+      "author": "@eduardbodak",
+      "posted_at": "2026-12-25T11:35:39.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136469062402380040": {
+      "status": "skipped",
+      "reason": "ASCII fish generative art",
+      "author": "@enigmatriz",
+      "posted_at": "2026-12-25T14:28:12.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136499992290578812": {
+      "status": "skipped",
+      "reason": "gradient swatch gallery",
+      "author": "@lutzvis",
+      "posted_at": "2026-12-25T16:31:07.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136519109441618348": {
+      "status": "skipped",
+      "reason": "3D cursor timelapse showcase",
+      "author": "@atom63_",
+      "posted_at": "2026-12-25T17:47:04.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136617940510548213": {
+      "status": "skipped",
+      "reason": "Three.js visual demo without breakdown",
+      "author": "@threejs",
+      "posted_at": "2026-12-26T00:19:48.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136645117431967946": {
+      "status": "skipped",
+      "reason": "2013 2D anime sakuga clip",
+      "author": "@GeNimco",
+      "posted_at": "2026-12-26T02:07:47.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136708076258664762": {
+      "status": "skipped",
+      "reason": "rain-controlled synth hardware/UI WIP",
+      "author": "@ko_uncloud",
+      "posted_at": "2026-12-26T06:17:58.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136723307953262903": {
+      "status": "needs_check",
+      "reason": "article body not readable via API",
+      "author": "@addyosmani",
+      "posted_at": "2026-12-26T07:18:29.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136799616368595199": {
+      "status": "skipped",
+      "reason": "texture asset site list",
+      "author": "@swzydzn",
+      "posted_at": "2026-12-26T12:21:43.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2136949110024360068": {
+      "status": "skipped",
+      "reason": "personal visual art showcase",
+      "author": "@jarvinart",
+      "posted_at": "2026-12-26T22:15:45.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137018286793519223": {
+      "status": "skipped",
+      "reason": "personal visual art showcase",
+      "author": "@warpaint2017",
+      "posted_at": "2026-12-27T02:50:38.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137044573209690406": {
+      "status": "skipped",
+      "reason": "short visual/mood post",
+      "author": "@benjix",
+      "posted_at": "2026-12-27T04:35:05.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137059140048679200": {
+      "status": "skipped",
+      "reason": "Serial Experiments Lain anime post",
+      "author": "@KennyLauderdal3",
+      "posted_at": "2026-12-27T05:32:58.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137081376025477282": {
+      "status": "skipped",
+      "reason": "industry prediction take without technique",
+      "author": "@kunchenguid",
+      "posted_at": "2026-12-27T07:01:19.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137107964460966261": {
+      "status": "skipped",
+      "reason": "physical desk robot gadget showcase",
+      "author": "@akshatnerella",
+      "posted_at": "2026-12-27T08:46:58.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137112896102649876": {
+      "status": "skipped",
+      "reason": "media-only art post",
+      "author": "@__causasui",
+      "posted_at": "2026-12-27T09:06:34.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137129226398470184": {
+      "status": "added",
+      "entry": "kostyniuk-derive-types-prompt",
+      "author": "@kostyniuk00",
+      "posted_at": "2026-12-27T10:11:28.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137142868108349569": {
+      "status": "skipped",
+      "reason": "3D wing render showcase",
+      "author": "@erwanrenders",
+      "posted_at": "2026-12-27T11:05:40.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137156892506100223": {
+      "status": "skipped",
+      "reason": "playful cash-pile money input toy (watched)",
+      "author": "@ozkanhancioglu",
+      "posted_at": "2026-12-27T12:01:24.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137160738989072492": {
+      "status": "skipped",
+      "reason": "hype/reaction quote post",
+      "author": "@kimmonismus",
+      "posted_at": "2026-12-27T12:16:41.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137169678640492590": {
+      "status": "skipped",
+      "reason": "curated timer UI inspo clip",
+      "author": "@insporadesign",
+      "posted_at": "2026-12-27T12:52:12.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137175809404383256": {
+      "status": "skipped",
+      "reason": "PS2 memory card nostalgia visual",
+      "author": "@LuisBizarro",
+      "posted_at": "2026-12-27T13:16:34.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137184084099015090": {
+      "status": "needs_check",
+      "reason": "article body not readable via API",
+      "author": "@RhysSullivan",
+      "posted_at": "2026-12-27T13:49:27.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137236204248764563": {
+      "status": "skipped",
+      "reason": "154-byte code-golf MNIST novelty",
+      "author": "@MilesCranmer",
+      "posted_at": "2026-12-27T17:16:33.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137301386228597152": {
+      "status": "skipped",
+      "reason": "ASCII balisong sprite art",
+      "author": "@stackedlol",
+      "posted_at": "2026-12-27T21:35:34.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137362201883423148": {
+      "status": "skipped",
+      "reason": "YouTube Shorts monetization rant/inspo",
+      "author": "@KennyLauderdal3",
+      "posted_at": "2026-12-28T01:37:13.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137399536725512322": {
+      "status": "skipped",
+      "reason": "Wyvrn AI 3D terrain demo",
+      "author": "@avikshithrao",
+      "posted_at": "2026-12-28T04:05:35.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137434644299624625": {
+      "status": "skipped",
+      "reason": "essayistic musing on AI poetry",
+      "author": "@poetengineer__",
+      "posted_at": "2026-12-28T06:25:05.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137553458916151307": {
+      "status": "skipped",
+      "reason": "VFX handheld AR compositing breakdown (watched)",
+      "author": "@ryanvogel",
+      "posted_at": "2026-12-28T14:17:13.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137717905844519226": {
+      "status": "skipped",
+      "reason": "Claude Desktop anti-fraud device-check news update",
+      "author": "@addyosmani",
+      "posted_at": "2026-12-29T01:10:40.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137732748949516356": {
+      "status": "skipped",
+      "reason": "hype feature reaction clip",
+      "author": "@daradoescode",
+      "posted_at": "2026-12-29T02:09:39.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2137957537165234230": {
+      "status": "skipped",
+      "reason": "Studio Bones anime clip",
+      "author": "@blairwitchica",
+      "posted_at": "2026-12-29T17:02:52.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2138123772247105921": {
+      "status": "skipped",
+      "reason": "Minecraft Made in Abyss build showcase",
+      "author": "@_sapphicre_",
+      "posted_at": "2026-12-30T04:03:26.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2138287722460479552": {
+      "status": "skipped",
+      "reason": "Minecraft meme/reaction post",
+      "author": "@AbyssalCraftMap",
+      "posted_at": "2026-12-30T14:54:55.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
+    },
+    "2138325237498528130": {
+      "status": "skipped",
+      "reason": "Flat-to-AR game modding WIP showcase",
+      "author": "@SadlyItsBradley",
+      "posted_at": "2026-12-30T17:23:59.000Z",
+      "checked_at": "2026-12-30T21:30:00-08:00",
+      "batch": 5
     }
   },
-  "updated_at": "2026-12-30"
+  "updated_at": "2026-12-30T21:30:00-08:00"
 }
