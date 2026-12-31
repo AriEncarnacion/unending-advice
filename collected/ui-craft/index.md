@@ -1,5 +1,6 @@
 # December 2026
 
+* [Ana: Scale a UI sound to how much the action matters](anahoward-sound-matches-action-weight.md) - Group interactions into tiers and give each tier its own sound weight, so small frequent taps get a soft tick, normal steps a moderate tone, and big consequential wins a fuller, louder chime.
 * [Eduard Bodak: Clip-path card slider with position-history lag](eduard-bodak-clip-path-and-history-lag-slider.md) - Keep every slider card permanently at full size and mask it with clip-path: inset(), then sample a timestamped position history at 10ms per slot from center so outer cards follow the center card like a physical chain without reordering.
 * [Pure CSS squircles with compensated border-radius](diegohaz-pure-css-squircles.md) - Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk.
 * [Luckforest: UI micro-details AI skips by default — safe triangles, hold-to-delete, concentric radii, and tabular-nums](the-luckforest-ui-details-ai-skips.md) - LLMs ship structurally valid UI that still feels subtly generic because they skip physical and perceptual guardrails: submenu safe triangles, asymmetric hold-to-delete friction, concentric border radii, and tabular-nums for live counters.

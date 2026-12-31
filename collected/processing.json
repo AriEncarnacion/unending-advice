@@ -2291,7 +2291,158 @@
       "posted_at": "2026-12-30T17:23:59.000Z",
       "checked_at": "2026-12-30T21:30:00-08:00",
       "batch": 5
+    },
+    "2138321325336780953": {
+      "status": "skipped",
+      "reason": "Industrial-design trend commentary on translucent products (watched), no reusable technique",
+      "author": "@Canoopsy",
+      "posted_at": "2026-12-30T17:08:26.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137700132573392934": {
+      "status": "skipped",
+      "reason": "Animation meme",
+      "author": "@kind_gunjo",
+      "posted_at": "2026-12-29T00:00:02.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138217653101830641": {
+      "status": "skipped",
+      "reason": "Music clip",
+      "author": "@U2kuwa_P",
+      "posted_at": "2026-12-30T10:16:29.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138230239595503641": {
+      "status": "skipped",
+      "reason": "Security incident report (card skimmer in an icon), news rather than reusable advice for this KB",
+      "author": "@Scott_Helme",
+      "posted_at": "2026-12-30T11:06:30.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138506594661052724": {
+      "status": "skipped",
+      "reason": "Claims about Claude sending data to Sift, news/allegation, not a technique",
+      "author": "@andrewfarah",
+      "posted_at": "2026-12-31T05:24:38.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138458339247833340": {
+      "status": "skipped",
+      "reason": "Claims about Claude sending data to Sift, news/allegation, not a technique",
+      "author": "@DavidRBellamy",
+      "posted_at": "2026-12-31T02:12:53.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138319708894138834": {
+      "status": "skipped",
+      "reason": "ASCII effects tool showcase (watched), no technique explained",
+      "author": "@Skirook",
+      "posted_at": "2026-12-30T17:02:01.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137818846874763491": {
+      "status": "skipped",
+      "reason": "Procedural 3D code-vs-video-model showcase (watched), no technique explained",
+      "author": "@_chinaflow",
+      "posted_at": "2026-12-29T07:51:46.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137972444304466076": {
+      "outcome": "added",
+      "entry_id": "karstenpalmer-speculative-prompt-prefetch",
+      "resource": "https://x.com/KarstenPalmer/status/2137972444304466076",
+      "author": "@KarstenPalmer",
+      "posted_at": "2026-12-29T18:02:06.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137968822795550999": {
+      "status": "skipped",
+      "reason": "Announcement of a daily cybersecurity tips series, no tip in the bookmarked post",
+      "author": "@mlosap",
+      "posted_at": "2026-12-29T17:47:43.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138310644625711169": {
+      "outcome": "added",
+      "entry_id": "anahoward-sound-matches-action-weight",
+      "resource": "https://x.com/anahoward/status/2138310644625711169",
+      "author": "@anahoward",
+      "posted_at": "2026-12-30T16:26:00.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137989763873263957": {
+      "outcome": "added",
+      "entry_id": "ctatedev-tui-shared-behaviors",
+      "resource": "https://x.com/ctatedev/status/2137989763873263957",
+      "author": "@ctatedev",
+      "posted_at": "2026-12-29T19:10:56.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138226792209252801": {
+      "status": "skipped",
+      "reason": "Illustration year-in-review art",
+      "author": "@fv5b9x",
+      "posted_at": "2026-12-30T10:52:48.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138239930627448840": {
+      "status": "skipped",
+      "reason": "PCB art showcase",
+      "author": "@bonecato",
+      "posted_at": "2026-12-30T11:45:00.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2137781021483671948": {
+      "status": "skipped",
+      "reason": "Hardware fish-tank animation showcase (watched), no technique explained",
+      "author": "@KritiDiaries",
+      "posted_at": "2026-12-29T05:21:28.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138424903242236397": {
+      "status": "skipped",
+      "reason": "Animation clip",
+      "author": "@kind_gunjo",
+      "posted_at": "2026-12-31T00:00:01.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138018136653971695": {
+      "outcome": "updated",
+      "entry_id": "theo-claude-codebase-prompts",
+      "version": 2,
+      "resource": "https://x.com/theo/status/2138018136653971695",
+      "author": "@theo",
+      "posted_at": "2026-12-29T21:03:40.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
+    },
+    "2138397215387447458": {
+      "outcome": "updated",
+      "entry_id": "theo-claude-codebase-prompts",
+      "version": 2,
+      "resource": "https://x.com/theo/status/2138397215387447458",
+      "author": "@theo",
+      "posted_at": "2026-12-30T22:10:00.000Z",
+      "processed_at": "2026-12-31",
+      "batch": "daily-2026-12-31"
     }
   },
-  "updated_at": "2026-12-30T21:35:00-08:00"
+  "updated_at": "2026-12-31"
 }

@@ -1,7 +1,28 @@
 {
   "generated_from": "collected entries",
   "categories": {
+    "ui-craft": [
+      "anahoward-sound-matches-action-weight",
+      "eduard-bodak-clip-path-and-history-lag-slider",
+      "diegohaz-pure-css-squircles",
+      "the-luckforest-ui-details-ai-skips",
+      "andreas-user-invalid-form-validation",
+      "jh3yy-webgl-funnel-mesh-deformation",
+      "diegohaz-oklch-tactile-buttons",
+      "emil-kowalski-plus-lighter-text",
+      "diegohaz-pure-css-rolling-numbers",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "andreas-instant-subsequent-tooltips",
+      "diegohaz-css-toolbar-separators",
+      "diegohaz-border-shape-checkbox-card",
+      "aecyy-two-step-3d-glass-icon-prompts",
+      "diegohaz-ui-background-patterns",
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
+    ],
     "design-systems": [
+      "ctatedev-tui-shared-behaviors",
       "hewar-agent-design-process",
       "serval-design-system-foundations",
       "savannah-feder-decision-inbox-ux",
@@ -13,6 +34,14 @@
       "birep-llm-ui-smells",
       "ibelick-extract-taste-skill",
       "agent-native-ds-compliance-blueprint"
+    ],
+    "agent-evals": [
+      "karstenpalmer-speculative-prompt-prefetch",
+      "fin-rewrite-test-suite",
+      "claude-devs-eval-design-hillclimbing",
+      "claude-devs-approvals-outcome-based-review",
+      "poteto-determinism-over-software-factory",
+      "production-evals-and-infra"
     ],
     "hooks-and-skills": [
       "greggberry-mcp-is-your-website",
@@ -32,37 +61,66 @@
       "mhenrixon-macos-spotlight-exclude-code",
       "eric-zakariasson-agent-harness-token-efficiency"
     ],
-    "ui-craft": [
-      "eduard-bodak-clip-path-and-history-lag-slider",
-      "diegohaz-pure-css-squircles",
-      "the-luckforest-ui-details-ai-skips",
-      "andreas-user-invalid-form-validation",
-      "jh3yy-webgl-funnel-mesh-deformation",
-      "diegohaz-oklch-tactile-buttons",
-      "emil-kowalski-plus-lighter-text",
-      "diegohaz-pure-css-rolling-numbers",
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "andreas-instant-subsequent-tooltips",
-      "diegohaz-css-toolbar-separators",
-      "diegohaz-border-shape-checkbox-card",
-      "aecyy-two-step-3d-glass-icon-prompts",
-      "diegohaz-ui-background-patterns",
-      "diegohaz-nav-link-gap-dead-zones",
-      "diegohaz-folder-tab-outward-curves"
-    ],
-    "agent-evals": [
-      "fin-rewrite-test-suite",
-      "claude-devs-eval-design-hillclimbing",
-      "claude-devs-approvals-outcome-based-review",
-      "poteto-determinism-over-software-factory",
-      "production-evals-and-infra"
-    ],
     "legal-tech": [
       "production-agent-patterns"
     ]
   },
   "tags": {
+    "sound-design": [
+      "anahoward-sound-matches-action-weight"
+    ],
+    "micro-interactions": [
+      "anahoward-sound-matches-action-weight",
+      "the-luckforest-ui-details-ai-skips",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "feedback": [
+      "anahoward-sound-matches-action-weight"
+    ],
+    "ux": [
+      "anahoward-sound-matches-action-weight",
+      "andreas-user-invalid-form-validation",
+      "andreas-instant-subsequent-tooltips",
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "design-tokens": [
+      "anahoward-sound-matches-action-weight"
+    ],
+    "behaviors": [
+      "ctatedev-tui-shared-behaviors"
+    ],
+    "headless-components": [
+      "ctatedev-tui-shared-behaviors"
+    ],
+    "accessibility": [
+      "ctatedev-tui-shared-behaviors",
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "terminal-ui": [
+      "ctatedev-tui-shared-behaviors"
+    ],
+    "component-architecture": [
+      "ctatedev-tui-shared-behaviors"
+    ],
+    "latency": [
+      "karstenpalmer-speculative-prompt-prefetch"
+    ],
+    "speculative-execution": [
+      "karstenpalmer-speculative-prompt-prefetch"
+    ],
+    "on-device-models": [
+      "karstenpalmer-speculative-prompt-prefetch"
+    ],
+    "agent-ux": [
+      "karstenpalmer-speculative-prompt-prefetch",
+      "savannah-feder-decision-inbox-ux",
+      "pitus-auto-propose-skills-from-repetition"
+    ],
+    "production-agents": [
+      "karstenpalmer-speculative-prompt-prefetch"
+    ],
     "design-process": [
       "hewar-agent-design-process"
     ],
@@ -280,12 +338,6 @@
       "diegohaz-pure-css-squircles",
       "the-luckforest-ui-details-ai-skips"
     ],
-    "micro-interactions": [
-      "the-luckforest-ui-details-ai-skips",
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "andreas-instant-subsequent-tooltips"
-    ],
     "typography": [
       "the-luckforest-ui-details-ai-skips",
       "emil-kowalski-plus-lighter-text"
@@ -364,20 +416,11 @@
     "validation": [
       "andreas-user-invalid-form-validation"
     ],
-    "ux": [
-      "andreas-user-invalid-form-validation",
-      "andreas-instant-subsequent-tooltips",
-      "diegohaz-nav-link-gap-dead-zones"
-    ],
     "webgl": [
       "jh3yy-webgl-funnel-mesh-deformation"
     ],
     "shaders": [
       "jh3yy-webgl-funnel-mesh-deformation"
-    ],
-    "agent-ux": [
-      "savannah-feder-decision-inbox-ux",
-      "pitus-auto-propose-skills-from-repetition"
     ],
     "decision-inbox": [
       "savannah-feder-decision-inbox-ux"
@@ -469,9 +512,6 @@
       "diegohaz-pure-css-rolling-numbers"
     ],
     "property": [
-      "diegohaz-pure-css-rolling-numbers"
-    ],
-    "accessibility": [
       "diegohaz-pure-css-rolling-numbers"
     ],
     "math": [

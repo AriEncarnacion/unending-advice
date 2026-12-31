@@ -1,9 +1,148 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 50,
+  "count": 53,
   "default_sort": "posted_at_desc",
   "entries": [
+    {
+      "id": "anahoward-sound-matches-action-weight",
+      "concept_id": "ui-craft/anahoward-sound-matches-action-weight",
+      "path": "collected/ui-craft/anahoward-sound-matches-action-weight.md",
+      "type": "Collected Advice",
+      "title": "Ana: Scale a UI sound to how much the action matters",
+      "description": "Group interactions into tiers and give each tier its own sound weight, so small frequent taps get a soft tick, normal steps a moderate tone, and big consequential wins a fuller, louder chime.",
+      "author": {
+        "display": "Ana (@anahoward)",
+        "handle": "anahoward",
+        "x_user_id": "1312161007935029249",
+        "actor": "human:anahoward"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "sound-design",
+        "micro-interactions",
+        "feedback",
+        "ux",
+        "design-tokens"
+      ],
+      "posted_at": "2026-12-30T16:26:00.000Z",
+      "latest_source_at": "2026-12-30T16:26:00.000Z",
+      "saved_at": "2026-12-31",
+      "status": "stable",
+      "version": 1,
+      "why": "Ana states the rule outright: the sound of an action should match how much it matters. Inference: one sound for everything either nags on tiny frequent taps or undersells big wins, so tiering sound weight lets the ear tell the user how consequential the thing they just did was.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/anahoward/status/2138310644625711169"
+      ],
+      "post_ids": [
+        "2138310644625711169"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/anahoward-sound-matches-action-weight.png",
+        "alt": "Dithered row of three hand bells growing from small to very large, with the largest bell in pink."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/anahoward/status/2138310644625711169",
+      "date_saved": "2026-12-31",
+      "summary": "Group interactions into tiers and give each tier its own sound weight, so small frequent taps get a soft tick, normal steps a moderate tone, and big consequential wins a fuller, louder chime."
+    },
+    {
+      "id": "ctatedev-tui-shared-behaviors",
+      "concept_id": "design-systems/ctatedev-tui-shared-behaviors",
+      "path": "collected/design-systems/ctatedev-tui-shared-behaviors.md",
+      "type": "Collected Advice",
+      "title": "Chris Tate: Behaviors as the shared interaction layer, from UI to terminal",
+      "description": "Define interaction logic (focus, typeahead, selection, drag, dismiss) as named behaviors separate from styling, and reuse the same names and composition across surfaces, so anything can be restyled while keyboard and mouse keep working.",
+      "author": {
+        "display": "Chris Tate (@ctatedev)",
+        "handle": "ctatedev",
+        "x_user_id": "152108221",
+        "actor": "human:ctatedev"
+      },
+      "category": "design-systems",
+      "tags": [
+        "behaviors",
+        "headless-components",
+        "accessibility",
+        "terminal-ui",
+        "component-architecture"
+      ],
+      "posted_at": "2026-12-29T19:10:56.000Z",
+      "latest_source_at": "2026-12-29T19:10:56.000Z",
+      "saved_at": "2026-12-31",
+      "status": "stable",
+      "version": 1,
+      "why": "Chris says outright that once behaviors are separate you can restyle anything and keyboard and mouse still work. Inference: keeping the same behavior names and composition as UI SDK means one interaction vocabulary carries across web and terminal, so people and agents learn it once.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/ctatedev/status/2137989763873263957"
+      ],
+      "post_ids": [
+        "2137989763873263957"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/ctatedev-tui-shared-behaviors.png",
+        "alt": "Dithered top-down view of an exposed pink latch mechanism with three different door handles (ornate lever, round knob, bar pull) around it."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/ctatedev/status/2137989763873263957",
+      "date_saved": "2026-12-31",
+      "summary": "Define interaction logic (focus, typeahead, selection, drag, dismiss) as named behaviors separate from styling, and reuse the same names and composition across surfaces, so anything can be restyled while keyboard and mouse keep working."
+    },
+    {
+      "id": "karstenpalmer-speculative-prompt-prefetch",
+      "concept_id": "agent-evals/karstenpalmer-speculative-prompt-prefetch",
+      "path": "collected/agent-evals/karstenpalmer-speculative-prompt-prefetch.md",
+      "type": "Collected Advice",
+      "title": "Karsten Palmer: Predict the final prompt while the user types, and pre-run the model",
+      "description": "A tiny on-device model reads typing cadence, cursor moves, and paste events and outputs a 0-1 confidence that the current text is the prompt the user will send; crossing thresholds triggers small-model pre-processing and then the full LLM call before the user hits send.",
+      "author": {
+        "display": "Karsten Palmer (@KarstenPalmer)",
+        "handle": "KarstenPalmer",
+        "x_user_id": "1969785767989002240",
+        "actor": "human:KarstenPalmer"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "latency",
+        "speculative-execution",
+        "on-device-models",
+        "agent-ux",
+        "production-agents"
+      ],
+      "posted_at": "2026-12-29T18:02:06.000Z",
+      "latest_source_at": "2026-12-29T18:02:06.000Z",
+      "saved_at": "2026-12-31",
+      "status": "stable",
+      "version": 1,
+      "why": "Karsten says frontier models are capable but he spends more time waiting than working, so he moves the wait before the send: predict when the typed text is final and start the work early. He runs the predictor on-device so it takes under a millisecond and no data leaves the device.",
+      "apply_to": [
+        "code",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/KarstenPalmer/status/2137972444304466076"
+      ],
+      "post_ids": [
+        "2137972444304466076"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/karstenpalmer-speculative-prompt-prefetch.png",
+        "alt": "Dithered typewriter with a half-typed page and a stopwatch, beside a pink envelope already waiting in a wire outbox tray."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/KarstenPalmer/status/2137972444304466076",
+      "date_saved": "2026-12-31",
+      "summary": "A tiny on-device model reads typing cadence, cursor moves, and paste events and outputs a 0-1 confidence that the current text is the prompt the user will send; crossing thresholds triggers small-model pre-processing and then the full LLM call before the user hits send."
+    },
     {
       "id": "hewar-agent-design-process",
       "concept_id": "design-systems/hewar-agent-design-process",
@@ -326,10 +465,10 @@
         "agent-history"
       ],
       "posted_at": "2026-12-24T20:14:13.000Z",
-      "latest_source_at": "2026-12-24T20:14:17.000Z",
+      "latest_source_at": "2026-12-30T22:10:00.000Z",
       "saved_at": "2026-12-26",
       "status": "stable",
-      "version": 1,
+      "version": 2,
       "why": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper.",
       "apply_to": [
         "skills",
@@ -349,7 +488,9 @@
         "https://x.com/theo/status/2136193765660610755",
         "https://x.com/theo/status/2136193767246094538",
         "https://x.com/theo/status/2136193768747589704",
-        "https://x.com/theo/status/2136193769913581966"
+        "https://x.com/theo/status/2136193769913581966",
+        "https://x.com/theo/status/2138018136653971695",
+        "https://x.com/theo/status/2138397215387447458"
       ],
       "post_ids": [
         "2136193752117252340",
@@ -363,7 +504,9 @@
         "2136193765660610755",
         "2136193767246094538",
         "2136193768747589704",
-        "2136193769913581966"
+        "2136193769913581966",
+        "2138018136653971695",
+        "2138397215387447458"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/theo-claude-codebase-prompts.png",

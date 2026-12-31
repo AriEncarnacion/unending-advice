@@ -114,6 +114,22 @@ sources:
     x-ua-published-at: 2026-12-24T20:14:17.000Z
     x-ua-author-id: "786375418685165568"
     x-ua-conversation-id: "2136193752117252340"
+  - id: x-2138018136653971695
+    resource: https://x.com/theo/status/2138018136653971695
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2138018136653971695"
+    x-ua-published-at: 2026-12-29T21:03:40.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2138018136653971695"
+  - id: x-2138397215387447458
+    resource: https://x.com/theo/status/2138397215387447458
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2138397215387447458"
+    x-ua-published-at: 2026-12-30T22:10:00.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2138397215387447458"
 x-ua-id: theo-claude-codebase-prompts
 x-ua-entry-kind: collected
 x-ua-category: hooks-and-skills
@@ -124,7 +140,7 @@ x-ua-author:
   actor: human:theo
 x-ua-posted-at: 2026-12-24T20:14:13.000Z
 x-ua-posted-at-basis: x-2136193752117252340
-x-ua-latest-source-at: 2026-12-24T20:14:17.000Z
+x-ua-latest-source-at: 2026-12-30T22:10:00.000Z
 x-ua-saved-at: 2026-12-26
 x-ua-apply-to:
   - skills
@@ -142,7 +158,7 @@ x-ua-thumbnail:
   resource: /assets/thumbnails/theo-claude-codebase-prompts.png
   alt: Dithered pink magnifying glass over tangled blue parts beside a
     compartmented tray of sorted pieces.
-x-ua-version: 1
+x-ua-version: 2
 x-ua-revisions:
   - version: 1
     type: create
@@ -155,9 +171,23 @@ x-ua-revisions:
       hidden 10x performance wins, turn agent history into evals, audit slop,
       cut cost and wait time, close stale PRs and issues, purge useless unit
       tests, and make CI faster and cheaper."
+  - version: 2
+    type: update
+    source: x-2138018136653971695
+    posted-at: 2026-12-29T21:03:40.000Z
+    recorded-at: 2026-12-31
+    author: human:theo
+    change: Added Theo's quote of a reader's 865x speedup from running one of his prompts, and his Dec 30 post that he turned off agent memory and history features in Claude Code and Codex, with a caveat on how that sits next to prompt 1.
+    why: "Theo shares the 865x result as proof the measure-first hunts pay off ('865x win from running one of my prompts, wow!'). On memory, the post he quotes says history adds cruft to the context and makes the model dumber; Theo says he turned both features off months ago and never missed them."
+    needs_check:
+      - "Which prompt produced the 865x win. Theo does not say; the quoted results table is headed 'Workload (including bad conditions)', which matches prompt 4's 'Test the bad conditions too', so prompt 4 is inferred."
+      - "Whether Theo's memory/history post contradicts prompt 1. Inference: prompt 1 keeps session history on disk for later audits, while the Dec 30 post is about features that feed past sessions back into the agent's context. Theo has not reconciled the two."
+x-ua-updated-at: 2026-12-31
 ---
 
 # Theo: Claude Prompts for Codebase Improvements (10 Prompts)
+
+> Updated 2026-12-31 (v2)
 
 Source: [opening post](https://x.com/theo/status/2136193752117252340) · [@theo](https://x.com/theo) · Dec 24, 2026 · 10 prompt suggestions plus opening and closing posts
 
@@ -170,6 +200,12 @@ Opening ([post](https://x.com/theo/status/2136193752117252340)):
 > Combined with the 2x limit boost, it's genuinely hard to use up your limits right now.
 > 
 > Gonna dump a bunch of prompts below that can improve most codebases for you and your agents :) https://t.co/V4wFRypiXB
+
+## Why (v2 update)
+
+Theo quoted a reader's results table with an 865x speedup and wrote "865x win from running one of my prompts, wow!", using it as proof that the measure-first hunts find real wins. *Inference, not stated by Theo:* the table is headed "Workload (including bad conditions)" and lists before/after timings for hung and slow network cases, which matches the 10x hunt's "Measure what happens today" and "Test the bad conditions too."
+
+On Dec 30 he also said agent "memory" and history features "are largely a negative in both Claude Code and Codex. I turned them both off months ago and I've never missed them." The post he quoted says history "adds cruft to the context and makes the model dumber." *Inference:* that is about past sessions being fed back into the agent's context. Prompt 1 is about keeping history on disk so later audits have something to read. Theo has not said how the two fit together.
 
 ## Core Takeaway
 
@@ -350,6 +386,8 @@ Closing ([post](https://x.com/theo/status/2136193769913581966)):
 
 ## Caveats / Gotchas
 
+As of Dec 30, 2026, Theo keeps agent memory and history features turned off in Claude Code and Codex because past-session context adds cruft ([post](https://x.com/theo/status/2138397215387447458)). If you run prompt 1, keep history stored for audits without letting it load back into the agent's context. That split is an inference, not something Theo stated.
+
 The opening post is tied to a Claude subscription reset that expired about 12 hours later, plus a 2x limit boost. That timing is not part of the prompts themselves. The performance hunt says it is inspired by a @tobi prompt. The PR and issue cleanup says to show totals and examples before closing anything, leave anything a maintainer touched in the last 7 days alone, and lean toward closing. The cost-and-performance prompt says to merge easy wins with no downside, but anything that touches billing, auth, migrations, or deleting data waits for a person. The CI prompt says not to auto-merge low-risk wins until permission is given. Several prompts ask for many parallel agents, and the PR cleanup specifically says to use about 30 agents at a time while watching RAM and CPU.
 
 ## How to Apply
@@ -358,3 +396,7 @@ The opening post is tied to a Claude subscription reset that expired about 12 ho
 - **Hooks:** Use the check-in loop from the 10x hunt: every 1-2 hours, if the thread has stalled, send the follow-up that tells it to keep hunting and to lower risk on open PRs. Keep approval gates for closing PRs and issues, and for merging billing, auth, migration, or data-deletion changes.
 - **Plan files:** Record the label each hunt should put on PRs (`COMPUTE WINS`, `TOOL CALL WINS`, `10WH (10x Win Hunt)`, `CI Win`), the ranking by win size and risk, and the stop conditions, such as two empty rounds on cost savings.
 - **Code / repo docs:** Run the prompts against the repo and require before-and-after numbers. Preserve agent history for at least 6 months so later audits of compute, tool calls, and failures have something to read.
+
+## Revision history
+
+- v2 · 2026-12-31 · update · cause: Theo's [865x quote](https://x.com/theo/status/2138018136653971695) and his [post on turning off memory and history](https://x.com/theo/status/2138397215387447458). Added the field result (prompt inferred as the 10x hunt) and a caveat separating stored history from context-loading memory features. Why: Theo shares the result as proof the measured hunts work, and turns memory off because past-session context adds cruft.
