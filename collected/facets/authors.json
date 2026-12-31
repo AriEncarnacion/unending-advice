@@ -1,6 +1,15 @@
 {
   "generated_from": "collected entries",
   "authors": {
+    "anahoward": [
+      "anahoward-sound-matches-action-weight"
+    ],
+    "ctatedev": [
+      "ctatedev-tui-shared-behaviors"
+    ],
+    "KarstenPalmer": [
+      "karstenpalmer-speculative-prompt-prefetch"
+    ],
     "hewarsaber": [
       "hewar-agent-design-process"
     ],
