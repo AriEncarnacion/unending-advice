@@ -367,6 +367,256 @@
     "2137326363421872508": {
       "outcome": "excluded",
       "reason": "Always exclude this Thariq post by ID."
+    },
+    "2102853511637774551": {
+      "outcome": "added",
+      "entry_id": "eric-zakariasson-agent-harness-token-efficiency",
+      "resource": "https://x.com/ericzakariasson/status/2102853511637774551"
+    },
+    "2108697834581340358": {
+      "outcome": "skipped",
+      "reason": "High-level opinion musing on 'skill compression' with no concrete reusable technique",
+      "resource": "https://x.com/poteto/status/2108697834581340358"
+    },
+    "2112637201033138656": {
+      "outcome": "skipped",
+      "reason": "Mac app product launch announcement (Toolbox for Mac)",
+      "resource": "https://x.com/nerdynikhil/status/2112637201033138656"
+    },
+    "2121467426705727776": {
+      "outcome": "skipped",
+      "reason": "Casual image/meme post ('who's your favorite')",
+      "resource": "https://x.com/safehaven/status/2121467426705727776"
+    },
+    "2123164007423176947": {
+      "outcome": "skipped",
+      "reason": "In-person event announcement (SF Design Chat XI)",
+      "resource": "https://x.com/soleio/status/2123164007423176947"
+    },
+    "2123181907903156514": {
+      "outcome": "skipped",
+      "reason": "Merchandise/t-shirt showcase post",
+      "resource": "https://x.com/safehaven/status/2123181907903156514"
+    },
+    "2124447266631278711": {
+      "outcome": "skipped",
+      "reason": "Creative coding path-tracer art demo",
+      "resource": "https://x.com/andreasgysin/status/2124447266631278711"
+    },
+    "2124806474492723244": {
+      "outcome": "skipped",
+      "reason": "Open-source library release announcement (Liquid Glass on UI SDK)",
+      "resource": "https://x.com/bilalgursen777/status/2124806474492723244"
+    },
+    "2125731699208470564": {
+      "outcome": "skipped",
+      "reason": "Music/audio clip post",
+      "resource": "https://x.com/manapool_/status/2125731699208470564"
+    },
+    "2128353576774939074": {
+      "outcome": "skipped",
+      "reason": "UI inspiration gallery repost (invoice signing flow) with no technique breakdown",
+      "resource": "https://x.com/insporadesign/status/2128353576774939074"
+    },
+    "2128482685714837748": {
+      "outcome": "skipped",
+      "reason": "Product announcement (ui-sdk available in shadcn/ui)",
+      "resource": "https://x.com/shadcn/status/2128482685714837748"
+    },
+    "2128715951101350241": {
+      "outcome": "skipped",
+      "reason": "Visual inspiration repost (dither waves) with no technique breakdown",
+      "resource": "https://x.com/insporadesign/status/2128715951101350241"
+    },
+    "2128766346716500384": {
+      "outcome": "added",
+      "entry_id": "ibelick-extract-taste-skill",
+      "resource": "https://x.com/Ibelick/status/2128766346716500384"
+    },
+    "2128856301140942946": {
+      "outcome": "skipped",
+      "reason": "Traffic milestone/growth update post for inspora.design",
+      "resource": "https://x.com/neropursue/status/2128856301140942946"
+    },
+    "2128919667616219251": {
+      "outcome": "skipped",
+      "reason": "Digital art / NFT exhibition post",
+      "resource": "https://x.com/elfilter_a/status/2128919667616219251"
+    },
+    "2128946725180293475": {
+      "outcome": "skipped",
+      "reason": "Short hype reaction video ('Ditther 2.0 is insane') with no technique",
+      "resource": "https://x.com/blurrhaus/status/2128946725180293475"
+    },
+    "2129012112865308988": {
+      "outcome": "skipped",
+      "reason": "Wallpaper product promo for iPhone Duo",
+      "resource": "https://x.com/Delistish/status/2129012112865308988"
+    },
+    "2129172036773900725": {
+      "outcome": "skipped",
+      "reason": "WebXR Three.js creative coding showcase demo ('Move by Hand')",
+      "resource": "https://x.com/nagasawa_item/status/2129172036773900725"
+    },
+    "2129235504319369569": {
+      "outcome": "skipped",
+      "reason": "Storm photography / barometer color art post",
+      "resource": "https://x.com/GlitterPixely/status/2129235504319369569"
+    },
+    "2129440743836250598": {
+      "outcome": "skipped",
+      "reason": "UI inspiration repost (deployment deck cards) with no technique breakdown",
+      "resource": "https://x.com/insporadesign/status/2129440743836250598"
+    },
+    "2129446598543659341": {
+      "outcome": "skipped",
+      "reason": "Color palette carousel (10 dragon palettes)",
+      "resource": "https://x.com/avikshithrao/status/2129446598543659341"
+    },
+    "2129516269414326627": {
+      "outcome": "skipped",
+      "reason": "UI inspiration repost (Lift to pay) with no technique breakdown",
+      "resource": "https://x.com/insporadesign/status/2129516269414326627"
+    },
+    "2129609420149809417": {
+      "outcome": "added",
+      "entry_id": "birep-llm-ui-smells",
+      "resource": "https://x.com/newsycombinator/status/2129609420149809417"
+    },
+    "2129676458394317216": {
+      "outcome": "skipped",
+      "reason": "Color palette carousel (10 Japanese architecture palettes)",
+      "resource": "https://x.com/avikshithrao/status/2129676458394317216"
+    },
+    "2129685221671113043": {
+      "outcome": "added",
+      "entry_id": "diegohaz-folder-tab-outward-curves",
+      "resource": "https://x.com/diegohaz/status/2129685221671113043"
+    },
+    "2129908309536985274": {
+      "outcome": "skipped",
+      "reason": "Font list showcase ('Fonts for designers')",
+      "resource": "https://x.com/kail_designs/status/2129908309536985274"
+    },
+    "2129943822071111845": {
+      "outcome": "added",
+      "entry_id": "systomic-design-system-lint-rules",
+      "resource": "https://x.com/n___vc/status/2129943822071111845"
+    },
+    "2129989682586849655": {
+      "outcome": "skipped",
+      "reason": "Visual material showcase ('clean glass materials') with no technique",
+      "resource": "https://x.com/volkanakielle/status/2129989682586849655"
+    },
+    "2129995311670051095": {
+      "outcome": "added",
+      "entry_id": "diegohaz-nav-link-gap-dead-zones",
+      "resource": "https://x.com/diegohaz/status/2129995311670051095"
+    },
+    "2130045096527892760": {
+      "outcome": "skipped",
+      "reason": "Brief product link share (Google Stitch Loop) with no reusable technique",
+      "resource": "https://x.com/tokumin/status/2130045096527892760"
+    },
+    "2130231612650774952": {
+      "outcome": "skipped",
+      "reason": "Color palette carousel (10 aqua splash palettes)",
+      "resource": "https://x.com/avikshithrao/status/2130231612650774952"
+    },
+    "2130233422492901548": {
+      "outcome": "skipped",
+      "reason": "Short personal app demo video (digital diary made with Claude)",
+      "resource": "https://x.com/nono_ai_archive/status/2130233422492901548"
+    },
+    "2130299058782609603": {
+      "outcome": "added",
+      "entry_id": "poteto-determinism-over-software-factory",
+      "resource": "https://x.com/BrenBuilds/status/2130299058782609603"
+    },
+    "2130336341057733072": {
+      "outcome": "skipped",
+      "reason": "Hype reshare of liquidglass.onemorethink.dev",
+      "resource": "https://x.com/AinreekAI/status/2130336341057733072"
+    },
+    "2130360666838217075": {
+      "outcome": "skipped",
+      "reason": "Visual text-effects showcase video with no code or technique breakdown",
+      "resource": "https://x.com/YousufSoomroDev/status/2130360666838217075"
+    },
+    "2130361566247735634": {
+      "outcome": "added",
+      "entry_id": "mhenrixon-macos-spotlight-exclude-code",
+      "resource": "https://x.com/mhenrixon/status/2130361566247735634"
+    },
+    "2130377920824877172": {
+      "outcome": "added",
+      "entry_id": "claude-devs-unhobbling-agent-harnesses",
+      "resource": "https://x.com/ClaudeDevs/status/2130377920824877172"
+    },
+    "2130463029305151597": {
+      "outcome": "added",
+      "entry_id": "diegohaz-ui-background-patterns",
+      "resource": "https://x.com/diegohaz/status/2130463029305151597"
+    },
+    "2130505215350849861": {
+      "outcome": "skipped",
+      "reason": "Short visual design exploration demo (thinking state) with no technique breakdown",
+      "resource": "https://x.com/AadiChowdhury7/status/2130505215350849861"
+    },
+    "2130587785329582416": {
+      "outcome": "skipped",
+      "reason": "Visual art style exploration ('Pointilism')",
+      "resource": "https://x.com/MeganeJon/status/2130587785329582416"
+    },
+    "2130591707519697216": {
+      "outcome": "skipped",
+      "reason": "Icon library product promo (Nucleo)",
+      "resource": "https://x.com/Abmankendrick/status/2130591707519697216"
+    },
+    "2130650764616114340": {
+      "outcome": "added",
+      "entry_id": "raksha-ai-ui-motion-prompts",
+      "resource": "https://x.com/rakshaa_t/status/2130650764616114340"
+    },
+    "2130680254985609481": {
+      "outcome": "skipped",
+      "reason": "Tool stack promo (Grainient.supply + Aligncanvas.com)",
+      "resource": "https://x.com/basit_designs/status/2130680254985609481"
+    },
+    "2130684034498076713": {
+      "outcome": "added",
+      "entry_id": "sanity-files-in-mcp",
+      "resource": "https://x.com/ai_ftw_/status/2130684034498076713"
+    },
+    "2130738235211129256": {
+      "outcome": "skipped",
+      "reason": "Product feature announcement (Claude Explore for artifacts)",
+      "resource": "https://x.com/claudeai/status/2130738235211129256"
+    },
+    "2130739470605635925": {
+      "outcome": "added",
+      "entry_id": "aecyy-two-step-3d-glass-icon-prompts",
+      "resource": "https://x.com/aecyydesign/status/2130739470605635925"
+    },
+    "2130752264398635400": {
+      "outcome": "skipped",
+      "reason": "Font list carousel (6 free fonts)",
+      "resource": "https://x.com/AmandaSartini/status/2130752264398635400"
+    },
+    "2130752737721614486": {
+      "outcome": "skipped",
+      "reason": "Image-only art/photo post with no text",
+      "resource": "https://x.com/textrnr/status/2130752737721614486"
+    },
+    "2130761084772479164": {
+      "outcome": "skipped",
+      "reason": "Gradient palette carousel (10 Japanese-inspired gradients)",
+      "resource": "https://x.com/rubenhume/status/2130761084772479164"
+    },
+    "2130774970662006792": {
+      "outcome": "skipped",
+      "reason": "Viral creative-coding demo reshare (Python lakeside seasons)",
+      "resource": "https://x.com/0xrinx/status/2130774970662006792"
     }
   }
 }
