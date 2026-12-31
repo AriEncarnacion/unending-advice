@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 35,
+  "count": 40,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -509,6 +509,250 @@
       "summary": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish."
     },
     {
+      "id": "faizintifada-sidebar-polish-skill",
+      "concept_id": "design-systems/faizintifada-sidebar-polish-skill",
+      "path": "collected/design-systems/faizintifada-sidebar-polish-skill.md",
+      "type": "Collected Advice",
+      "title": "Faiz Intifada: Parametric sidebar polish from five base CSS knobs",
+      "description": "An open-source /sidebar-polish skill (julianromli/ai-skills) that derives every sidebar coordinate from five base CSS custom properties on the app shell so icons share one vertical spine, right controls mirror the left, rows touch cleanly, and collapsing to an icon rail moves icons 0px.",
+      "author": {
+        "display": "Faiz Intifada (@faizintifada)",
+        "handle": "faizintifada",
+        "x_user_id": "1181249614550192132",
+        "actor": "human:faizintifada"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "css-tokens",
+        "navigation",
+        "motion",
+        "skills",
+        "alignment"
+      ],
+      "posted_at": "2026-12-16T07:12:53.000Z",
+      "latest_source_at": "2026-12-16T07:12:53.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Hand-tuned pixel offsets in sidebars inevitably drift across headers, nav rows, footers, and collapsed rails — causing misaligned icons, mismatched top-bar midlines, and visible 8px icon jumps during collapse; deriving every coordinate from five base CSS custom properties on the app shell locks icons onto one vertical spine, mirrors right controls automatically, and keeps icons stationary (0px shift) when collapsing.",
+      "apply_to": [
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/faizintifada/status/2133098019855782207",
+        "https://github.com/julianromli/ai-skills/blob/main/skills/sidebar-polish/SKILL.md",
+        "https://github.com/julianromli/ai-skills"
+      ],
+      "post_ids": [
+        "2133098019855782207"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/faizintifada-sidebar-polish-skill.png",
+        "alt": "Dithered blue ink drawing of a drafting T-square and pink-highlighted vertical plumb spine aligned along a sliding cabinet drawer frame with a curved guide rail."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://github.com/julianromli/ai-skills",
+      "date_saved": "2026-12-30",
+      "summary": "An open-source /sidebar-polish skill (julianromli/ai-skills) that derives every sidebar coordinate from five base CSS custom properties on the app shell so icons share one vertical spine, right controls mirror the left, rows touch cleanly, and collapsing to an icon rail moves icons 0px."
+    },
+    {
+      "id": "claude-devs-eval-design-hillclimbing",
+      "concept_id": "agent-evals/claude-devs-eval-design-hillclimbing",
+      "path": "collected/agent-evals/claude-devs-eval-design-hillclimbing.md",
+      "type": "Collected Advice",
+      "title": "ClaudeDevs: Automating eval design and hillclimbing without fooling yourself",
+      "description": "Principles and Claude Code workflows (/claude-api build-eval and /claude-api hillclimb) for building production-mirrored evals with low variance and iteratively optimizing prompts, skills, or model/effort choices against a held-out test set to catch overfitting and broken graders.",
+      "author": {
+        "display": "ClaudeDevs (@ClaudeDevs)",
+        "handle": "ClaudeDevs",
+        "x_user_id": "2024518793679294464",
+        "actor": "human:ClaudeDevs"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "evals",
+        "hillclimbing",
+        "overfitting",
+        "prompts",
+        "skills",
+        "cost-optimization"
+      ],
+      "posted_at": "2026-12-15T17:34:00.000Z",
+      "latest_source_at": "2026-12-15T17:34:00.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Automated optimization easily fools teams when evals sample one model's failure fingerprint, suffer high run-to-run noise, or leak benchmark quirks into the harness; enforcing four eval properties, splitting train/test cases, checking noise floors before climbing, and auditing stalled failures turns hillclimbing into a disciplined way to boost accuracy or cut cost by 5x without overfitting.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/ClaudeDevs/status/2132891939620225367",
+        "https://x.com/ClaudeDevs/status/2132891940001849471",
+        "https://claude.dev/blog/automating-eval-design-and-hillclimbing/"
+      ],
+      "post_ids": [
+        "2132891939620225367",
+        "2132891940001849471"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/claude-devs-eval-design-hillclimbing.png",
+        "alt": "Dithered blue ink drawing of a stepped contour ridge with a pink-highlighted surveyor's flag at the summit beside a plumb bob and split-tray balance scale."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://claude.dev/blog/automating-eval-design-and-hillclimbing/",
+      "date_saved": "2026-12-30",
+      "summary": "Principles and Claude Code workflows (/claude-api build-eval and /claude-api hillclimb) for building production-mirrored evals with low variance and iteratively optimizing prompts, skills, or model/effort choices against a held-out test set to catch overfitting and broken graders."
+    },
+    {
+      "id": "eric-zakariasson-agent-sdlc-prompt",
+      "concept_id": "hooks-and-skills/eric-zakariasson-agent-sdlc-prompt",
+      "path": "collected/hooks-and-skills/eric-zakariasson-agent-sdlc-prompt.md",
+      "type": "Collected Advice",
+      "title": "Eric Zakariasson: Reinventing a repo's SDLC with the Inverted Pyramid of Constraints",
+      "description": "A two-phase audit-and-execution prompt that turns a repository into a self-verifying environment for coding agents by pushing recurring guidance up from human review comments and prose rules into types, linters, CI gates, and cleaner APIs.",
+      "author": {
+        "display": "Eric Zakariasson (@ericzakariasson)",
+        "handle": "ericzakariasson",
+        "x_user_id": "505835394",
+        "actor": "human:ericzakariasson"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "sdlc",
+        "agent-workflows",
+        "prompts",
+        "static-analysis",
+        "self-verification",
+        "rules-ablation"
+      ],
+      "posted_at": "2026-12-14T22:34:49.000Z",
+      "latest_source_at": "2026-12-14T22:34:49.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Human review comments are ephemeral and prose rules rot or get ignored; embedding engineering judgment into the repository itself — deleting viral anti-patterns, promoting constraints into APIs/types/linters, giving agents runtime verification harnesses, and ablating stale instruction files — lets every future agent inherit a cleaner, self-correcting environment without human babysitting.",
+      "apply_to": [
+        "plan-files",
+        "hooks",
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/ericzakariasson/status/2132605256504955043"
+      ],
+      "post_ids": [
+        "2132605256504955043"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/eric-zakariasson-agent-sdlc-prompt.png",
+        "alt": "Dithered blue ink drawing of an inverted stepped pyramid of mechanical constraint tiers topped by interlocking gears and a pink-highlighted gauge needle, tapering down to a tiny memo slip."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/ericzakariasson/status/2132605256504955043",
+      "date_saved": "2026-12-30",
+      "summary": "A two-phase audit-and-execution prompt that turns a repository into a self-verifying environment for coding agents by pushing recurring guidance up from human review comments and prose rules into types, linters, CI gates, and cleaner APIs."
+    },
+    {
+      "id": "emil-kowalski-plus-lighter-text",
+      "concept_id": "ui-craft/emil-kowalski-plus-lighter-text",
+      "path": "collected/ui-craft/emil-kowalski-plus-lighter-text.md",
+      "type": "Collected Advice",
+      "title": "Emil Kowalski: Use mix-blend-mode: plus-lighter for text over colorful backgrounds",
+      "description": "Lowering opacity on text over colored or patterned backgrounds mixes the text with the surface and looks muddy; mix-blend-mode: plus-lighter adds the text color to the background so it behaves like emitted light, used selectively on textured surfaces.",
+      "author": {
+        "display": "Emil Kowalski (@emilkowalski)",
+        "handle": "emilkowalski",
+        "x_user_id": "1255500442898964481",
+        "actor": "human:emilkowalski"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "blend-modes",
+        "typography",
+        "ui-craft",
+        "visual-polish"
+      ],
+      "posted_at": "2026-12-14T16:20:11.000Z",
+      "latest_source_at": "2026-12-14T17:40:31.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Standard alpha opacity blends text color toward the background hue, washing out contrast and making secondary text over colorful gradients or textures look muddy; mix-blend-mode: plus-lighter adds the text luminance onto the background so type stays crisp and luminous like light, while staying strictly opt-in for patterned or rich surfaces.",
+      "apply_to": [
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/emilkowalski/status/2132510977698783668",
+        "https://x.com/emilkowalski/status/2132531193526599725"
+      ],
+      "post_ids": [
+        "2132510977698783668",
+        "2132531193526599725"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/emil-kowalski-plus-lighter-text.png",
+        "alt": "Dithered blue ink drawing of two overlapping optical glass lenses over a striped pattern swatch with a pink-highlighted luminous overlap zone."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/emilkowalski/status/2132510977698783668",
+      "date_saved": "2026-12-30",
+      "summary": "Lowering opacity on text over colored or patterned backgrounds mixes the text with the surface and looks muddy; mix-blend-mode: plus-lighter adds the text color to the background so it behaves like emitted light, used selectively on textured surfaces."
+    },
+    {
+      "id": "emil-kowalski-17-ui-prompts",
+      "concept_id": "hooks-and-skills/emil-kowalski-17-ui-prompts",
+      "path": "collected/hooks-and-skills/emil-kowalski-17-ui-prompts.md",
+      "type": "Collected Advice",
+      "title": "Emil Kowalski: 18 targeted UI prompts across five build-and-review phases",
+      "description": "Curated set of 18 concrete UI prompts organized by phase (polishing what works, taking things out, state and architecture, performance, and reviewing work) that force agents to test real failure modes, capture before-and-after proof, and graduate recurring prompts into skills.",
+      "author": {
+        "display": "Emil Kowalski (@emilkowalski)",
+        "handle": "emilkowalski",
+        "x_user_id": "1255500442898964481",
+        "actor": "human:emilkowalski"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "prompts",
+        "ui-craft",
+        "polish",
+        "layout-shift",
+        "performance",
+        "skills"
+      ],
+      "posted_at": "2026-12-14T12:24:09.000Z",
+      "latest_source_at": "2026-12-14T12:24:09.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Open-ended \"make this look better\" prompts invite generic AI slop because the agent has no concrete failure mode or verification bar; short, symptom-driven prompts that demand real browser conditions (throttled 3G, touch emulation, keyboard-only) and before-and-after visual proof produce targeted fixes and reveal which recurring prompts deserve to become permanent skills.",
+      "apply_to": [
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/emilkowalski/status/2132451577638044081",
+        "https://aiforui.dev/prompts"
+      ],
+      "post_ids": [
+        "2132451577638044081"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/emil-kowalski-17-ui-prompts.png",
+        "alt": "Dithered blue ink drawing of an open brass index card box holding tabbed calibration cards with one pink-highlighted card pulled slightly up, flanked by a caliper and loupe."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://aiforui.dev/prompts",
+      "date_saved": "2026-12-30",
+      "summary": "Curated set of 18 concrete UI prompts organized by phase (polishing what works, taking things out, state and architecture, performance, and reviewing work) that force agents to test real failure modes, capture before-and-after proof, and graduate recurring prompts into skills."
+    },
+    {
       "id": "diegohaz-pure-css-rolling-numbers",
       "concept_id": "ui-craft/diegohaz-pure-css-rolling-numbers",
       "path": "collected/ui-craft/diegohaz-pure-css-rolling-numbers.md",
@@ -767,10 +1011,10 @@
         "governance"
       ],
       "posted_at": "2026-12-10T19:51:12.000Z",
-      "latest_source_at": "2026-12-10T19:51:14.000Z",
+      "latest_source_at": "2026-12-15T00:34:32.000Z",
       "saved_at": "2026-12-30",
       "status": "stable",
-      "version": 1,
+      "version": 2,
       "why": "Adding an AI code reviewer alone still leaves humans as the merge bottleneck (and pushes teams into rubber-stamping); deterministic approval policies with risk classifiers, observe-mode rollout, and evals grounded in real user-impact incidents cut Anthropic's revert rate by ~2/3 while landing 7x more changes.",
       "apply_to": [
         "plan-files",
@@ -780,10 +1024,12 @@
       "source_urls": [
         "https://claude.dev/blog/our-prs-doubled-every-45-days/",
         "https://x.com/ClaudeDevs/status/2131114528100237504",
-        "https://code.claude.com/docs/en/approvals-setup"
+        "https://code.claude.com/docs/en/approvals-setup",
+        "https://x.com/ClaudeDevs/status/2132635379463537078"
       ],
       "post_ids": [
-        "2131114528100237504"
+        "2131114528100237504",
+        "2132635379463537078"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/claude-devs-approvals-outcome-based-review.png",

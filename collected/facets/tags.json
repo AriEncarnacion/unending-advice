@@ -4,6 +4,7 @@
     "design-systems": [
       "hewar-agent-design-process",
       "serval-design-system-foundations",
+      "faizintifada-sidebar-polish-skill",
       "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
       "systomic-design-system-lint-rules",
@@ -16,6 +17,8 @@
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
+      "eric-zakariasson-agent-sdlc-prompt",
+      "emil-kowalski-17-ui-prompts",
       "pitus-auto-propose-skills-from-repetition",
       "emil-kowalski-composable-ui-skills",
       "sanity-files-in-mcp",
@@ -26,6 +29,7 @@
     "ui-craft": [
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
+      "emil-kowalski-plus-lighter-text",
       "diegohaz-pure-css-rolling-numbers",
       "njesenberger-two-shape-heart-animation",
       "buninux-make-better-toasts",
@@ -39,6 +43,7 @@
     ],
     "agent-evals": [
       "fin-rewrite-test-suite",
+      "claude-devs-eval-design-hillclimbing",
       "claude-devs-approvals-outcome-based-review",
       "poteto-determinism-over-software-factory",
       "production-evals-and-infra"
@@ -103,6 +108,9 @@
     "prompts": [
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
+      "claude-devs-eval-design-hillclimbing",
+      "eric-zakariasson-agent-sdlc-prompt",
+      "emil-kowalski-17-ui-prompts",
       "emil-kowalski-composable-ui-skills"
     ],
     "taste": [
@@ -132,6 +140,7 @@
     ],
     "performance": [
       "theo-claude-codebase-prompts",
+      "emil-kowalski-17-ui-prompts",
       "mhenrixon-macos-spotlight-exclude-code"
     ],
     "ci": [
@@ -142,6 +151,7 @@
     ],
     "evals": [
       "theo-claude-codebase-prompts",
+      "claude-devs-eval-design-hillclimbing",
       "claude-devs-approvals-outcome-based-review",
       "poteto-determinism-over-software-factory",
       "production-evals-and-infra",
@@ -153,6 +163,7 @@
     "css": [
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
+      "emil-kowalski-plus-lighter-text",
       "diegohaz-pure-css-rolling-numbers",
       "andreas-instant-subsequent-tooltips",
       "diegohaz-css-toolbar-separators",
@@ -174,7 +185,8 @@
       "diegohaz-pure-css-squircles"
     ],
     "agent-workflows": [
-      "boris-cherny-how-i-use-claude-code"
+      "boris-cherny-how-i-use-claude-code",
+      "eric-zakariasson-agent-sdlc-prompt"
     ],
     "routines": [
       "boris-cherny-how-i-use-claude-code"
@@ -193,6 +205,7 @@
     ],
     "design-systems": [
       "serval-design-system-foundations",
+      "faizintifada-sidebar-polish-skill",
       "pitus-auto-propose-skills-from-repetition",
       "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
@@ -225,6 +238,9 @@
     ],
     "skills": [
       "serval-design-system-foundations",
+      "faizintifada-sidebar-polish-skill",
+      "claude-devs-eval-design-hillclimbing",
+      "emil-kowalski-17-ui-prompts",
       "pitus-auto-propose-skills-from-repetition",
       "jaksen-icon-design-skill",
       "emil-kowalski-composable-ui-skills",
@@ -259,6 +275,66 @@
     "shadows": [
       "diegohaz-oklch-tactile-buttons"
     ],
+    "css-tokens": [
+      "faizintifada-sidebar-polish-skill"
+    ],
+    "navigation": [
+      "faizintifada-sidebar-polish-skill",
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "motion": [
+      "faizintifada-sidebar-polish-skill",
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "alignment": [
+      "faizintifada-sidebar-polish-skill"
+    ],
+    "hillclimbing": [
+      "claude-devs-eval-design-hillclimbing"
+    ],
+    "overfitting": [
+      "claude-devs-eval-design-hillclimbing"
+    ],
+    "cost-optimization": [
+      "claude-devs-eval-design-hillclimbing"
+    ],
+    "sdlc": [
+      "eric-zakariasson-agent-sdlc-prompt"
+    ],
+    "static-analysis": [
+      "eric-zakariasson-agent-sdlc-prompt",
+      "poteto-determinism-over-software-factory"
+    ],
+    "self-verification": [
+      "eric-zakariasson-agent-sdlc-prompt"
+    ],
+    "rules-ablation": [
+      "eric-zakariasson-agent-sdlc-prompt"
+    ],
+    "blend-modes": [
+      "emil-kowalski-plus-lighter-text"
+    ],
+    "typography": [
+      "emil-kowalski-plus-lighter-text"
+    ],
+    "ui-craft": [
+      "emil-kowalski-plus-lighter-text",
+      "emil-kowalski-17-ui-prompts",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "raksha-ai-ui-motion-prompts",
+      "diegohaz-ui-background-patterns",
+      "birep-llm-ui-smells"
+    ],
+    "visual-polish": [
+      "emil-kowalski-plus-lighter-text"
+    ],
+    "polish": [
+      "emil-kowalski-17-ui-prompts"
+    ],
+    "layout-shift": [
+      "emil-kowalski-17-ui-prompts"
+    ],
     "counters": [
       "diegohaz-pure-css-rolling-numbers"
     ],
@@ -286,13 +362,6 @@
     ],
     "vector-geometry": [
       "njesenberger-two-shape-heart-animation"
-    ],
-    "ui-craft": [
-      "njesenberger-two-shape-heart-animation",
-      "buninux-make-better-toasts",
-      "raksha-ai-ui-motion-prompts",
-      "diegohaz-ui-background-patterns",
-      "birep-llm-ui-smells"
     ],
     "toasts": [
       "buninux-make-better-toasts"
@@ -401,9 +470,6 @@
     "infrastructure": [
       "sanity-files-in-mcp"
     ],
-    "motion": [
-      "raksha-ai-ui-motion-prompts"
-    ],
     "figma-mcp": [
       "raksha-ai-ui-motion-prompts"
     ],
@@ -439,14 +505,8 @@
     "determinism": [
       "poteto-determinism-over-software-factory"
     ],
-    "static-analysis": [
-      "poteto-determinism-over-software-factory"
-    ],
     "codebase-shape": [
       "poteto-determinism-over-software-factory"
-    ],
-    "navigation": [
-      "diegohaz-nav-link-gap-dead-zones"
     ],
     "gap": [
       "diegohaz-nav-link-gap-dead-zones"
