@@ -20,7 +20,15 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-09T16:22:18.000Z — [Composable UI skills, doctor audits, and disposable tools](hooks-and-skills/emil-kowalski-composable-ui-skills.md) — Emil Kowalski (@emilkowalski)
   * 2026-12-25T22:36:36Z — update v2: Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.
 * 2026-12-09T19:00:51.000Z — [Szymon: Split 3D glass icon generation into two steps to preserve exact logo geometry](ui-craft/aecyy-two-step-3d-glass-icon-prompts.md) — Szymon (@aecyydesign)
+* 2026-12-10T00:24:36.000Z — [Diego Haz: Checkbox card corner cutout with CSS border-shape and polygon(round)](ui-craft/diegohaz-border-shape-checkbox-card.md) — Diego Haz (@diegohaz)
+* 2026-12-10T02:49:51.000Z — [Jaksen: Open-source icon-design skill with host-system matching and optical review](design-systems/jaksen-icon-design-skill.md) — Jaksen (@jaksen)
+  * 2026-12-12T01:29:01.000Z — update v2: Added multi-family proof across 5 distinct icon systems (Lucide, Phosphor, Tabler, Pixelarticons, Phosphor Duotone), reusing 8 existing icons and drawing 4 missing ones to match each system.
+* 2026-12-10T14:51:31.000Z — [Phil Pitus: Surface an inline 'Turn this into a skill?' card when users repeat tasks](hooks-and-skills/pitus-auto-propose-skills-from-repetition.md) — Phil Pitus (@pitus_)
+* 2026-12-10T19:51:12.000Z — [ClaudeDevs: Claude Approvals and building code-review evals from real incidents](agent-evals/claude-devs-approvals-outcome-based-review.md) — ClaudeDevs (@ClaudeDevs)
 * 2026-12-10T20:05:54.000Z — [Pure CSS toolbar separators with flex gap rules](ui-craft/diegohaz-css-toolbar-separators.md) — @diegohaz
+* 2026-12-11T10:49:00.000Z — [Andreas: Wait on the first tooltip, then show subsequent tooltips at 0ms](ui-craft/andreas-instant-subsequent-tooltips.md) — Andreas (@andreaskruszaki)
+* 2026-12-11T12:25:11.000Z — [Dmitrii Bunin: Six concrete refinements that make UI toasts calmer and harder to misclick](ui-craft/buninux-make-better-toasts.md) — Dmitrii Bunin (@buninux)
+* 2026-12-11T16:05:40.000Z — [Nicolas Jesenberger: Build animated hearts from two overlapping wing halves instead of circles + triangle](ui-craft/njesenberger-two-shape-heart-animation.md) — Nicolas Jesenberger (@njesenberger)
 * 2026-12-13T00:20:38.000Z — [Pure CSS rolling number counter](ui-craft/diegohaz-pure-css-rolling-numbers.md) — @diegohaz
 * 2026-12-18T01:57:09.000Z — [Single-token OKLCH tactile CSS buttons](ui-craft/diegohaz-oklch-tactile-buttons.md) — @diegohaz
 * 2026-12-22T12:15:51.000Z — [Fin: Rewrite tests from scratch inside an enforced testing harness](agent-evals/fin-rewrite-test-suite.md) — Brian Scanlan (@brian_scanlan)
