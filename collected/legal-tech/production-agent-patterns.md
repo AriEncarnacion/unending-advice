@@ -1,14 +1,97 @@
 ---
-entry_kind: collected
-id: production-agent-patterns
-title: "Production legal agent verification and eval patterns"
-category: legal-tech
-tags: [legal, agents, citations, evals, verification, research]
-author: "Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)"
-source_url: "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
-date_saved: "2026-12-25"
-summary: "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation."
-apply_to: [code, skills, plan-files]
+type: Collected Advice
+title: Production legal agent verification and eval patterns
+description: How leading legal tech production agent systems handle
+  verification, citation grounding, long-horizon evals, and context
+  distillation.
+resource: https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0
+tags:
+  - legal
+  - agents
+  - citations
+  - evals
+  - verification
+  - research
+status: stable
+sources:
+  - id: www-harvey-ai-blog-introducing-legal-agent-benchmark-2-0
+    resource: https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0
+    title: Introducing Legal Agent Benchmark 2.0
+    author: team:harvey
+    x-ua-published-at: 2026-12-17T17:00:00.000Z
+  - id: www-harvey-ai-blog-how-harvey-is-building-reviews-and-verification
+    resource: https://www.harvey.ai/blog/how-harvey-is-building-reviews-and-verification
+    title: How Harvey is building reviews and verification
+    author: team:harvey
+    x-ua-published-at: 2026-11-19T18:00:00.000Z
+  - id: harvey-biglaw-bench
+    resource: https://www.harvey.ai/blog/introducing-biglaw-bench
+    title: Introducing BigLaw Bench
+    author: team:harvey
+    x-ua-published-at: 2024-08-29T18:48:00.000Z
+  - id: www-thomsonreuters-com-en-us-posts-innovation-rebuilding-for-the-agent-era-the-n
+    resource: https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/
+    title: "Rebuilding for the agent era: the next generation of CoCounsel Legal"
+    author: team:thomson-reuters
+    x-ua-published-at: 2026-03-10T11:59:26+00:00
+  - id: www-thomsonreuters-com-en-us-posts-innovation-why-legal-ai-needs-a-new-standard-
+    resource: https://www.thomsonreuters.com/en-us/posts/innovation/why-legal-ai-needs-a-new-standard-inside-thomson-reuters-cocobench/
+    title: "Why legal AI needs a new standard: inside Thomson Reuters CoCoBench"
+    author: team:thomson-reuters
+    x-ua-published-at: 2026-05-04T19:42:38+00:00
+  - id: www-thomsonreuters-com-en-us-posts-innovation-when-legal-ai-is-evaluated-like-le
+    resource: https://www.thomsonreuters.com/en-us/posts/innovation/when-legal-ai-is-evaluated-like-legal-work-the-results-change/
+    title: When legal AI is evaluated like legal work, the results change
+    author: team:thomson-reuters
+    x-ua-published-at: 2026-08-13T16:07:06+00:00
+  - id: legora-com-engineering-building-scalable-evals-infrastructure-for-legal-agents
+    resource: https://legora.com/engineering/building-scalable-evals-infrastructure-for-legal-agents
+    title: Building scalable evals infrastructure for legal agents
+    author: team:legora
+    x-ua-published-at: 2026-09-11
+  - id: www-hebbia-com-blog-inside-hebbias-deeper-research-agent
+    resource: https://www.hebbia.com/blog/inside-hebbias-deeper-research-agent
+    title: Inside Hebbia's deeper research agent
+    author: team:hebbia
+    x-ua-published-at: 2025-07-30
+  - id: www-vals-ai-benchmarks-legal-index
+    resource: https://www.vals.ai/benchmarks/legal_index
+    title: Vals Legal Index
+    author: team:vals
+x-ua-id: production-agent-patterns
+x-ua-entry-kind: collected
+x-ua-category: legal-tech
+x-ua-author:
+  display: Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals
+    Legal Index)
+x-ua-posted-at: 2024-08-29T18:48:00.000Z
+x-ua-posted-at-basis: harvey-biglaw-bench
+x-ua-latest-source-at: 2026-12-17T17:00:00.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+  - plan-files
+x-ua-why:
+  summary: How leading legal tech production agent systems handle verification,
+    citation grounding, long-horizon evals, and context distillation.
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/production-agent-patterns.png
+  alt: Dithered law books, a pink sealed document with a magnifying glass, a pen,
+    and scales of justice.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: harvey-biglaw-bench
+    posted-at: 2024-08-29T18:48:00.000Z
+    recorded-at: 2026-12-25
+    author: Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal
+      Index)
+    why: How leading legal tech production agent systems handle verification,
+      citation grounding, long-horizon evals, and context distillation.
+x-ua-synthesis: true
 ---
 
 # Production legal agent verification and eval patterns

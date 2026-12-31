@@ -1,33 +1,86 @@
 ---
-entry_kind: personal-perspective
-id: narrow-skills-vs-bundled-prompts
-title: "Narrow composable skills vs bundled prompt packs"
-author: "Kawaruuu (me)"
+type: Personal Perspective
+title: Narrow composable skills vs bundled prompt packs
+description: Draft comparison of Emil's narrow composable skills, Theo's named
+  hunt prompts, and Boris's nested verify skills, with a tentative question
+  about how this repo should package reusable agent guidance.
+tags:
+  - skills
+  - prompts
+  - composable
+  - doctor
+  - verification
 status: draft
-category: hooks-and-skills
-tags: [skills, prompts, composable, doctor, verification]
-draws_from:
+sources:
   - id: emil-kowalski-composable-ui-skills
-    note: "Argues for small composable skills, /doctor pruning, and graduating frequent prompts into skills."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+    title: Composable UI skills, doctor audits, and disposable tools
   - id: theo-claude-codebase-prompts
-    note: "Records ten long named hunt prompts and says they can be saved as separate skills or as one skill that lists all ten."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+    title: "Theo: Claude Prompts for Codebase Improvements (10 Prompts)"
   - id: boris-cherny-how-i-use-claude-code
-    note: "Recommends nested verify skills per surface, plus high-level prompts instead of step lists."
-positions:
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+    title: "Boris Cherny: How I Use Claude Code Today (12-Part Thread)"
+x-ua-id: narrow-skills-vs-bundled-prompts
+x-ua-entry-kind: personal-perspective
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Kawaruuu (me)
+  handle: Kawaruuu3
+  actor: human:Kawaruuu3
+x-ua-created-at: 2026-12-28
+x-ua-updated-at: 2026-12-28
+x-ua-apply-to:
+  - skills
+  - hooks
+  - plan-files
+x-ua-draws-from:
+  - id: emil-kowalski-composable-ui-skills
+    note: Argues for small composable skills, /doctor pruning, and graduating
+      frequent prompts into skills.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+  - id: theo-claude-codebase-prompts
+    note: Records ten long named hunt prompts and says they can be saved as separate
+      skills or as one skill that lists all ten.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+  - id: boris-cherny-how-i-use-claude-code
+    note: Recommends nested verify skills per surface, plus high-level prompts
+      instead of step lists.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+x-ua-positions:
   - source: emil-kowalski-composable-ui-skills
-    stance: "Encode taste as small composable skills instead of one giant prompt. A skill that covers typography, surfaces, motion, and product thinking becomes the bloated prompt it was meant to replace. Frequent prompts should graduate into skills. As models improve, run a /doctor audit and cut handholding newer models no longer need."
+    stance: Encode taste as small composable skills instead of one giant prompt. A
+      skill that covers typography, surfaces, motion, and product thinking
+      becomes the bloated prompt it was meant to replace. Frequent prompts
+      should graduate into skills. As models improve, run a /doctor audit and
+      cut handholding newer models no longer need.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
   - source: theo-claude-codebase-prompts
-    stance: "Give an agent a concrete named hunt, make it measure before it proposes, and have it open labeled PRs ranked by win size and risk. The How to Apply section says to save each prompt as its own reusable skill, or one skill that lists all ten, so an agent can run a named hunt against any repo."
+    stance: Give an agent a concrete named hunt, make it measure before it proposes,
+      and have it open labeled PRs ranked by win size and risk. The How to Apply
+      section says to save each prompt as its own reusable skill, or one skill
+      that lists all ten, so an agent can run a named hunt against any repo.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
   - source: boris-cherny-how-i-use-claude-code
-    stance: "Create a skill called verify with instructions for the relevant surface, put it in .claude/skills/, and allow as many nested verify skills as the codebase needs so Claude can reach for the right one. Prompt at a high level, the way you would a coworker, rather than with step-by-step lists written for older models."
-tensions:
-  - "Emil wants each skill to stay narrow and strict. Theo's How to Apply allows either ten separate hunt skills or one skill that lists all ten prompts."
-  - "Boris wants many nested verify skills, one per surface, and also says a routine can start from a plain-language ask rather than a long crafted prompt."
-  - "Emil says frequent prompts should graduate into skills and obsolete always-do-X rules should be pruned. Theo's collected entry keeps the ten prompts verbatim as starting material rather than already-split skills."
-date_created: "2026-12-28"
-updated: "2026-12-28"
-summary: "Draft comparison of Emil's narrow composable skills, Theo's named hunt prompts, and Boris's nested verify skills, with a tentative question about how this repo should package reusable agent guidance."
-apply_to: [skills, hooks, plan-files]
+    stance: Create a skill called verify with instructions for the relevant surface,
+      put it in .claude/skills/, and allow as many nested verify skills as the
+      codebase needs so Claude can reach for the right one. Prompt at a high
+      level, the way you would a coworker, rather than with step-by-step lists
+      written for older models.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+x-ua-tensions:
+  - Emil wants each skill to stay narrow and strict. Theo's How to Apply allows
+    either ten separate hunt skills or one skill that lists all ten prompts.
+  - Boris wants many nested verify skills, one per surface, and also says a
+    routine can start from a plain-language ask rather than a long crafted
+    prompt.
+  - Emil says frequent prompts should graduate into skills and obsolete
+    always-do-X rules should be pruned. Theo's collected entry keeps the ten
+    prompts verbatim as starting material rather than already-split skills.
+x-ua-thumbnail:
+  resource: /assets/thumbnails/narrow-skills-vs-bundled-prompts.png
+  alt: Dithered row of four pink capsules beside a dense blue bundle of papers.
+x-ua-version: 1
 ---
 
 # Narrow composable skills vs bundled prompt packs

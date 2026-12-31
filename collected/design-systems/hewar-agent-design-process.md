@@ -1,22 +1,90 @@
 ---
-entry_kind: collected
-id: hewar-agent-design-process
+type: Collected Advice
 title: "Hewar: A 13-step agent design process that replaces Figma handoffs"
-category: design-systems
-tags: [design-process, prototyping, variations, mobbin-mcp, lint-rules, empty-states, break-ui, shared-components, multi-agent]
-author: "Hewar (@hewarsaber)"
-source_url: "https://x.com/hewarsaber/status/2137597329800593723"
-date_saved: "2026-12-29"
-summary: "Hewar designs with one lead agent that fans work out to others: map the product, decide what each screen is for, borrow proven patterns through the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then polish, design every state, stress-test with worst-case data, and move approved components into a shared package engineers wire to real data."
-apply_to: [code, skills, plan-files]
+description: "Hewar designs with one lead agent that fans work out to others:
+  map the product, decide what each screen is for, borrow proven patterns
+  through the Mobbin MCP, explore 10-20 distinct versions on a prototype page,
+  then polish, design every state, stress-test with worst-case data, and move
+  approved components into a shared package engineers wire to real data."
+resource: https://x.com/hewarsaber/status/2137597329800593723
+tags:
+  - design-process
+  - prototyping
+  - variations
+  - mobbin-mcp
+  - lint-rules
+  - empty-states
+  - break-ui
+  - shared-components
+  - multi-agent
+status: stable
 sources:
-  - "https://x.com/hewarsaber/status/2137597329800593723"
-  - "https://x.com/hewarsaber/status/2137599712412787015"
-see_also:
-  - id: emil-kowalski-composable-ui-skills
-    note: "Hewar uses Emil's /break-ui skill for step 9"
-  - id: agent-native-ds-compliance-blueprint
-    note: "Lint rules and a shared component package as design-system guardrails for agents"
+  - id: x-2137597329800593723
+    resource: https://x.com/hewarsaber/status/2137597329800593723
+    title: Hewar (@hewarsaber) on X
+    author: human:hewarsaber
+    x-ua-post-id: "2137597329800593723"
+    x-ua-published-at: 2026-12-28T17:11:32.000Z
+    x-ua-author-id: "1727654155680968704"
+    x-ua-conversation-id: "2137597329800593723"
+  - id: x-2137599712412787015
+    resource: https://x.com/hewarsaber/status/2137599712412787015
+    title: Hewar (@hewarsaber) on X
+    author: human:hewarsaber
+    x-ua-post-id: "2137599712412787015"
+    x-ua-published-at: 2026-12-28T17:21:00.000Z
+    x-ua-author-id: "1727654155680968704"
+    x-ua-conversation-id: "2137597329800593723"
+x-ua-id: hewar-agent-design-process
+x-ua-entry-kind: collected
+x-ua-category: design-systems
+x-ua-author:
+  display: Hewar (@hewarsaber)
+  handle: hewarsaber
+  x_user_id: "1727654155680968704"
+  actor: human:hewarsaber
+x-ua-posted-at: 2026-12-28T17:11:32.000Z
+x-ua-posted-at-basis: x-2137597329800593723
+x-ua-latest-source-at: 2026-12-28T17:21:00.000Z
+x-ua-saved-at: 2026-12-29
+x-ua-apply-to:
+  - code
+  - skills
+  - plan-files
+x-ua-why:
+  summary: "Hewar designs with one lead agent that fans work out to others: map
+    the product, decide what each screen is for, borrow proven patterns through
+    the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then
+    polish, design every state, stress-test with worst-case data, and move
+    approved components into a shared package engineers wire to real data."
+  section: Why
+x-ua-thumbnail:
+  resource: /assets/thumbnails/hewar-agent-design-process.png
+  alt: Dithered fan of blue screen mockups feeding a pink machine that outputs
+    crumpled paper.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2137597329800593723
+    posted-at: 2026-12-28T17:11:32.000Z
+    recorded-at: 2026-12-29
+    author: human:hewarsaber
+    why: "Hewar designs with one lead agent that fans work out to others: map the
+      product, decide what each screen is for, borrow proven patterns through
+      the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then
+      polish, design every state, stress-test with worst-case data, and move
+      approved components into a shared package engineers wire to real data."
+x-ua-relations:
+  - type: see_also
+    id: emil-kowalski-composable-ui-skills
+    path: /hooks-and-skills/emil-kowalski-composable-ui-skills.md
+    note: Hewar uses Emil's /break-ui skill for step 9
+  - type: see_also
+    id: agent-native-ds-compliance-blueprint
+    path: /design-systems/agent-native-ds-compliance-blueprint.md
+    note: Lint rules and a shared component package as design-system guardrails for
+      agents
 ---
 
 # Hewar: A 13-step agent design process that replaces Figma handoffs

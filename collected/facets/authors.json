@@ -1,0 +1,44 @@
+{
+  "generated_from": "collected entries",
+  "authors": {
+    "hewarsaber": [
+      "hewar-agent-design-process"
+    ],
+    "greggberry_": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "trq212": [
+      "thariq-taste-decisions-prompt"
+    ],
+    "theo": [
+      "theo-claude-codebase-prompts"
+    ],
+    "diegohaz": [
+      "diegohaz-pure-css-squircles",
+      "diegohaz-oklch-tactile-buttons",
+      "diegohaz-pure-css-rolling-numbers",
+      "diegohaz-css-toolbar-separators"
+    ],
+    "bcherny": [
+      "boris-cherny-how-i-use-claude-code"
+    ],
+    "semantic_mess": [
+      "serval-design-system-foundations"
+    ],
+    "brian_scanlan": [
+      "fin-rewrite-test-suite"
+    ],
+    "emilkowalski": [
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)": [
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "Synthesis (Anthropic, Legora/Modal, OpenAI)": [
+      "production-evals-and-infra"
+    ],
+    "Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)": [
+      "production-agent-patterns"
+    ]
+  }
+}

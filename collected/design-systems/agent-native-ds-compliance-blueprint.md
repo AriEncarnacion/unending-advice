@@ -1,14 +1,67 @@
 ---
-entry_kind: collected
-id: agent-native-ds-compliance-blueprint
-title: "Agent-native design system compliance blueprint"
-category: design-systems
-tags: [design-systems, agents, mcp, lint, hooks, ci]
-author: "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)"
-source_url: "https://designsystem.ny.gov/about/updates/nysds-mcp-server/"
-date_saved: "2026-12-25"
-summary: "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts."
-apply_to: [code, skills, hooks, plan-files]
+type: Collected Advice
+title: Agent-native design system compliance blueprint
+description: "Four-layer architecture for forcing coding agents to comply with a
+  design system: discovery, deterministic static enforcement (ds check), agent
+  loop hooks, and CI visual/DOM contracts."
+resource: https://designsystem.ny.gov/about/updates/nysds-mcp-server/
+tags:
+  - design-systems
+  - agents
+  - mcp
+  - lint
+  - hooks
+  - ci
+status: stable
+sources:
+  - id: nysds-mcp-server
+    resource: https://designsystem.ny.gov/about/updates/nysds-mcp-server/
+    title: NYS Design System MCP server
+    author: team:nysds
+    x-ua-published-at: 2026-11-11
+  - id: samrose-me-blog-ds-harness
+    resource: https://samrose.me/blog/ds-harness/
+    title: ds-harness
+    author: human:sam-rose
+    x-ua-published-at: 2026-12-07
+  - id: github-com-sam-b-rose-design-system-harness
+    resource: https://github.com/sam-b-rose/design-system-harness
+    title: sam-b-rose/design-system-harness
+x-ua-id: agent-native-ds-compliance-blueprint
+x-ua-entry-kind: collected
+x-ua-category: design-systems
+x-ua-author:
+  display: Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)
+x-ua-posted-at: 2026-11-11
+x-ua-posted-at-basis: nysds-mcp-server
+x-ua-latest-source-at: 2026-12-07T00:00:00.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+  - hooks
+  - plan-files
+x-ua-why:
+  summary: "Four-layer architecture for forcing coding agents to comply with a
+    design system: discovery, deterministic static enforcement (ds check), agent
+    loop hooks, and CI visual/DOM contracts."
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/agent-native-ds-compliance-blueprint.png
+  alt: Dithered drawing of a crumpled blueprint, a pink caliper, a crane hook, and
+    a blue vise.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: nysds-mcp-server
+    posted-at: 2026-11-11
+    recorded-at: 2026-12-25
+    author: Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)
+    why: "Four-layer architecture for forcing coding agents to comply with a design
+      system: discovery, deterministic static enforcement (ds check), agent loop
+      hooks, and CI visual/DOM contracts."
+x-ua-synthesis: true
 ---
 
 # Agent-native design system compliance blueprint

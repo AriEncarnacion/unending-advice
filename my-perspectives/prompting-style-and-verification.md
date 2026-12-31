@@ -1,33 +1,92 @@
 ---
-entry_kind: personal-perspective
-id: prompting-style-and-verification
-title: "High-level prompts, prescribed hunts, and verification loops"
-author: "Kawaruuu (me)"
+type: Personal Perspective
+title: High-level prompts, prescribed hunts, and verification loops
+description: Draft comparison of Boris, Theo, and Emil on prompt specificity and
+  verification, with a tentative question about when this repo should use
+  high-level outcomes versus prescribed hunts.
+tags:
+  - prompts
+  - verification
+  - claude-code
+  - skills
+  - tools
 status: draft
-category: hooks-and-skills
-tags: [prompts, verification, claude-code, skills, tools]
-draws_from:
+sources:
   - id: boris-cherny-how-i-use-claude-code
-    note: "High-level coworker prompts, end-to-end verification skills, auto mode, and optimization paired with those checks."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+    title: "Boris Cherny: How I Use Claude Code Today (12-Part Thread)"
   - id: theo-claude-codebase-prompts
-    note: "Long prescribed hunt prompts that require measurement, ranked PRs, check-in loops, and approval gates."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+    title: "Theo: Claude Prompts for Codebase Improvements (10 Prompts)"
   - id: emil-kowalski-composable-ui-skills
-    note: "Composable skills, pruning of handholding as models improve, and disposable preview or verification tools when prompting feels like a casino."
-positions:
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+    title: Composable UI skills, doctor audits, and disposable tools
+x-ua-id: prompting-style-and-verification
+x-ua-entry-kind: personal-perspective
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Kawaruuu (me)
+  handle: Kawaruuu3
+  actor: human:Kawaruuu3
+x-ua-created-at: 2026-12-28
+x-ua-updated-at: 2026-12-28
+x-ua-apply-to:
+  - skills
+  - hooks
+  - plan-files
+x-ua-draws-from:
+  - id: boris-cherny-how-i-use-claude-code
+    note: High-level coworker prompts, end-to-end verification skills, auto mode,
+      and optimization paired with those checks.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+  - id: theo-claude-codebase-prompts
+    note: Long prescribed hunt prompts that require measurement, ranked PRs,
+      check-in loops, and approval gates.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+  - id: emil-kowalski-composable-ui-skills
+    note: Composable skills, pruning of handholding as models improve, and
+      disposable preview or verification tools when prompting feels like a
+      casino.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+x-ua-positions:
   - source: boris-cherny-how-i-use-claude-code
-    stance: "Give Claude a high-level prompt the way you would a coworker. Give Claude a way to test its work end-to-end, ideally through nested verify skills. Combine optimization with that same end-to-end check. Use auto mode so long-running work is not gated on repeated yes clicks. Ask for a bigger version of the last task as models improve."
+    stance: Give Claude a high-level prompt the way you would a coworker. Give
+      Claude a way to test its work end-to-end, ideally through nested verify
+      skills. Combine optimization with that same end-to-end check. Use auto
+      mode so long-running work is not gated on repeated yes clicks. Ask for a
+      bigger version of the last task as models improve.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
   - source: theo-claude-codebase-prompts
-    stance: "Give an agent a concrete codebase-improvement hunt, make it measure before it proposes, and have it open labeled PRs ranked by size of win and level of risk. Several prompts prescribe workflows, subagent counts, before-and-after numbers, check-in loops every 1-2 hours, and human approval for closing PRs or merging billing, auth, migration, or data-deletion changes."
+    stance: Give an agent a concrete codebase-improvement hunt, make it measure
+      before it proposes, and have it open labeled PRs ranked by size of win and
+      level of risk. Several prompts prescribe workflows, subagent counts,
+      before-and-after numbers, check-in loops every 1-2 hours, and human
+      approval for closing PRs or merging billing, auth, migration, or
+      data-deletion changes.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
   - source: emil-kowalski-composable-ui-skills
-    stance: "Encode taste as small composable skills instead of one giant prompt. As models improve, audit and prune handholding. When prompting feels like a casino, build a small disposable preview or verification tool and use it. Review loops can prototype several variations, then inspect the exact frame that feels wrong."
-tensions:
-  - "Boris says older models needed step-by-step prompts and careful monitoring, and that current models should get coworker-style outcome prompts. Theo's collected prompts are highly prescribed hunts with labels, ranking, and follow-up messages."
-  - "Emil says to prune handholding that newer models no longer need. Theo's prompts keep detailed process instructions, including measure-before-propose and a second agent whose job is to prove an idea wrong."
-  - "Boris wants Claude to verify its own work through skills and simulators. Emil wants a separate disposable preview or verification tool when prompting is unreliable. Both value verification, but they place the check in different artifacts."
-date_created: "2026-12-28"
-updated: "2026-12-28"
-summary: "Draft comparison of Boris, Theo, and Emil on prompt specificity and verification, with a tentative question about when this repo should use high-level outcomes versus prescribed hunts."
-apply_to: [skills, hooks, plan-files]
+    stance: Encode taste as small composable skills instead of one giant prompt. As
+      models improve, audit and prune handholding. When prompting feels like a
+      casino, build a small disposable preview or verification tool and use it.
+      Review loops can prototype several variations, then inspect the exact
+      frame that feels wrong.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+x-ua-tensions:
+  - Boris says older models needed step-by-step prompts and careful monitoring,
+    and that current models should get coworker-style outcome prompts. Theo's
+    collected prompts are highly prescribed hunts with labels, ranking, and
+    follow-up messages.
+  - Emil says to prune handholding that newer models no longer need. Theo's
+    prompts keep detailed process instructions, including measure-before-propose
+    and a second agent whose job is to prove an idea wrong.
+  - Boris wants Claude to verify its own work through skills and simulators.
+    Emil wants a separate disposable preview or verification tool when prompting
+    is unreliable. Both value verification, but they place the check in
+    different artifacts.
+x-ua-thumbnail:
+  resource: /assets/thumbnails/prompting-style-and-verification.png
+  alt: Dithered blank card, a laptop under a magnifying glass, and a pink loupe.
+x-ua-version: 1
 ---
 
 # High-level prompts, prescribed hunts, and verification loops

@@ -1,27 +1,95 @@
 ---
-entry_kind: collected
-id: thariq-taste-decisions-prompt
+type: Collected Advice
 title: "Thariq: Prompt to surface unstated taste and design decisions"
-category: hooks-and-skills
-tags: [prompts, taste, design-decisions, slop, prompt-hygiene]
-author: "Thariq (@trq212)"
-source_url: "https://x.com/trq212/status/2136923689232855137"
-date_saved: "2026-12-28"
-summary: "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each."
-apply_to: [skills, plan-files, code]
-version: 2
-updated: "2026-12-28"
+description: "Thariq's anti-slop prompt: while implementing, the agent keeps a
+  running list of the taste and design decisions it runs into that weren't in
+  the prompt, and outputs them at the end along with the other options it
+  considered for each."
+resource: https://x.com/trq212/status/2136923689232855137
+tags:
+  - prompts
+  - taste
+  - design-decisions
+  - slop
+  - prompt-hygiene
+status: stable
 sources:
-  - "https://x.com/trq212/status/2136923689232855137"
-  - "https://x.com/trq212/status/2136923893533376975"
-  - "https://x.com/trq212/status/2137014544056676410"
-revisions:
+  - id: x-2136923689232855137
+    resource: https://x.com/trq212/status/2136923689232855137
+    title: Thariq (@trq212) on X
+    author: human:trq212
+    x-ua-post-id: "2136923689232855137"
+    x-ua-published-at: 2026-12-26T20:34:44.000Z
+    x-ua-author-id: "352806502"
+    x-ua-conversation-id: "2136923689232855137"
+  - id: x-2136923893533376975
+    resource: https://x.com/trq212/status/2136923893533376975
+    title: Thariq (@trq212) on X
+    author: human:trq212
+    x-ua-post-id: "2136923893533376975"
+    x-ua-published-at: 2026-12-26T20:35:33.000Z
+    x-ua-author-id: "352806502"
+    x-ua-conversation-id: "2136923689232855137"
+  - id: x-2137014544056676410
+    resource: https://x.com/trq212/status/2137014544056676410
+    title: Thariq (@trq212) on X
+    author: human:trq212
+    x-ua-post-id: "2137014544056676410"
+    x-ua-published-at: 2026-12-27T02:35:45.000Z
+    x-ua-author-id: "352806502"
+    x-ua-conversation-id: "2136923689232855137"
+x-ua-id: thariq-taste-decisions-prompt
+x-ua-entry-kind: collected
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Thariq (@trq212)
+  handle: trq212
+  x_user_id: "352806502"
+  actor: human:trq212
+x-ua-posted-at: 2026-12-26T20:34:44.000Z
+x-ua-posted-at-basis: x-2136923689232855137
+x-ua-latest-source-at: 2026-12-27T02:35:45.000Z
+x-ua-saved-at: 2026-12-28
+x-ua-apply-to:
+  - skills
+  - plan-files
+  - code
+x-ua-why:
+  summary: "Thariq's anti-slop prompt: while implementing, the agent keeps a
+    running list of the taste and design decisions it runs into that weren't in
+    the prompt, and outputs them at the end along with the other options it
+    considered for each."
+  section: Why it works
+x-ua-thumbnail:
+  resource: /assets/thumbnails/thariq-taste-decisions-prompt.png
+  alt: Dithered open notebook with a pen beside a branching plant whose pink bloom
+    is a decision node.
+x-ua-version: 2
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2136923689232855137
+    posted-at: 2026-12-26T20:34:44.000Z
+    recorded-at: 2026-12-28
+    author: human:trq212
+    why: "Thariq's anti-slop prompt: while implementing, the agent keeps a running
+      list of the taste and design decisions it runs into that weren't in the
+      prompt, and outputs them at the end along with the other options it
+      considered for each."
   - version: 2
-    date: "2026-12-28"
     type: update
-    cause: "https://x.com/trq212/status/2136923893533376975"
-    change: "Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness."
-    why: "Inference: in his example, Thariq's log adds a Why column that the prompt itself does not ask for, which suggests the reasoning behind each decision is part of what makes the list useful to review. Thariq does not say this outright."
+    source: x-2136923893533376975
+    posted-at: 2026-12-26T20:35:33.000Z
+    recorded-at: 2026-12-28
+    author: human:trq212
+    change: Added Thariq's example-output screenshot from the same thread (a design
+      decision log with a Why column) and his reply that the prompt is too
+      opinionated to build into every harness.
+    why: "Inference: in his example, Thariq's log adds a Why column that the prompt
+      itself does not ask for, which suggests the reasoning behind each decision
+      is part of what makes the list useful to review. Thariq does not say this
+      outright."
+x-ua-updated-at: 2026-12-28
 ---
 
 # Thariq: Prompt to surface unstated taste and design decisions

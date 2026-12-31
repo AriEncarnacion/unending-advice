@@ -1,137 +1,22 @@
 {
-  "generated_at": "2026-12-29T14:32:07.583Z",
+  "okf_version": "0.3",
   "kind": "collected",
   "count": 15,
-  "categories": [
-    "ui-craft",
-    "design-systems",
-    "hooks-and-skills",
-    "agent-evals",
-    "legal-tech"
-  ],
+  "default_sort": "posted_at_desc",
   "entries": [
     {
-      "entry_kind": "collected",
-      "id": "diegohaz-pure-css-rolling-numbers",
-      "title": "Pure CSS rolling number counter",
-      "category": "ui-craft",
-      "tags": [
-        "css",
-        "counters",
-        "property",
-        "animation",
-        "accessibility",
-        "math"
-      ],
-      "author": "@diegohaz",
-      "source_url": "https://x.com/diegohaz/status/2131907109495201991",
-      "date_saved": "2026-12-25",
-      "summary": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback.",
-      "apply_to": [
-        "code",
-        "skills"
-      ],
-      "path": "collected/ui-craft/diegohaz-pure-css-rolling-numbers.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "diegohaz-pure-css-squircles",
-      "title": "Pure CSS squircles with compensated border-radius",
-      "category": "ui-craft",
-      "tags": [
-        "css",
-        "squircles",
-        "corner-shape",
-        "superellipse",
-        "border-radius"
-      ],
-      "author": "@diegohaz",
-      "source_url": "https://x.com/diegohaz/status/2136072237145104403",
-      "date_saved": "2026-12-25",
-      "summary": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk.",
-      "apply_to": [
-        "code",
-        "skills",
-        "plan-files"
-      ],
-      "path": "collected/ui-craft/diegohaz-pure-css-squircles.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "diegohaz-css-toolbar-separators",
-      "title": "Pure CSS toolbar separators with flex gap rules",
-      "category": "ui-craft",
-      "tags": [
-        "css",
-        "flexbox",
-        "toolbar",
-        "column-rule",
-        "row-rule",
-        "wrap"
-      ],
-      "author": "@diegohaz",
-      "source_url": "https://x.com/diegohaz/status/2131118228088975810",
-      "date_saved": "2026-12-25",
-      "summary": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap.",
-      "apply_to": [
-        "code",
-        "skills"
-      ],
-      "path": "collected/ui-craft/diegohaz-css-toolbar-separators.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "diegohaz-oklch-tactile-buttons",
-      "title": "Single-token OKLCH tactile CSS buttons",
-      "category": "ui-craft",
-      "tags": [
-        "css",
-        "buttons",
-        "oklch",
-        "relative-colors",
-        "tactile",
-        "shadows"
-      ],
-      "author": "@diegohaz",
-      "source_url": "https://x.com/diegohaz/status/2133743339505651786",
-      "date_saved": "2026-12-25",
-      "summary": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish.",
-      "apply_to": [
-        "code",
-        "skills",
-        "plan-files"
-      ],
-      "path": "collected/ui-craft/diegohaz-oklch-tactile-buttons.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "agent-native-ds-compliance-blueprint",
-      "title": "Agent-native design system compliance blueprint",
-      "category": "design-systems",
-      "tags": [
-        "design-systems",
-        "agents",
-        "mcp",
-        "lint",
-        "hooks",
-        "ci"
-      ],
-      "author": "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)",
-      "source_url": "https://designsystem.ny.gov/about/updates/nysds-mcp-server/",
-      "date_saved": "2026-12-25",
-      "summary": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts.",
-      "apply_to": [
-        "code",
-        "skills",
-        "hooks",
-        "plan-files"
-      ],
-      "path": "collected/design-systems/agent-native-ds-compliance-blueprint.md"
-    },
-    {
-      "entry_kind": "collected",
       "id": "hewar-agent-design-process",
+      "concept_id": "design-systems/hewar-agent-design-process",
+      "path": "collected/design-systems/hewar-agent-design-process.md",
+      "type": "Collected Advice",
       "title": "Hewar: A 13-step agent design process that replaces Figma handoffs",
+      "description": "Hewar designs with one lead agent that fans work out to others: map the product, decide what each screen is for, borrow proven patterns through the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then polish, design every state, stress-test with worst-case data, and move approved components into a shared package engineers wire to real data.",
+      "author": {
+        "display": "Hewar (@hewarsaber)",
+        "handle": "hewarsaber",
+        "x_user_id": "1727654155680968704",
+        "actor": "human:hewarsaber"
+      },
       "category": "design-systems",
       "tags": [
         "design-process",
@@ -144,134 +29,47 @@
         "shared-components",
         "multi-agent"
       ],
-      "author": "Hewar (@hewarsaber)",
-      "source_url": "https://x.com/hewarsaber/status/2137597329800593723",
-      "date_saved": "2026-12-29",
-      "summary": "Hewar designs with one lead agent that fans work out to others: map the product, decide what each screen is for, borrow proven patterns through the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then polish, design every state, stress-test with worst-case data, and move approved components into a shared package engineers wire to real data.",
+      "posted_at": "2026-12-28T17:11:32.000Z",
+      "latest_source_at": "2026-12-28T17:21:00.000Z",
+      "saved_at": "2026-12-29",
+      "status": "stable",
+      "version": 1,
+      "why": "Hewar designs with one lead agent that fans work out to others: map the product, decide what each screen is for, borrow proven patterns through the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then polish, design every state, stress-test with worst-case data, and move approved components into a shared package engineers wire to real data.",
       "apply_to": [
         "code",
         "skills",
         "plan-files"
       ],
-      "sources": [
+      "source_urls": [
         "https://x.com/hewarsaber/status/2137597329800593723",
         "https://x.com/hewarsaber/status/2137599712412787015"
       ],
-      "see_also": [
-        {
-          "id": "emil-kowalski-composable-ui-skills",
-          "note": "Hewar uses Emil's /break-ui skill for step 9"
-        },
-        {
-          "id": "agent-native-ds-compliance-blueprint",
-          "note": "Lint rules and a shared component package as design-system guardrails for agents"
-        }
+      "post_ids": [
+        "2137597329800593723",
+        "2137599712412787015"
       ],
-      "path": "collected/design-systems/hewar-agent-design-process.md"
+      "thumbnail": {
+        "resource": "/assets/thumbnails/hewar-agent-design-process.png",
+        "alt": "Dithered fan of blue screen mockups feeding a pink machine that outputs crumpled paper."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/hewarsaber/status/2137597329800593723",
+      "date_saved": "2026-12-29",
+      "summary": "Hewar designs with one lead agent that fans work out to others: map the product, decide what each screen is for, borrow proven patterns through the Mobbin MCP, explore 10-20 distinct versions on a prototype page, then polish, design every state, stress-test with worst-case data, and move approved components into a shared package engineers wire to real data."
     },
     {
-      "entry_kind": "collected",
-      "id": "serval-design-system-foundations",
-      "title": "Serval design system foundations for coding agents",
-      "category": "design-systems",
-      "tags": [
-        "design-systems",
-        "tokens",
-        "surfaces",
-        "oklch",
-        "agents",
-        "skills"
-      ],
-      "author": "Pablo Gupta (@semantic_mess, Serval)",
-      "source_url": "https://www.serval.com/blog/design-system-foundations",
-      "date_saved": "2026-12-25",
-      "summary": "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift.",
-      "apply_to": [
-        "code",
-        "skills",
-        "hooks",
-        "plan-files"
-      ],
-      "path": "collected/design-systems/serval-design-system-foundations.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "boris-cherny-how-i-use-claude-code",
-      "title": "Boris Cherny: How I Use Claude Code Today (12-Part Thread)",
-      "category": "hooks-and-skills",
-      "tags": [
-        "claude-code",
-        "agent-workflows",
-        "routines",
-        "verification",
-        "mcp",
-        "code-review",
-        "design-principles"
-      ],
-      "author": "Boris Cherny (@bcherny)",
-      "source_url": "https://x.com/bcherny/status/2135821781680509089",
-      "date_saved": "2026-12-26",
-      "summary": "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve.",
-      "apply_to": [
-        "skills",
-        "hooks",
-        "plan-files",
-        "code"
-      ],
-      "version": "2",
-      "updated": "2026-12-28",
-      "revisions": [
-        {
-          "version": "2",
-          "date": "2026-12-28",
-          "type": "update",
-          "cause": "https://x.com/bcherny/status/2136639215517786301",
-          "change": "Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases.",
-          "why": "Inference: Boris frames 1b as another version of a big ask (keep every check green and report only when a person is needed), so the reasoning looks like tip 12's: give Claude a large, ongoing outcome instead of a single fix. Past bugs are a concrete record of what the checks missed, and simple type and lint checks are less likely to break as the code changes. Boris does not state this reasoning himself."
-        }
-      ],
-      "path": "collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md"
-    },
-    {
-      "entry_kind": "collected",
-      "id": "emil-kowalski-composable-ui-skills",
-      "title": "Composable UI skills, doctor audits, and disposable tools",
-      "category": "hooks-and-skills",
-      "tags": [
-        "skills",
-        "prompts",
-        "ui",
-        "agents",
-        "doctor",
-        "tools"
-      ],
-      "author": "Emil Kowalski (@emilkowalski)",
-      "source_url": "https://aiforui.dev/",
-      "date_saved": "2026-12-25",
-      "summary": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools.",
-      "apply_to": [
-        "skills",
-        "hooks",
-        "plan-files"
-      ],
-      "version": "2",
-      "updated": "2026-12-28",
-      "revisions": [
-        {
-          "version": "2",
-          "date": "2026-12-28",
-          "type": "update",
-          "cause": "https://github.com/emilkowalski/skills/pull/78",
-          "change": "Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.",
-          "why": "Stated by Emil in PR #78: several animation skills answered the same request, so the agent had to guess which one to load. Narrow skills still help, but skills that overlap on the same request get merged and split by mode instead."
-        }
-      ],
-      "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md"
-    },
-    {
-      "entry_kind": "collected",
       "id": "greggberry-mcp-is-your-website",
+      "concept_id": "hooks-and-skills/greggberry-mcp-is-your-website",
+      "path": "collected/hooks-and-skills/greggberry-mcp-is-your-website.md",
+      "type": "Collected Advice",
       "title": "Gregg Berry: Treat your MCP as your company's website for agents",
+      "description": "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how.",
+      "author": {
+        "display": "Gregg Berry (@greggberry_)",
+        "handle": "greggberry_",
+        "x_user_id": "3342111909",
+        "actor": "human:greggberry_"
+      },
       "category": "hooks-and-skills",
       "tags": [
         "mcp",
@@ -282,30 +80,45 @@
         "feedback-loops",
         "agent-native"
       ],
-      "author": "Gregg Berry (@greggberry_)",
-      "source_url": "https://x.com/greggberry_/status/2137343237778018380",
-      "date_saved": "2026-12-29",
-      "summary": "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how.",
+      "posted_at": "2026-12-28T00:21:52.000Z",
+      "latest_source_at": "2026-12-28T00:21:52.000Z",
+      "saved_at": "2026-12-29",
+      "status": "stable",
+      "version": 1,
+      "why": "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how.",
       "apply_to": [
         "code",
         "skills",
         "plan-files"
       ],
-      "sources": [
+      "source_urls": [
         "https://x.com/greggberry_/status/2137343237778018380"
       ],
-      "see_also": [
-        {
-          "id": "agent-native-ds-compliance-blueprint",
-          "note": "Another angle on serving agents through an MCP surface (design-system compliance)"
-        }
+      "post_ids": [
+        "2137343237778018380"
       ],
-      "path": "collected/hooks-and-skills/greggberry-mcp-is-your-website.md"
+      "thumbnail": {
+        "resource": "/assets/thumbnails/greggberry-mcp-is-your-website.png",
+        "alt": "Dithered browser window, keypad, open book, pink bug tile, and a blue engine."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/greggberry_/status/2137343237778018380",
+      "date_saved": "2026-12-29",
+      "summary": "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how."
     },
     {
-      "entry_kind": "collected",
       "id": "thariq-taste-decisions-prompt",
+      "concept_id": "hooks-and-skills/thariq-taste-decisions-prompt",
+      "path": "collected/hooks-and-skills/thariq-taste-decisions-prompt.md",
+      "type": "Collected Advice",
       "title": "Thariq: Prompt to surface unstated taste and design decisions",
+      "description": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each.",
+      "author": {
+        "display": "Thariq (@trq212)",
+        "handle": "trq212",
+        "x_user_id": "352806502",
+        "actor": "human:trq212"
+      },
       "category": "hooks-and-skills",
       "tags": [
         "prompts",
@@ -314,38 +127,49 @@
         "slop",
         "prompt-hygiene"
       ],
-      "author": "Thariq (@trq212)",
-      "source_url": "https://x.com/trq212/status/2136923689232855137",
-      "date_saved": "2026-12-28",
-      "summary": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each.",
+      "posted_at": "2026-12-26T20:34:44.000Z",
+      "latest_source_at": "2026-12-27T02:35:45.000Z",
+      "saved_at": "2026-12-28",
+      "status": "stable",
+      "version": 2,
+      "why": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each.",
       "apply_to": [
         "skills",
         "plan-files",
         "code"
       ],
-      "version": "2",
-      "updated": "2026-12-28",
-      "sources": [
+      "source_urls": [
         "https://x.com/trq212/status/2136923689232855137",
         "https://x.com/trq212/status/2136923893533376975",
         "https://x.com/trq212/status/2137014544056676410"
       ],
-      "revisions": [
-        {
-          "version": "2",
-          "date": "2026-12-28",
-          "type": "update",
-          "cause": "https://x.com/trq212/status/2136923893533376975",
-          "change": "Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness.",
-          "why": "Inference: in his example, Thariq's log adds a Why column that the prompt itself does not ask for, which suggests the reasoning behind each decision is part of what makes the list useful to review. Thariq does not say this outright."
-        }
+      "post_ids": [
+        "2136923689232855137",
+        "2136923893533376975",
+        "2137014544056676410"
       ],
-      "path": "collected/hooks-and-skills/thariq-taste-decisions-prompt.md"
+      "thumbnail": {
+        "resource": "/assets/thumbnails/thariq-taste-decisions-prompt.png",
+        "alt": "Dithered open notebook with a pen beside a branching plant whose pink bloom is a decision node."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/trq212/status/2136923689232855137",
+      "date_saved": "2026-12-28",
+      "summary": "Thariq's anti-slop prompt: while implementing, the agent keeps a running list of the taste and design decisions it runs into that weren't in the prompt, and outputs them at the end along with the other options it considered for each."
     },
     {
-      "entry_kind": "collected",
       "id": "theo-claude-codebase-prompts",
+      "concept_id": "hooks-and-skills/theo-claude-codebase-prompts",
+      "path": "collected/hooks-and-skills/theo-claude-codebase-prompts.md",
+      "type": "Collected Advice",
       "title": "Theo: Claude Prompts for Codebase Improvements (10 Prompts)",
+      "description": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper.",
+      "author": {
+        "display": "Theo (@theo)",
+        "handle": "theo",
+        "x_user_id": "786375418685165568",
+        "actor": "human:theo"
+      },
       "category": "hooks-and-skills",
       "tags": [
         "claude-code",
@@ -357,22 +181,245 @@
         "slop",
         "agent-history"
       ],
-      "author": "Theo (@theo)",
-      "source_url": "https://x.com/theo/status/2136193752117252340",
-      "date_saved": "2026-12-26",
-      "summary": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper.",
+      "posted_at": "2026-12-24T20:14:13.000Z",
+      "latest_source_at": "2026-12-24T20:14:17.000Z",
+      "saved_at": "2026-12-26",
+      "status": "stable",
+      "version": 1,
+      "why": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper.",
       "apply_to": [
         "skills",
         "hooks",
         "plan-files",
         "code"
       ],
-      "path": "collected/hooks-and-skills/theo-claude-codebase-prompts.md"
+      "source_urls": [
+        "https://x.com/theo/status/2136193752117252340",
+        "https://x.com/theo/status/2136193754206015597",
+        "https://x.com/theo/status/2136193755938222190",
+        "https://x.com/theo/status/2136193757372686745",
+        "https://x.com/theo/status/2136193758953976207",
+        "https://x.com/theo/status/2136193760891724100",
+        "https://x.com/theo/status/2136193762397438207",
+        "https://x.com/theo/status/2136193763924226372",
+        "https://x.com/theo/status/2136193765660610755",
+        "https://x.com/theo/status/2136193767246094538",
+        "https://x.com/theo/status/2136193768747589704",
+        "https://x.com/theo/status/2136193769913581966"
+      ],
+      "post_ids": [
+        "2136193752117252340",
+        "2136193754206015597",
+        "2136193755938222190",
+        "2136193757372686745",
+        "2136193758953976207",
+        "2136193760891724100",
+        "2136193762397438207",
+        "2136193763924226372",
+        "2136193765660610755",
+        "2136193767246094538",
+        "2136193768747589704",
+        "2136193769913581966"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/theo-claude-codebase-prompts.png",
+        "alt": "Dithered pink magnifying glass over tangled blue parts beside a compartmented tray of sorted pieces."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/theo/status/2136193752117252340",
+      "date_saved": "2026-12-26",
+      "summary": "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper."
     },
     {
+      "id": "diegohaz-pure-css-squircles",
+      "concept_id": "ui-craft/diegohaz-pure-css-squircles",
+      "path": "collected/ui-craft/diegohaz-pure-css-squircles.md",
+      "type": "Collected Advice",
+      "title": "Pure CSS squircles with compensated border-radius",
+      "description": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk.",
+      "author": {
+        "display": "@diegohaz",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "squircles",
+        "corner-shape",
+        "superellipse",
+        "border-radius"
+      ],
+      "posted_at": "2026-12-24T12:11:22.000Z",
+      "latest_source_at": "2026-12-24T12:11:22.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2136072237145104403"
+      ],
+      "post_ids": [
+        "2136072237145104403"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-pure-css-squircles.png",
+        "alt": "Dithered blue ink drawing of a rounded square corner measured by a pink compass."
+      },
       "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2136072237145104403",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk."
+    },
+    {
+      "id": "boris-cherny-how-i-use-claude-code",
+      "concept_id": "hooks-and-skills/boris-cherny-how-i-use-claude-code",
+      "path": "collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md",
+      "type": "Collected Advice",
+      "title": "Boris Cherny: How I Use Claude Code Today (12-Part Thread)",
+      "description": "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve.",
+      "author": {
+        "display": "Boris Cherny (@bcherny)",
+        "handle": "bcherny",
+        "x_user_id": "159337660",
+        "actor": "human:bcherny"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "claude-code",
+        "agent-workflows",
+        "routines",
+        "verification",
+        "mcp",
+        "code-review",
+        "design-principles"
+      ],
+      "posted_at": "2026-12-23T19:36:09.000Z",
+      "latest_source_at": "2026-12-27T00:26:27.000Z",
+      "saved_at": "2026-12-26",
+      "status": "stable",
+      "version": 2,
+      "why": "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/bcherny/status/2135821781680509089",
+        "https://x.com/bcherny/status/2136639215517786301",
+        "https://x.com/bcherny/status/2135821783450460597",
+        "https://x.com/bcherny/status/2135821785723757018",
+        "https://x.com/bcherny/status/2135821787854422273",
+        "https://x.com/bcherny/status/2135821789733499201",
+        "https://x.com/bcherny/status/2135821792099041602",
+        "https://x.com/bcherny/status/2135821793848156191",
+        "https://x.com/bcherny/status/2135821795576156378",
+        "https://x.com/bcherny/status/2135821797371326959",
+        "https://x.com/bcherny/status/2135821799330050445",
+        "https://x.com/bcherny/status/2135821801209184764",
+        "https://x.com/bcherny/status/2135821803000156538",
+        "https://x.com/bcherny/status/2135821804933611812",
+        "https://x.com/bcherny/status/2136982002243101156",
+        "https://x.com/bcherny/status/2135821806426837235"
+      ],
+      "post_ids": [
+        "2135821781680509089",
+        "2136639215517786301",
+        "2135821783450460597",
+        "2135821785723757018",
+        "2135821787854422273",
+        "2135821789733499201",
+        "2135821792099041602",
+        "2135821793848156191",
+        "2135821795576156378",
+        "2135821797371326959",
+        "2135821799330050445",
+        "2135821801209184764",
+        "2135821803000156538",
+        "2135821804933611812",
+        "2136982002243101156",
+        "2135821806426837235"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/boris-cherny-how-i-use-claude-code.png",
+        "alt": "Dithered clipboard, three blue trays, a pink mechanical assembly, and a stamp."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/bcherny/status/2135821781680509089",
+      "date_saved": "2026-12-26",
+      "summary": "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve."
+    },
+    {
+      "id": "serval-design-system-foundations",
+      "concept_id": "design-systems/serval-design-system-foundations",
+      "path": "collected/design-systems/serval-design-system-foundations.md",
+      "type": "Collected Advice",
+      "title": "Serval design system foundations for coding agents",
+      "description": "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift.",
+      "author": {
+        "display": "Pablo Gupta (@semantic_mess, Serval)",
+        "handle": "semantic_mess",
+        "x_user_id": "1382077800291586055",
+        "actor": "human:semantic_mess"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "tokens",
+        "surfaces",
+        "oklch",
+        "agents",
+        "skills"
+      ],
+      "posted_at": "2026-12-23",
+      "latest_source_at": "2026-12-23T20:24:49.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://www.serval.com/blog/design-system-foundations",
+        "https://x.com/semantic_mess/status/2135834032713904452"
+      ],
+      "post_ids": [
+        "2135834032713904452"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/serval-design-system-foundations.png",
+        "alt": "Dithered stacked platforms in blue with a pink top slab, showing layered surfaces."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://www.serval.com/blog/design-system-foundations",
+      "date_saved": "2026-12-25",
+      "summary": "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift."
+    },
+    {
       "id": "fin-rewrite-test-suite",
+      "concept_id": "agent-evals/fin-rewrite-test-suite",
+      "path": "collected/agent-evals/fin-rewrite-test-suite.md",
+      "type": "Collected Advice",
       "title": "Fin: Rewrite tests from scratch inside an enforced testing harness",
+      "description": "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts.",
+      "author": {
+        "display": "Brian Scanlan (@brian_scanlan)",
+        "handle": "brian_scanlan",
+        "x_user_id": "42494932",
+        "actor": "human:brian_scanlan"
+      },
       "category": "agent-evals",
       "tags": [
         "testing",
@@ -384,26 +431,295 @@
         "claude-code",
         "agents"
       ],
-      "author": "Brian Scanlan (@brian_scanlan)",
-      "source_url": "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
-      "date_saved": "2026-12-28",
-      "summary": "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts.",
+      "posted_at": "2026-12-22T12:15:51.000Z",
+      "latest_source_at": "2026-12-22T12:15:51.000Z",
+      "saved_at": "2026-12-28",
+      "status": "stable",
+      "version": 1,
+      "why": "The value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free.",
       "apply_to": [
         "code",
         "skills",
         "hooks",
         "plan-files"
       ],
-      "sources": [
+      "source_urls": [
         "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
         "https://x.com/brian_scanlan/status/2135348590784442790"
       ],
-      "path": "collected/agent-evals/fin-rewrite-test-suite.md"
+      "post_ids": [
+        "2135348590784442790"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/fin-rewrite-test-suite.png",
+        "alt": "Dithered blue ink drawing of a tangled heap of old punched tape and wires beside a stepped pyramid of blocks highlighted in pink, with a stopwatch in front.",
+        "page-asset": "asset:fin-test-rewrite.jpg"
+      },
+      "entry_kind": "collected",
+      "source_url": "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite",
+      "date_saved": "2026-12-28",
+      "summary": "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts."
     },
     {
+      "id": "diegohaz-oklch-tactile-buttons",
+      "concept_id": "ui-craft/diegohaz-oklch-tactile-buttons",
+      "path": "collected/ui-craft/diegohaz-oklch-tactile-buttons.md",
+      "type": "Collected Advice",
+      "title": "Single-token OKLCH tactile CSS buttons",
+      "description": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish.",
+      "author": {
+        "display": "@diegohaz",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "buttons",
+        "oklch",
+        "relative-colors",
+        "tactile",
+        "shadows"
+      ],
+      "posted_at": "2026-12-18T01:57:09.000Z",
+      "latest_source_at": "2026-12-18T01:57:09.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2133743339505651786"
+      ],
+      "post_ids": [
+        "2133743339505651786"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-oklch-tactile-buttons.png",
+        "alt": "Dithered drawing of two blue circular buttons flanking a raised pink rectangular button."
+      },
       "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2133743339505651786",
+      "date_saved": "2026-12-25",
+      "summary": "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish."
+    },
+    {
+      "id": "diegohaz-pure-css-rolling-numbers",
+      "concept_id": "ui-craft/diegohaz-pure-css-rolling-numbers",
+      "path": "collected/ui-craft/diegohaz-pure-css-rolling-numbers.md",
+      "type": "Collected Advice",
+      "title": "Pure CSS rolling number counter",
+      "description": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback.",
+      "author": {
+        "display": "@diegohaz",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "counters",
+        "property",
+        "animation",
+        "accessibility",
+        "math"
+      ],
+      "posted_at": "2026-12-13T00:20:38.000Z",
+      "latest_source_at": "2026-12-13T00:20:38.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2131907109495201991",
+        "https://codepen.io/diegohaz/pen/ogWOQWw"
+      ],
+      "post_ids": [
+        "2131907109495201991"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-pure-css-rolling-numbers.png",
+        "alt": "Dithered pink mechanical counter with five rolling digit drums."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2131907109495201991",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback."
+    },
+    {
+      "id": "diegohaz-css-toolbar-separators",
+      "concept_id": "ui-craft/diegohaz-css-toolbar-separators",
+      "path": "collected/ui-craft/diegohaz-css-toolbar-separators.md",
+      "type": "Collected Advice",
+      "title": "Pure CSS toolbar separators with flex gap rules",
+      "description": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap.",
+      "author": {
+        "display": "@diegohaz",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "flexbox",
+        "toolbar",
+        "column-rule",
+        "row-rule",
+        "wrap"
+      ],
+      "posted_at": "2026-12-10T20:05:54.000Z",
+      "latest_source_at": "2026-12-10T20:05:54.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2131118228088975810"
+      ],
+      "post_ids": [
+        "2131118228088975810"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-css-toolbar-separators.png",
+        "alt": "Dithered toolbar of blue controls divided by a pink vertical separator and blue rules."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2131118228088975810",
+      "date_saved": "2026-12-25",
+      "summary": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap."
+    },
+    {
+      "id": "emil-kowalski-composable-ui-skills",
+      "concept_id": "hooks-and-skills/emil-kowalski-composable-ui-skills",
+      "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md",
+      "type": "Collected Advice",
+      "title": "Composable UI skills, doctor audits, and disposable tools",
+      "description": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools.",
+      "author": {
+        "display": "Emil Kowalski (@emilkowalski)",
+        "handle": "emilkowalski",
+        "x_user_id": "1255500442898964481",
+        "actor": "human:emilkowalski"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "skills",
+        "prompts",
+        "ui",
+        "agents",
+        "doctor",
+        "tools"
+      ],
+      "posted_at": "2026-12-09T16:22:18.000Z",
+      "latest_source_at": "2026-12-26T23:21:55Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 2,
+      "why": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://aiforui.dev/",
+        "https://github.com/emilkowalski/skills/pull/78",
+        "https://github.com/emilkowalski/skills",
+        "https://aiforui.dev/prompts",
+        "https://x.com/emilkowalski/status/2133541558259515411",
+        "https://x.com/emilkowalski/status/2131439559682777407",
+        "https://x.com/emilkowalski/status/2130796150353506634",
+        "https://x.com/emilkowalski/status/2130699568144863633",
+        "https://github.com/emilkowalski/skills/pull/80",
+        "https://github.com/emilkowalski/skills/pull/81",
+        "https://github.com/emilkowalski/skills/pull/79"
+      ],
+      "post_ids": [
+        "2133541558259515411",
+        "2131439559682777407",
+        "2130796150353506634",
+        "2130699568144863633"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/emil-kowalski-composable-ui-skills.png",
+        "alt": "Dithered drawing of blue pens, a pink utility knife, a small flower, and a standing mirror."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://aiforui.dev/",
+      "date_saved": "2026-12-25",
+      "summary": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools."
+    },
+    {
+      "id": "agent-native-ds-compliance-blueprint",
+      "concept_id": "design-systems/agent-native-ds-compliance-blueprint",
+      "path": "collected/design-systems/agent-native-ds-compliance-blueprint.md",
+      "type": "Collected Advice",
+      "title": "Agent-native design system compliance blueprint",
+      "description": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts.",
+      "author": {
+        "display": "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "agents",
+        "mcp",
+        "lint",
+        "hooks",
+        "ci"
+      ],
+      "posted_at": "2026-11-11",
+      "latest_source_at": "2026-12-07T00:00:00.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://designsystem.ny.gov/about/updates/nysds-mcp-server/",
+        "https://samrose.me/blog/ds-harness/",
+        "https://github.com/sam-b-rose/design-system-harness"
+      ],
+      "post_ids": [],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/agent-native-ds-compliance-blueprint.png",
+        "alt": "Dithered drawing of a crumpled blueprint, a pink caliper, a crane hook, and a blue vise."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://designsystem.ny.gov/about/updates/nysds-mcp-server/",
+      "date_saved": "2026-12-25",
+      "summary": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts."
+    },
+    {
       "id": "production-evals-and-infra",
+      "concept_id": "agent-evals/production-evals-and-infra",
+      "path": "collected/agent-evals/production-evals-and-infra.md",
+      "type": "Collected Advice",
       "title": "Production agent evals and infrastructure",
+      "description": "Production agent eval patterns: outcome grading over transcripts, pass^k consistency tracking, thousand-scale full-app sandboxed evals, and separated Playwright graders.",
+      "author": {
+        "display": "Synthesis (Anthropic, Legora/Modal, OpenAI)"
+      },
       "category": "agent-evals",
       "tags": [
         "evals",
@@ -413,22 +729,46 @@
         "playwright",
         "graders"
       ],
-      "author": "Synthesis (Anthropic, Legora/Modal, OpenAI)",
-      "source_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
-      "date_saved": "2026-12-25",
-      "summary": "Production agent eval patterns: outcome grading over transcripts, pass^k consistency tracking, thousand-scale full-app sandboxed evals, and separated Playwright graders.",
+      "posted_at": "2025-11-26",
+      "latest_source_at": "2026-10-19T00:00:00.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "Production agent eval patterns: outcome grading over transcripts, pass^k consistency tracking, thousand-scale full-app sandboxed evals, and separated Playwright graders.",
       "apply_to": [
         "code",
         "skills",
         "hooks",
         "plan-files"
       ],
-      "path": "collected/agent-evals/production-evals-and-infra.md"
+      "source_urls": [
+        "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+        "https://legora.com/engineering/building-scalable-evals-infrastructure-for-legal-agents",
+        "https://modal.com/blog/how-legora-runs-thousand-scale-parallel-agent-evals-on-modal-sandboxes",
+        "https://www.anthropic.com/research/harness-design-long-running-apps",
+        "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+        "https://developers.openai.com/api/docs/guides/trace-grading"
+      ],
+      "post_ids": [],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/production-evals-and-infra.png",
+        "alt": "Dithered rows of blue terminals with a pink stamp, a dark block, and a blank sheet in front."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "date_saved": "2026-12-25",
+      "summary": "Production agent eval patterns: outcome grading over transcripts, pass^k consistency tracking, thousand-scale full-app sandboxed evals, and separated Playwright graders."
     },
     {
-      "entry_kind": "collected",
       "id": "production-agent-patterns",
+      "concept_id": "legal-tech/production-agent-patterns",
+      "path": "collected/legal-tech/production-agent-patterns.md",
+      "type": "Collected Advice",
       "title": "Production legal agent verification and eval patterns",
+      "description": "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation.",
+      "author": {
+        "display": "Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)"
+      },
       "category": "legal-tech",
       "tags": [
         "legal",
@@ -438,16 +778,37 @@
         "verification",
         "research"
       ],
-      "author": "Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)",
-      "source_url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
-      "date_saved": "2026-12-25",
-      "summary": "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation.",
+      "posted_at": "2024-08-29T18:48:00.000Z",
+      "latest_source_at": "2026-12-17T17:00:00.000Z",
+      "saved_at": "2026-12-25",
+      "status": "stable",
+      "version": 1,
+      "why": "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation.",
       "apply_to": [
         "code",
         "skills",
         "plan-files"
       ],
-      "path": "collected/legal-tech/production-agent-patterns.md"
+      "source_urls": [
+        "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+        "https://www.harvey.ai/blog/how-harvey-is-building-reviews-and-verification",
+        "https://www.harvey.ai/blog/introducing-biglaw-bench",
+        "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/",
+        "https://www.thomsonreuters.com/en-us/posts/innovation/why-legal-ai-needs-a-new-standard-inside-thomson-reuters-cocobench/",
+        "https://www.thomsonreuters.com/en-us/posts/innovation/when-legal-ai-is-evaluated-like-legal-work-the-results-change/",
+        "https://legora.com/engineering/building-scalable-evals-infrastructure-for-legal-agents",
+        "https://www.hebbia.com/blog/inside-hebbias-deeper-research-agent",
+        "https://www.vals.ai/benchmarks/legal_index"
+      ],
+      "post_ids": [],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/production-agent-patterns.png",
+        "alt": "Dithered law books, a pink sealed document with a magnifying glass, a pen, and scales of justice."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0",
+      "date_saved": "2026-12-25",
+      "summary": "How leading legal tech production agent systems handle verification, citation grounding, long-horizon evals, and context distillation."
     }
   ]
 }

@@ -1,18 +1,21 @@
 {
-  "generated_at": "2026-12-28T00:25:10.548Z",
+  "okf_version": "0.3",
   "kind": "personal-perspective",
   "count": 4,
-  "statuses": [
-    "draft",
-    "adopted"
-  ],
+  "default_sort": "created_at_desc",
   "entries": [
     {
-      "entry_kind": "personal-perspective",
       "id": "agent-design-system-foundations",
+      "concept_id": "agent-design-system-foundations",
+      "path": "my-perspectives/agent-design-system-foundations.md",
+      "type": "Personal Perspective",
       "title": "Design-system foundations agents can follow",
-      "author": "Kawaruuu (me)",
-      "status": "draft",
+      "description": "Draft comparison of Serval, Emil, Diego, and the agent-native compliance blueprint on how a design system should constrain coding agents, with a tentative question about defaults versus progressive CSS recipes.",
+      "author": {
+        "display": "Kawaruuu (me)",
+        "handle": "Kawaruuu3",
+        "actor": "human:Kawaruuu3"
+      },
       "category": "design-systems",
       "tags": [
         "design-systems",
@@ -22,129 +25,44 @@
         "agents",
         "skills"
       ],
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "status": "draft",
+      "version": 1,
       "draws_from": [
-        {
-          "id": "serval-design-system-foundations",
-          "note": "Four surface roles, four deterministic rules, /become-designer, and Theme Lab as the preview surface."
-        },
-        {
-          "id": "emil-kowalski-composable-ui-skills",
-          "note": "Encode taste into tokens, component metadata, and a linter; keep a /surfaces skill; treat Theme Lab as a disposable preview tool."
-        },
-        {
-          "id": "diegohaz-oklch-tactile-buttons",
-          "note": "Single-token OKLCH buttons with relative-color derivatives, inset lighting, and a documented press contract."
-        },
-        {
-          "id": "diegohaz-pure-css-squircles",
-          "note": "Progressive-enhancement squircles with compensated radius, plus the concentric-radius caveat against making them a system default."
-        },
-        {
-          "id": "agent-native-ds-compliance-blueprint",
-          "note": "Four enforcement layers: discovery, deterministic static checks, agent hooks, and CI visual or DOM contracts."
-        }
+        "serval-design-system-foundations",
+        "emil-kowalski-composable-ui-skills",
+        "diegohaz-oklch-tactile-buttons",
+        "diegohaz-pure-css-squircles",
+        "agent-native-ds-compliance-blueprint"
       ],
-      "positions": [
-        {
-          "source": "serval-design-system-foundations",
-          "stance": "Agents drifted because the codebase offered several valid ways to solve the same UI problem. Collapse tokens into page, inset, card, and float, then compute borders, contrast, hover/press washes, and elevation from four deterministic rules. /become-designer forces the agent to pick a component and surface role before it writes fill, edge, or shadow. Theme Lab is the disposable preview surface."
-        },
-        {
-          "source": "emil-kowalski-composable-ui-skills",
-          "stance": "Encode design-system taste into tokens, component metadata such as whenNotToUse, limits, and aliases, and a linter that catches raw hex, one-off spacing, and duplicate primary buttons. Keep a narrow /surfaces skill. Build small disposable preview tools; Theme Lab is useful because it previews tokens."
-        },
-        {
-          "source": "diegohaz-oklch-tactile-buttons",
-          "stance": "Drive every highlight, shadow, and gradient from one --color using OKLCH relative colors. Skip standard borders. Use dual inset shadows at rest, then invert the lighting and squish from the bottom on press. Skills should forbid one-off hex hover colors on filled buttons and require OKLCH relative derivatives from a single token."
-        },
-        {
-          "source": "diegohaz-pure-css-squircles",
-          "stance": "corner-shape: squircle changes the curve inside the existing border-radius box, so compensate border-radius and wrap the enhancement in @supports. Nested squircles need a separate concentric-radius recipe. Diego noted he is not shipping this in Ariakit because concentric border radii do not align cleanly with squircles. Treat corner-shape as progressive enhancement."
-        },
-        {
-          "source": "agent-native-ds-compliance-blueprint",
-          "stance": "Agents guess unless the design system is discoverable, checkable, and enforced in the loop. Use discovery, deterministic static checks with no LLM in the check, agent loop hooks, and CI visual or DOM contracts. Keep AGENTS.md a short router. Hooks are a safety net after docs and ds check, not a substitute for them."
-        }
-      ],
-      "tensions": [
-        "Serval wants system-wide deterministic surface roles and rules. Diego's squircle recipe is progressive enhancement with browser-support limits, and he is not shipping squircles in Ariakit because concentric radii do not align cleanly.",
-        "Diego's tactile buttons derive lighting from one --color and skip standard borders. Serval computes borders from OKLCH lightness steps between page and float, and uses RGB ink-blending for hover and press instead of ad-hoc grays.",
-        "Emil encodes taste in tokens, metadata, a linter, and a narrow /surfaces skill. The compliance blueprint adds discovery, ds check, hooks, and CI visual contracts as enforcement layers around whatever the system defines."
-      ],
-      "date_created": "2026-12-28",
-      "updated": "2026-12-28",
-      "summary": "Draft comparison of Serval, Emil, Diego, and the agent-native compliance blueprint on how a design system should constrain coding agents, with a tentative question about defaults versus progressive CSS recipes.",
+      "thumbnail": {
+        "resource": "/assets/thumbnails/agent-design-system-foundations.png",
+        "alt": "Dithered spirit level and book above stacked pink token trays."
+      },
       "apply_to": [
         "code",
         "skills",
         "hooks",
         "plan-files"
       ],
-      "path": "my-perspectives/agent-design-system-foundations.md"
-    },
-    {
       "entry_kind": "personal-perspective",
-      "id": "prompting-style-and-verification",
-      "title": "High-level prompts, prescribed hunts, and verification loops",
-      "author": "Kawaruuu (me)",
-      "status": "draft",
-      "category": "hooks-and-skills",
-      "tags": [
-        "prompts",
-        "verification",
-        "claude-code",
-        "skills",
-        "tools"
-      ],
-      "draws_from": [
-        {
-          "id": "boris-cherny-how-i-use-claude-code",
-          "note": "High-level coworker prompts, end-to-end verification skills, auto mode, and optimization paired with those checks."
-        },
-        {
-          "id": "theo-claude-codebase-prompts",
-          "note": "Long prescribed hunt prompts that require measurement, ranked PRs, check-in loops, and approval gates."
-        },
-        {
-          "id": "emil-kowalski-composable-ui-skills",
-          "note": "Composable skills, pruning of handholding as models improve, and disposable preview or verification tools when prompting feels like a casino."
-        }
-      ],
-      "positions": [
-        {
-          "source": "boris-cherny-how-i-use-claude-code",
-          "stance": "Give Claude a high-level prompt the way you would a coworker. Give Claude a way to test its work end-to-end, ideally through nested verify skills. Combine optimization with that same end-to-end check. Use auto mode so long-running work is not gated on repeated yes clicks. Ask for a bigger version of the last task as models improve."
-        },
-        {
-          "source": "theo-claude-codebase-prompts",
-          "stance": "Give an agent a concrete codebase-improvement hunt, make it measure before it proposes, and have it open labeled PRs ranked by size of win and level of risk. Several prompts prescribe workflows, subagent counts, before-and-after numbers, check-in loops every 1-2 hours, and human approval for closing PRs or merging billing, auth, migration, or data-deletion changes."
-        },
-        {
-          "source": "emil-kowalski-composable-ui-skills",
-          "stance": "Encode taste as small composable skills instead of one giant prompt. As models improve, audit and prune handholding. When prompting feels like a casino, build a small disposable preview or verification tool and use it. Review loops can prototype several variations, then inspect the exact frame that feels wrong."
-        }
-      ],
-      "tensions": [
-        "Boris says older models needed step-by-step prompts and careful monitoring, and that current models should get coworker-style outcome prompts. Theo's collected prompts are highly prescribed hunts with labels, ranking, and follow-up messages.",
-        "Emil says to prune handholding that newer models no longer need. Theo's prompts keep detailed process instructions, including measure-before-propose and a second agent whose job is to prove an idea wrong.",
-        "Boris wants Claude to verify its own work through skills and simulators. Emil wants a separate disposable preview or verification tool when prompting is unreliable. Both value verification, but they place the check in different artifacts."
-      ],
+      "summary": "Draft comparison of Serval, Emil, Diego, and the agent-native compliance blueprint on how a design system should constrain coding agents, with a tentative question about defaults versus progressive CSS recipes.",
       "date_created": "2026-12-28",
-      "updated": "2026-12-28",
-      "summary": "Draft comparison of Boris, Theo, and Emil on prompt specificity and verification, with a tentative question about when this repo should use high-level outcomes versus prescribed hunts.",
-      "apply_to": [
-        "skills",
-        "hooks",
-        "plan-files"
-      ],
-      "path": "my-perspectives/prompting-style-and-verification.md"
+      "updated": "2026-12-28"
     },
     {
-      "entry_kind": "personal-perspective",
       "id": "narrow-skills-vs-bundled-prompts",
+      "concept_id": "narrow-skills-vs-bundled-prompts",
+      "path": "my-perspectives/narrow-skills-vs-bundled-prompts.md",
+      "type": "Personal Perspective",
       "title": "Narrow composable skills vs bundled prompt packs",
-      "author": "Kawaruuu (me)",
-      "status": "draft",
+      "description": "Draft comparison of Emil's narrow composable skills, Theo's named hunt prompts, and Boris's nested verify skills, with a tentative question about how this repo should package reusable agent guidance.",
+      "author": {
+        "display": "Kawaruuu (me)",
+        "handle": "Kawaruuu3",
+        "actor": "human:Kawaruuu3"
+      },
       "category": "hooks-and-skills",
       "tags": [
         "skills",
@@ -153,55 +71,84 @@
         "doctor",
         "verification"
       ],
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "status": "draft",
+      "version": 1,
       "draws_from": [
-        {
-          "id": "emil-kowalski-composable-ui-skills",
-          "note": "Argues for small composable skills, /doctor pruning, and graduating frequent prompts into skills."
-        },
-        {
-          "id": "theo-claude-codebase-prompts",
-          "note": "Records ten long named hunt prompts and says they can be saved as separate skills or as one skill that lists all ten."
-        },
-        {
-          "id": "boris-cherny-how-i-use-claude-code",
-          "note": "Recommends nested verify skills per surface, plus high-level prompts instead of step lists."
-        }
+        "emil-kowalski-composable-ui-skills",
+        "theo-claude-codebase-prompts",
+        "boris-cherny-how-i-use-claude-code"
       ],
-      "positions": [
-        {
-          "source": "emil-kowalski-composable-ui-skills",
-          "stance": "Encode taste as small composable skills instead of one giant prompt. A skill that covers typography, surfaces, motion, and product thinking becomes the bloated prompt it was meant to replace. Frequent prompts should graduate into skills. As models improve, run a /doctor audit and cut handholding newer models no longer need."
-        },
-        {
-          "source": "theo-claude-codebase-prompts",
-          "stance": "Give an agent a concrete named hunt, make it measure before it proposes, and have it open labeled PRs ranked by win size and risk. The How to Apply section says to save each prompt as its own reusable skill, or one skill that lists all ten, so an agent can run a named hunt against any repo."
-        },
-        {
-          "source": "boris-cherny-how-i-use-claude-code",
-          "stance": "Create a skill called verify with instructions for the relevant surface, put it in .claude/skills/, and allow as many nested verify skills as the codebase needs so Claude can reach for the right one. Prompt at a high level, the way you would a coworker, rather than with step-by-step lists written for older models."
-        }
-      ],
-      "tensions": [
-        "Emil wants each skill to stay narrow and strict. Theo's How to Apply allows either ten separate hunt skills or one skill that lists all ten prompts.",
-        "Boris wants many nested verify skills, one per surface, and also says a routine can start from a plain-language ask rather than a long crafted prompt.",
-        "Emil says frequent prompts should graduate into skills and obsolete always-do-X rules should be pruned. Theo's collected entry keeps the ten prompts verbatim as starting material rather than already-split skills."
-      ],
-      "date_created": "2026-12-28",
-      "updated": "2026-12-28",
-      "summary": "Draft comparison of Emil's narrow composable skills, Theo's named hunt prompts, and Boris's nested verify skills, with a tentative question about how this repo should package reusable agent guidance.",
+      "thumbnail": {
+        "resource": "/assets/thumbnails/narrow-skills-vs-bundled-prompts.png",
+        "alt": "Dithered row of four pink capsules beside a dense blue bundle of papers."
+      },
       "apply_to": [
         "skills",
         "hooks",
         "plan-files"
       ],
-      "path": "my-perspectives/narrow-skills-vs-bundled-prompts.md"
+      "entry_kind": "personal-perspective",
+      "summary": "Draft comparison of Emil's narrow composable skills, Theo's named hunt prompts, and Boris's nested verify skills, with a tentative question about how this repo should package reusable agent guidance.",
+      "date_created": "2026-12-28",
+      "updated": "2026-12-28"
     },
     {
-      "entry_kind": "personal-perspective",
-      "id": "verification-evals-and-proof",
-      "title": "Self-checks, separate graders, and proof of work",
-      "author": "Kawaruuu (me)",
+      "id": "prompting-style-and-verification",
+      "concept_id": "prompting-style-and-verification",
+      "path": "my-perspectives/prompting-style-and-verification.md",
+      "type": "Personal Perspective",
+      "title": "High-level prompts, prescribed hunts, and verification loops",
+      "description": "Draft comparison of Boris, Theo, and Emil on prompt specificity and verification, with a tentative question about when this repo should use high-level outcomes versus prescribed hunts.",
+      "author": {
+        "display": "Kawaruuu (me)",
+        "handle": "Kawaruuu3",
+        "actor": "human:Kawaruuu3"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "prompts",
+        "verification",
+        "claude-code",
+        "skills",
+        "tools"
+      ],
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
       "status": "draft",
+      "version": 1,
+      "draws_from": [
+        "boris-cherny-how-i-use-claude-code",
+        "theo-claude-codebase-prompts",
+        "emil-kowalski-composable-ui-skills"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/prompting-style-and-verification.png",
+        "alt": "Dithered blank card, a laptop under a magnifying glass, and a pink loupe."
+      },
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "entry_kind": "personal-perspective",
+      "summary": "Draft comparison of Boris, Theo, and Emil on prompt specificity and verification, with a tentative question about when this repo should use high-level outcomes versus prescribed hunts.",
+      "date_created": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "verification-evals-and-proof",
+      "concept_id": "verification-evals-and-proof",
+      "path": "my-perspectives/verification-evals-and-proof.md",
+      "type": "Personal Perspective",
+      "title": "Self-checks, separate graders, and proof of work",
+      "description": "Draft comparison of self-check skills, disposable verification tools, separate eval graders, and legal proof-of-work, with a tentative question about which check belongs in the agent loop versus outside it.",
+      "author": {
+        "display": "Kawaruuu (me)",
+        "handle": "Kawaruuu3",
+        "actor": "human:Kawaruuu3"
+      },
       "category": "agent-evals",
       "tags": [
         "verification",
@@ -210,65 +157,32 @@
         "citations",
         "tools"
       ],
+      "created_at": "2026-12-28",
+      "updated_at": "2026-12-28",
+      "status": "draft",
+      "version": 1,
       "draws_from": [
-        {
-          "id": "boris-cherny-how-i-use-claude-code",
-          "note": "Give Claude a way to check its work end-to-end through nested verify skills and runtime tools."
-        },
-        {
-          "id": "emil-kowalski-composable-ui-skills",
-          "note": "When prompting feels like a casino, build a small disposable preview or verification tool and use it."
-        },
-        {
-          "id": "production-evals-and-infra",
-          "note": "Grade outcomes rather than transcripts, track pass^k, and keep a separate calibrated Playwright evaluator."
-        },
-        {
-          "id": "production-agent-patterns",
-          "note": "Legal agents verify citations and quotes, emit scope notes, and grade long-horizon deliverables with lawyer preference."
-        },
-        {
-          "id": "theo-claude-codebase-prompts",
-          "note": "Measure before proposing, turn agent history into evals, and use a second agent to prove findings or ideas wrong."
-        }
+        "boris-cherny-how-i-use-claude-code",
+        "emil-kowalski-composable-ui-skills",
+        "production-evals-and-infra",
+        "production-agent-patterns",
+        "theo-claude-codebase-prompts"
       ],
-      "positions": [
-        {
-          "source": "boris-cherny-how-i-use-claude-code",
-          "stance": "It is super important that Claude has a way to test its work end-to-end, whether that is an iOS simulator, the Claude Chrome extension, or a Docker container with the service running. Results are way better if Claude can verify its work. The best way is a nested verify skill. Optimization should be combined with that same end-to-end check."
-        },
-        {
-          "source": "emil-kowalski-composable-ui-skills",
-          "stance": "When prompting feels like a casino, build a small disposable single-purpose preview or verification tool and use it. Disposable tools should stay single-purpose. Review loops can prototype several variations, then inspect the exact frame that feels wrong."
-        },
-        {
-          "source": "production-evals-and-infra",
-          "stance": "Grade the final environment state, not the transcript. Track consistency with pass^k. Run full-app sandboxed trials at thousand scale. Keep the UI generator separate from a calibrated Playwright evaluator. A generator grading its own UI is lenient; keep the evaluator separate and skeptical. Transcript grading is useful for debugging and should not be the primary score."
-        },
-        {
-          "source": "production-agent-patterns",
-          "stance": "Legal agents earn trust by proving the work: verify citations and quotes, show what was read and skipped, grade long-horizon deliverables with lawyer preference, and distill context without dropping the source trail. A real citation can still be misattributed. Scope notes matter because a clean memo can hide unread files."
-        },
-        {
-          "source": "theo-claude-codebase-prompts",
-          "stance": "Make the agent measure what happens today before it proposes anything: no number, no theory. Turn recurring agent failures into evals that still fail the way they did in real usage, then iterate on prompts, skills, and tools. In the slop audit, give every finding to a second agent whose job is to prove the code is needed. In the cost-and-performance hunt, have a separate agent try to prove each idea wrong before any work starts."
-        }
-      ],
-      "tensions": [
-        "Boris wants Claude to verify its own work through skills and runtime tools. The production evals entry says a generator grading its own UI is lenient and the evaluator should stay separate and skeptical.",
-        "Emil's disposable tools are single-purpose previews for UI work. Production evals ask for outcome graders, repeated trials, and sandboxed full-app runs. Legal verification adds citation, quote, and scope checks that UI previews do not cover.",
-        "Theo's hunts ask the working agent to measure and, in some prompts, to use a second agent as a skeptic. The evals entry still prefers grading what the agent produced over requiring a specific tool-call path, and it isolates trials from shared state."
-      ],
-      "date_created": "2026-12-28",
-      "updated": "2026-12-28",
-      "summary": "Draft comparison of self-check skills, disposable verification tools, separate eval graders, and legal proof-of-work, with a tentative question about which check belongs in the agent loop versus outside it.",
+      "thumbnail": {
+        "resource": "/assets/thumbnails/verification-evals-and-proof.png",
+        "alt": "Dithered blue ink drawing of a machined part in a tray, set apart from an inspection gauge and a stamp, beside a sealed evidence folder highlighted in pink.",
+        "page-asset": "asset:perspective-verification.png"
+      },
       "apply_to": [
         "code",
         "skills",
         "hooks",
         "plan-files"
       ],
-      "path": "my-perspectives/verification-evals-and-proof.md"
+      "entry_kind": "personal-perspective",
+      "summary": "Draft comparison of self-check skills, disposable verification tools, separate eval graders, and legal proof-of-work, with a tentative question about which check belongs in the agent loop versus outside it.",
+      "date_created": "2026-12-28",
+      "updated": "2026-12-28"
     }
   ]
 }

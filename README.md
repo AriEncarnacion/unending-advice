@@ -1,18 +1,18 @@
 # unending-advice
 
-A structured personal knowledge repository with two catalogs kept apart at the data level.
+A structured personal knowledge repository with two OKF v0.3 bundles kept apart at the data level.
 
 - [`collected/`](collected/) holds saved entries from other authors' X posts, threads, articles, and research briefs.
 - [`my-perspectives/`](my-perspectives/) holds the owner's own synthesized opinions.
 
-Humans can browse either catalog. Coding agents can search, filter, and apply collected techniques to code, plugins, skills, hooks, and plan files. Full schema and ownership rules live in [`CONVENTIONS.md`](CONVENTIONS.md).
+Humans can browse either catalog. Coding agents can search, filter, and apply collected techniques to code, plugins, skills, hooks, and plan files. Full schema and ownership rules live in [`CONVENTIONS.md`](CONVENTIONS.md). Remote agents can start from [`llms.txt`](llms.txt).
 
 ## Catalogs
 
 | Area | What lives here | Machine index | Human index |
 | --- | --- | --- | --- |
-| [`collected/`](collected/) | Other authors' saved entries | [`collected/index.json`](collected/index.json) | [`collected/INDEX.md`](collected/INDEX.md) |
-| [`my-perspectives/`](my-perspectives/) | Owner's personal perspectives | [`my-perspectives/index.json`](my-perspectives/index.json) | [`my-perspectives/INDEX.md`](my-perspectives/INDEX.md) |
+| [`collected/`](collected/) | Other authors' saved entries | [`collected/index.json`](collected/index.json) | [`collected/index.md`](collected/index.md) |
+| [`my-perspectives/`](my-perspectives/) | Owner's personal perspectives | [`my-perspectives/index.json`](my-perspectives/index.json) | [`my-perspectives/index.md`](my-perspectives/index.md) |
 
 Root [`index.json`](index.json) is a compatibility alias of the collected catalog. Root [`INDEX.md`](INDEX.md) is a hub that points at both catalogs.
 
@@ -28,30 +28,34 @@ Root [`index.json`](index.json) is a compatibility alias of the collected catalo
 
 ## Collected frontmatter schema
 
-Every collected entry is a markdown file with YAML frontmatter. Required fields:
+Every collected entry is an OKF concept with YAML frontmatter. Required local fields:
 
 ```yaml
 ---
-entry_kind: collected
-id: unique-kebab-slug
+type: Collected Advice
 title: "Clear descriptive title"
-category: ui-craft | design-systems | hooks-and-skills | agent-evals | legal-tech
+description: "One-to-two sentence takeaway."
+resource: "https://..."
 tags: [tag-one, tag-two]
-author: "@handle or Org Name"
-source_url: "https://..."
-date_saved: "2026-12-25"
-summary: "One-to-two sentence takeaway."
-apply_to: [code, skills, hooks, plan-files]
+status: stable
+x-ua-id: unique-kebab-slug
+x-ua-entry-kind: collected
+x-ua-category: ui-craft | design-systems | hooks-and-skills | agent-evals | legal-tech
+x-ua-author:
+  display: "@handle or Org Name"
+x-ua-posted-at: "2026-12-22T12:15:51.000Z"
+x-ua-saved-at: "2026-12-25"
+x-ua-apply-to: [code, skills, hooks, plan-files]
 ---
 ```
 
 Rules:
 
-- `id` is unique across the repo and uses kebab-case.
-- `category` must match the directory the file lives in under `collected/`.
-- `apply_to` values are drawn from `code`, `skills`, `hooks`, and `plan-files`.
-- `date_saved` is `YYYY-MM-DD`.
-- `source_url` is the primary source. Extra URLs belong in the body.
+- `x-ua-id` is unique across the repo and uses kebab-case.
+- `x-ua-category` must match the directory the file lives in under `collected/`.
+- `x-ua-apply-to` values are drawn from `code`, `skills`, `hooks`, and `plan-files`.
+- `x-ua-posted-at` is the original author post date. `x-ua-saved-at` is when the repo saved it.
+- `resource` is the primary source. Extra URLs belong in `sources` and in the body.
 
 Each collected entry body uses four sections:
 
@@ -64,32 +68,35 @@ Each collected entry body uses four sections:
 
 ```yaml
 ---
-entry_kind: personal-perspective
-id: unique-kebab-slug
+type: Personal Perspective
 title: "Clear descriptive title"
-author: "Kawaruuu (me)"
-status: draft | adopted
-draws_from:
+description: "One-to-two sentence takeaway."
+status: draft | stable
+x-ua-id: unique-kebab-slug
+x-ua-entry-kind: personal-perspective
+x-ua-author:
+  display: "Kawaruuu (me)"
+x-ua-draws-from:
   - id: collected-entry-id
     note: "What this collected entry contributes"
-positions:
+x-ua-positions:
   - source: collected-entry-id
     stance: "Faithful statement of that source's position"
-tensions:
+x-ua-tensions:
   - "Named tension between sources"
-date_created: "2026-12-28"
-updated: "2026-12-28"
-summary: "One-to-two sentence takeaway."
+x-ua-created-at: "2026-12-28"
+x-ua-updated-at: "2026-12-28"
 ---
 ```
 
-Optional fields: `category`, `tags`, `apply_to`. See [`CONVENTIONS.md`](CONVENTIONS.md).
+Optional fields: `x-ua-category`, `tags`, `x-ua-apply-to`. See [`CONVENTIONS.md`](CONVENTIONS.md).
 
 ## CLI
 
-Zero-dependency Node ESM. From the repo root:
+Node ESM with a YAML parser. From the repo root:
 
 ```bash
+npm install
 npm run index
 # or
 node scripts/kb.mjs build
@@ -108,6 +115,9 @@ npm run search -- --category design-systems --q surface --json
 npm run search -- --kind personal --q verification --json
 npm run search -- --kind all --q skills --json
 node scripts/kb.mjs search --tag evals --json
+node scripts/kb.mjs get fin-rewrite-test-suite --json
+node scripts/kb.mjs timeline --author diegohaz
+node scripts/kb.mjs validate
 ```
 
 Flags:
@@ -118,13 +128,14 @@ Flags:
 | `--category <cat>` | Exact category match |
 | `--tag <tag>` | Exact tag match, case-insensitive |
 | `--author <handle>` | Substring match against the author field (`@` optional) |
-| `--q <query>` | All query terms must appear in title, summary, tags, author, or body |
+| `--q <query>` | All query terms must appear in title, summary, tags, author, Why, or body |
+| `--from` / `--to` | Inclusive `YYYY-MM-DD` range on original post date or creation date |
 | `--json` | Machine-readable results for agents |
 
 ## Add a new collected item
 
 1. Pick the category directory under `collected/` that matches the technique.
-2. Create `collected/<category>/<kebab-id>.md` with valid frontmatter and the four body sections.
+2. Create `collected/<category>/<kebab-id>.md` with valid OKF frontmatter and the four body sections.
 3. Put exact snippets in **Technical Details / Code**. Put application guidance in **How to Apply**.
 4. Run `npm run index` and fix any validation errors.
 5. Commit the new file together with the regenerated indexes.

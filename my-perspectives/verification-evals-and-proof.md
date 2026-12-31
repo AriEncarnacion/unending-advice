@@ -1,41 +1,123 @@
 ---
-entry_kind: personal-perspective
-id: verification-evals-and-proof
-title: "Self-checks, separate graders, and proof of work"
-author: "Kawaruuu (me)"
+type: Personal Perspective
+title: Self-checks, separate graders, and proof of work
+description: Draft comparison of self-check skills, disposable verification
+  tools, separate eval graders, and legal proof-of-work, with a tentative
+  question about which check belongs in the agent loop versus outside it.
+tags:
+  - verification
+  - evals
+  - graders
+  - citations
+  - tools
 status: draft
-category: agent-evals
-tags: [verification, evals, graders, citations, tools]
-draws_from:
+sources:
   - id: boris-cherny-how-i-use-claude-code
-    note: "Give Claude a way to check its work end-to-end through nested verify skills and runtime tools."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+    title: "Boris Cherny: How I Use Claude Code Today (12-Part Thread)"
   - id: emil-kowalski-composable-ui-skills
-    note: "When prompting feels like a casino, build a small disposable preview or verification tool and use it."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+    title: Composable UI skills, doctor audits, and disposable tools
   - id: production-evals-and-infra
-    note: "Grade outcomes rather than transcripts, track pass^k, and keep a separate calibrated Playwright evaluator."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/agent-evals/production-evals-and-infra.md
+    title: Production agent evals and infrastructure
   - id: production-agent-patterns
-    note: "Legal agents verify citations and quotes, emit scope notes, and grade long-horizon deliverables with lawyer preference."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/legal-tech/production-agent-patterns.md
+    title: Production legal agent verification and eval patterns
   - id: theo-claude-codebase-prompts
-    note: "Measure before proposing, turn agent history into evals, and use a second agent to prove findings or ideas wrong."
-positions:
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+    title: "Theo: Claude Prompts for Codebase Improvements (10 Prompts)"
+x-ua-id: verification-evals-and-proof
+x-ua-entry-kind: personal-perspective
+x-ua-category: agent-evals
+x-ua-author:
+  display: Kawaruuu (me)
+  handle: Kawaruuu3
+  actor: human:Kawaruuu3
+x-ua-created-at: 2026-12-28
+x-ua-updated-at: 2026-12-28
+x-ua-apply-to:
+  - code
+  - skills
+  - hooks
+  - plan-files
+x-ua-draws-from:
+  - id: boris-cherny-how-i-use-claude-code
+    note: Give Claude a way to check its work end-to-end through nested verify
+      skills and runtime tools.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
+  - id: emil-kowalski-composable-ui-skills
+    note: When prompting feels like a casino, build a small disposable preview or
+      verification tool and use it.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+  - id: production-evals-and-infra
+    note: Grade outcomes rather than transcripts, track pass^k, and keep a separate
+      calibrated Playwright evaluator.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/agent-evals/production-evals-and-infra.md
+  - id: production-agent-patterns
+    note: Legal agents verify citations and quotes, emit scope notes, and grade
+      long-horizon deliverables with lawyer preference.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/legal-tech/production-agent-patterns.md
+  - id: theo-claude-codebase-prompts
+    note: Measure before proposing, turn agent history into evals, and use a second
+      agent to prove findings or ideas wrong.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+x-ua-positions:
   - source: boris-cherny-how-i-use-claude-code
-    stance: "It is super important that Claude has a way to test its work end-to-end, whether that is an iOS simulator, the Claude Chrome extension, or a Docker container with the service running. Results are way better if Claude can verify its work. The best way is a nested verify skill. Optimization should be combined with that same end-to-end check."
+    stance: It is super important that Claude has a way to test its work end-to-end,
+      whether that is an iOS simulator, the Claude Chrome extension, or a Docker
+      container with the service running. Results are way better if Claude can
+      verify its work. The best way is a nested verify skill. Optimization
+      should be combined with that same end-to-end check.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/boris-cherny-how-i-use-claude-code.md
   - source: emil-kowalski-composable-ui-skills
-    stance: "When prompting feels like a casino, build a small disposable single-purpose preview or verification tool and use it. Disposable tools should stay single-purpose. Review loops can prototype several variations, then inspect the exact frame that feels wrong."
+    stance: When prompting feels like a casino, build a small disposable
+      single-purpose preview or verification tool and use it. Disposable tools
+      should stay single-purpose. Review loops can prototype several variations,
+      then inspect the exact frame that feels wrong.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
   - source: production-evals-and-infra
-    stance: "Grade the final environment state, not the transcript. Track consistency with pass^k. Run full-app sandboxed trials at thousand scale. Keep the UI generator separate from a calibrated Playwright evaluator. A generator grading its own UI is lenient; keep the evaluator separate and skeptical. Transcript grading is useful for debugging and should not be the primary score."
+    stance: Grade the final environment state, not the transcript. Track consistency
+      with pass^k. Run full-app sandboxed trials at thousand scale. Keep the UI
+      generator separate from a calibrated Playwright evaluator. A generator
+      grading its own UI is lenient; keep the evaluator separate and skeptical.
+      Transcript grading is useful for debugging and should not be the primary
+      score.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/agent-evals/production-evals-and-infra.md
   - source: production-agent-patterns
-    stance: "Legal agents earn trust by proving the work: verify citations and quotes, show what was read and skipped, grade long-horizon deliverables with lawyer preference, and distill context without dropping the source trail. A real citation can still be misattributed. Scope notes matter because a clean memo can hide unread files."
+    stance: "Legal agents earn trust by proving the work: verify citations and
+      quotes, show what was read and skipped, grade long-horizon deliverables
+      with lawyer preference, and distill context without dropping the source
+      trail. A real citation can still be misattributed. Scope notes matter
+      because a clean memo can hide unread files."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/legal-tech/production-agent-patterns.md
   - source: theo-claude-codebase-prompts
-    stance: "Make the agent measure what happens today before it proposes anything: no number, no theory. Turn recurring agent failures into evals that still fail the way they did in real usage, then iterate on prompts, skills, and tools. In the slop audit, give every finding to a second agent whose job is to prove the code is needed. In the cost-and-performance hunt, have a separate agent try to prove each idea wrong before any work starts."
-tensions:
-  - "Boris wants Claude to verify its own work through skills and runtime tools. The production evals entry says a generator grading its own UI is lenient and the evaluator should stay separate and skeptical."
-  - "Emil's disposable tools are single-purpose previews for UI work. Production evals ask for outcome graders, repeated trials, and sandboxed full-app runs. Legal verification adds citation, quote, and scope checks that UI previews do not cover."
-  - "Theo's hunts ask the working agent to measure and, in some prompts, to use a second agent as a skeptic. The evals entry still prefers grading what the agent produced over requiring a specific tool-call path, and it isolates trials from shared state."
-date_created: "2026-12-28"
-updated: "2026-12-28"
-summary: "Draft comparison of self-check skills, disposable verification tools, separate eval graders, and legal proof-of-work, with a tentative question about which check belongs in the agent loop versus outside it."
-apply_to: [code, skills, hooks, plan-files]
+    stance: "Make the agent measure what happens today before it proposes anything:
+      no number, no theory. Turn recurring agent failures into evals that still
+      fail the way they did in real usage, then iterate on prompts, skills, and
+      tools. In the slop audit, give every finding to a second agent whose job
+      is to prove the code is needed. In the cost-and-performance hunt, have a
+      separate agent try to prove each idea wrong before any work starts."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/theo-claude-codebase-prompts.md
+x-ua-tensions:
+  - Boris wants Claude to verify its own work through skills and runtime tools.
+    The production evals entry says a generator grading its own UI is lenient
+    and the evaluator should stay separate and skeptical.
+  - Emil's disposable tools are single-purpose previews for UI work. Production
+    evals ask for outcome graders, repeated trials, and sandboxed full-app runs.
+    Legal verification adds citation, quote, and scope checks that UI previews
+    do not cover.
+  - Theo's hunts ask the working agent to measure and, in some prompts, to use a
+    second agent as a skeptic. The evals entry still prefers grading what the
+    agent produced over requiring a specific tool-call path, and it isolates
+    trials from shared state.
+x-ua-thumbnail:
+  resource: /assets/thumbnails/verification-evals-and-proof.png
+  alt: Dithered blue ink drawing of a machined part in a tray, set apart from an
+    inspection gauge and a stamp, beside a sealed evidence folder highlighted in
+    pink.
+  page-asset: asset:perspective-verification.png
+x-ua-version: 1
 ---
 
 # Self-checks, separate graders, and proof of work

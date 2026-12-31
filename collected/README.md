@@ -2,7 +2,7 @@
 
 Saved knowledge from other authors: X posts, threads, articles, and research briefs.
 
-Each file is a collected entry with `entry_kind: collected`. Category folders match the original layout:
+This directory is an OKF v0.3 bundle. Each entry has `type: Collected Advice` and `x-ua-*` fields. Category folders:
 
 - [`ui-craft/`](ui-craft/)
 - [`design-systems/`](design-systems/)
@@ -10,6 +10,6 @@ Each file is a collected entry with `entry_kind: collected`. Category folders ma
 - [`agent-evals/`](agent-evals/)
 - [`legal-tech/`](legal-tech/)
 
-Browse [`INDEX.md`](INDEX.md) or load [`index.json`](index.json).
+Browse [`index.md`](index.md) or load [`index.json`](index.json). Original post dates are in `x-ua-posted-at`.
 
 The owner's own synthesized opinions live separately in [`../my-perspectives/`](../my-perspectives/).

@@ -1,0 +1,27 @@
+# Unending advice
+
+Two separate OKF v0.3 bundles. Collected advice and personal perspectives stay apart.
+
+## Collected catalog
+
+- Human index: https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/collected/index.md
+- Machine catalog: https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/collected/index.json
+- Timeline: https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/collected/timeline.md
+
+Filter the JSON locally, then fetch only matching Markdown files under
+https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/collected/
+
+## Personal perspectives
+
+Read only when the user asks for their own stance.
+
+- Human index: https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/my-perspectives/index.md
+- Machine catalog: https://raw.githubusercontent.com/AriEncarnacion/unending-advice/main/my-perspectives/index.json
+
+## Local CLI
+
+```
+node scripts/kb.mjs search --q "<topic>" --json
+node scripts/kb.mjs get <id> --json
+node scripts/kb.mjs timeline --author <handle>
+```

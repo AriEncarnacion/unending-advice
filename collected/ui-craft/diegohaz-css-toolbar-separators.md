@@ -1,14 +1,59 @@
 ---
-entry_kind: collected
-id: diegohaz-css-toolbar-separators
-title: "Pure CSS toolbar separators with flex gap rules"
-category: ui-craft
-tags: [css, flexbox, toolbar, column-rule, row-rule, wrap]
-author: "@diegohaz"
-source_url: "https://x.com/diegohaz/status/2131118228088975810"
-date_saved: "2026-12-25"
-summary: "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap."
-apply_to: [code, skills]
+type: Collected Advice
+title: Pure CSS toolbar separators with flex gap rules
+description: "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and
+  flex-wrap: balance with zero trailing separators on wrap."
+resource: https://x.com/diegohaz/status/2131118228088975810
+tags:
+  - css
+  - flexbox
+  - toolbar
+  - column-rule
+  - row-rule
+  - wrap
+status: stable
+sources:
+  - id: x-2131118228088975810
+    resource: https://x.com/diegohaz/status/2131118228088975810
+    title: "@diegohaz on X"
+    author: human:diegohaz
+    x-ua-post-id: "2131118228088975810"
+    x-ua-published-at: 2026-12-10T20:05:54.000Z
+    x-ua-author-id: "56391956"
+    x-ua-conversation-id: "2131118228088975810"
+x-ua-id: diegohaz-css-toolbar-separators
+x-ua-entry-kind: collected
+x-ua-category: ui-craft
+x-ua-author:
+  display: "@diegohaz"
+  handle: diegohaz
+  x_user_id: "56391956"
+  actor: human:diegohaz
+x-ua-posted-at: 2026-12-10T20:05:54.000Z
+x-ua-posted-at-basis: x-2131118228088975810
+x-ua-latest-source-at: 2026-12-10T20:05:54.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+x-ua-why:
+  summary: "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and
+    flex-wrap: balance with zero trailing separators on wrap."
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/diegohaz-css-toolbar-separators.png
+  alt: Dithered toolbar of blue controls divided by a pink vertical separator and
+    blue rules.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2131118228088975810
+    posted-at: 2026-12-10T20:05:54.000Z
+    recorded-at: 2026-12-25
+    author: human:diegohaz
+    why: "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and
+      flex-wrap: balance with zero trailing separators on wrap."
 ---
 
 # Pure CSS toolbar separators with flex gap rules

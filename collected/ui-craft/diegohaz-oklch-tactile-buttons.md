@@ -1,14 +1,60 @@
 ---
-entry_kind: collected
-id: diegohaz-oklch-tactile-buttons
-title: "Single-token OKLCH tactile CSS buttons"
-category: ui-craft
-tags: [css, buttons, oklch, relative-colors, tactile, shadows]
-author: "@diegohaz"
-source_url: "https://x.com/diegohaz/status/2133743339505651786"
-date_saved: "2026-12-25"
-summary: "Single-token tactile CSS buttons powered by OKLCH relative colors, dual inset shadows, and a bottom-anchored non-uniform press squish."
-apply_to: [code, skills, plan-files]
+type: Collected Advice
+title: Single-token OKLCH tactile CSS buttons
+description: Single-token tactile CSS buttons powered by OKLCH relative colors,
+  dual inset shadows, and a bottom-anchored non-uniform press squish.
+resource: https://x.com/diegohaz/status/2133743339505651786
+tags:
+  - css
+  - buttons
+  - oklch
+  - relative-colors
+  - tactile
+  - shadows
+status: stable
+sources:
+  - id: x-2133743339505651786
+    resource: https://x.com/diegohaz/status/2133743339505651786
+    title: "@diegohaz on X"
+    author: human:diegohaz
+    x-ua-post-id: "2133743339505651786"
+    x-ua-published-at: 2026-12-18T01:57:09.000Z
+    x-ua-author-id: "56391956"
+    x-ua-conversation-id: "2133743339505651786"
+x-ua-id: diegohaz-oklch-tactile-buttons
+x-ua-entry-kind: collected
+x-ua-category: ui-craft
+x-ua-author:
+  display: "@diegohaz"
+  handle: diegohaz
+  x_user_id: "56391956"
+  actor: human:diegohaz
+x-ua-posted-at: 2026-12-18T01:57:09.000Z
+x-ua-posted-at-basis: x-2133743339505651786
+x-ua-latest-source-at: 2026-12-18T01:57:09.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+  - plan-files
+x-ua-why:
+  summary: Single-token tactile CSS buttons powered by OKLCH relative colors, dual
+    inset shadows, and a bottom-anchored non-uniform press squish.
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/diegohaz-oklch-tactile-buttons.png
+  alt: Dithered drawing of two blue circular buttons flanking a raised pink
+    rectangular button.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2133743339505651786
+    posted-at: 2026-12-18T01:57:09.000Z
+    recorded-at: 2026-12-25
+    author: human:diegohaz
+    why: Single-token tactile CSS buttons powered by OKLCH relative colors, dual
+      inset shadows, and a bottom-anchored non-uniform press squish.
 ---
 
 # Single-token OKLCH tactile CSS buttons
