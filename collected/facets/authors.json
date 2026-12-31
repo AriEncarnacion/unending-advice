@@ -32,13 +32,25 @@
     "brian_scanlan": [
       "fin-rewrite-test-suite"
     ],
-    "faizintifada": [
-      "faizintifada-sidebar-polish-skill"
+    "andreaskruszaki": [
+      "andreas-user-invalid-form-validation",
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "jh3yy": [
+      "jh3yy-webgl-funnel-mesh-deformation"
+    ],
+    "SavannahFeder": [
+      "savannah-feder-decision-inbox-ux"
     ],
     "ClaudeDevs": [
+      "claude-devs-rethinking-long-session-best-practices",
+      "claude-devs-ephemeral-vs-living-artifacts",
       "claude-devs-eval-design-hillclimbing",
       "claude-devs-approvals-outcome-based-review",
       "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "faizintifada": [
+      "faizintifada-sidebar-polish-skill"
     ],
     "ericzakariasson": [
       "eric-zakariasson-agent-sdlc-prompt",
@@ -54,9 +66,6 @@
     ],
     "buninux": [
       "buninux-make-better-toasts"
-    ],
-    "andreaskruszaki": [
-      "andreas-instant-subsequent-tooltips"
     ],
     "pitus_": [
       "pitus-auto-propose-skills-from-repetition"

@@ -36,7 +36,12 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-14T22:34:49.000Z — [Eric Zakariasson: Reinventing a repo's SDLC with the Inverted Pyramid of Constraints](hooks-and-skills/eric-zakariasson-agent-sdlc-prompt.md) — Eric Zakariasson (@ericzakariasson)
 * 2026-12-15T17:34:00.000Z — [ClaudeDevs: Automating eval design and hillclimbing without fooling yourself](agent-evals/claude-devs-eval-design-hillclimbing.md) — ClaudeDevs (@ClaudeDevs)
 * 2026-12-16T07:12:53.000Z — [Faiz Intifada: Parametric sidebar polish from five base CSS knobs](design-systems/faizintifada-sidebar-polish-skill.md) — Faiz Intifada (@faizintifada)
+* 2026-12-17T19:07:00.000Z — [ClaudeDevs: Ephemeral vs. living artifacts and saving reusable midputs](hooks-and-skills/claude-devs-ephemeral-vs-living-artifacts.md) — ClaudeDevs (@ClaudeDevs)
+* 2026-12-17T21:36:11.000Z — [ClaudeDevs: Rethinking Claude Code best practices for long-running sessions](hooks-and-skills/claude-devs-rethinking-long-session-best-practices.md) — ClaudeDevs (@ClaudeDevs)
 * 2026-12-18T01:57:09.000Z — [Single-token OKLCH tactile CSS buttons](ui-craft/diegohaz-oklch-tactile-buttons.md) — @diegohaz
+* 2026-12-18T03:52:20.000Z — [Savannah Feder: The Decision Inbox UX pattern for agent-scale human attention](design-systems/savannah-feder-decision-inbox-ux.md) — Savannah Feder (@SavannahFeder)
+* 2026-12-18T12:58:43.000Z — [Jhey Tompkins: Slide mesh rows together through a WebGL funnel instead of stretching](ui-craft/jh3yy-webgl-funnel-mesh-deformation.md) — Jhey Tompkins (@jh3yy)
+* 2026-12-21T10:30:00.000Z — [Andreas Kruszaki: Use input:user-invalid so forms don't scold users mid-typing](ui-craft/andreas-user-invalid-form-validation.md) — Andreas Kruszaki (@andreaskruszaki)
 * 2026-12-22T12:15:51.000Z — [Fin: Rewrite tests from scratch inside an enforced testing harness](agent-evals/fin-rewrite-test-suite.md) — Brian Scanlan (@brian_scanlan)
 * 2026-12-23 — [Serval design system foundations for coding agents](design-systems/serval-design-system-foundations.md) — Pablo Gupta (@semantic_mess, Serval)
 * 2026-12-23T19:36:09.000Z — [Boris Cherny: How I Use Claude Code Today (12-Part Thread)](hooks-and-skills/boris-cherny-how-i-use-claude-code.md) — Boris Cherny (@bcherny)
