@@ -1,23 +1,210 @@
 ---
-entry_kind: collected
-id: boris-cherny-how-i-use-claude-code
+type: Collected Advice
 title: "Boris Cherny: How I Use Claude Code Today (12-Part Thread)"
-category: hooks-and-skills
-tags: [claude-code, agent-workflows, routines, verification, mcp, code-review, design-principles]
-author: "Boris Cherny (@bcherny)"
-source_url: "https://x.com/bcherny/status/2135821781680509089"
-date_saved: "2026-12-26"
-summary: "Boris Cherny's current Claude Code workflow: run most work in Projects and the cloud with auto mode, give Claude verification skills, routines, workplace MCPs, and in-repo product/design/security principles, prompt at a high level, automate review, optimize with end-to-end checks, ask for explanatory artifacts, and keep pushing harder tasks as models improve."
-apply_to: [skills, hooks, plan-files, code]
-version: 2
-updated: "2026-12-28"
-revisions:
+description: "Boris Cherny's current Claude Code workflow: run most work in
+  Projects and the cloud with auto mode, give Claude verification skills,
+  routines, workplace MCPs, and in-repo product/design/security principles,
+  prompt at a high level, automate review, optimize with end-to-end checks, ask
+  for explanatory artifacts, and keep pushing harder tasks as models improve."
+resource: https://x.com/bcherny/status/2135821781680509089
+tags:
+  - claude-code
+  - agent-workflows
+  - routines
+  - verification
+  - mcp
+  - code-review
+  - design-principles
+status: stable
+sources:
+  - id: x-2135821781680509089
+    resource: https://x.com/bcherny/status/2135821781680509089
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821781680509089"
+    x-ua-published-at: 2026-12-23T19:36:09.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2136639215517786301
+    resource: https://x.com/bcherny/status/2136639215517786301
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2136639215517786301"
+    x-ua-published-at: 2026-12-26T01:44:20.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821783450460597
+    resource: https://x.com/bcherny/status/2135821783450460597
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821783450460597"
+    x-ua-published-at: 2026-12-23T19:36:09.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821785723757018
+    resource: https://x.com/bcherny/status/2135821785723757018
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821785723757018"
+    x-ua-published-at: 2026-12-23T19:36:10.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821787854422273
+    resource: https://x.com/bcherny/status/2135821787854422273
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821787854422273"
+    x-ua-published-at: 2026-12-23T19:36:10.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821789733499201
+    resource: https://x.com/bcherny/status/2135821789733499201
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821789733499201"
+    x-ua-published-at: 2026-12-23T19:36:10.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821792099041602
+    resource: https://x.com/bcherny/status/2135821792099041602
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821792099041602"
+    x-ua-published-at: 2026-12-23T19:36:11.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821793848156191
+    resource: https://x.com/bcherny/status/2135821793848156191
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821793848156191"
+    x-ua-published-at: 2026-12-23T19:36:11.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821795576156378
+    resource: https://x.com/bcherny/status/2135821795576156378
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821795576156378"
+    x-ua-published-at: 2026-12-23T19:36:12.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821797371326959
+    resource: https://x.com/bcherny/status/2135821797371326959
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821797371326959"
+    x-ua-published-at: 2026-12-23T19:36:12.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821799330050445
+    resource: https://x.com/bcherny/status/2135821799330050445
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821799330050445"
+    x-ua-published-at: 2026-12-23T19:36:13.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821801209184764
+    resource: https://x.com/bcherny/status/2135821801209184764
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821801209184764"
+    x-ua-published-at: 2026-12-23T19:36:13.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821803000156538
+    resource: https://x.com/bcherny/status/2135821803000156538
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821803000156538"
+    x-ua-published-at: 2026-12-23T19:36:14.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821804933611812
+    resource: https://x.com/bcherny/status/2135821804933611812
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821804933611812"
+    x-ua-published-at: 2026-12-23T19:36:14.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2136982002243101156
+    resource: https://x.com/bcherny/status/2136982002243101156
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2136982002243101156"
+    x-ua-published-at: 2026-12-27T00:26:27.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+  - id: x-2135821806426837235
+    resource: https://x.com/bcherny/status/2135821806426837235
+    title: Boris Cherny (@bcherny) on X
+    author: human:bcherny
+    x-ua-post-id: "2135821806426837235"
+    x-ua-published-at: 2026-12-23T19:36:14.000Z
+    x-ua-author-id: "159337660"
+    x-ua-conversation-id: "2135821781680509089"
+x-ua-id: boris-cherny-how-i-use-claude-code
+x-ua-entry-kind: collected
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Boris Cherny (@bcherny)
+  handle: bcherny
+  x_user_id: "159337660"
+  actor: human:bcherny
+x-ua-posted-at: 2026-12-23T19:36:09.000Z
+x-ua-posted-at-basis: x-2135821781680509089
+x-ua-latest-source-at: 2026-12-27T00:26:27.000Z
+x-ua-saved-at: 2026-12-26
+x-ua-apply-to:
+  - skills
+  - hooks
+  - plan-files
+  - code
+x-ua-why:
+  summary: "Boris Cherny's current Claude Code workflow: run most work in Projects
+    and the cloud with auto mode, give Claude verification skills, routines,
+    workplace MCPs, and in-repo product/design/security principles, prompt at a
+    high level, automate review, optimize with end-to-end checks, ask for
+    explanatory artifacts, and keep pushing harder tasks as models improve."
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/boris-cherny-how-i-use-claude-code.png
+  alt: Dithered clipboard, three blue trays, a pink mechanical assembly, and a
+    stamp.
+x-ua-version: 2
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2135821781680509089
+    posted-at: 2026-12-23T19:36:09.000Z
+    recorded-at: 2026-12-26
+    author: human:bcherny
+    why: "Boris Cherny's current Claude Code workflow: run most work in Projects and
+      the cloud with auto mode, give Claude verification skills, routines,
+      workplace MCPs, and in-repo product/design/security principles, prompt at
+      a high level, automate review, optimize with end-to-end checks, ask for
+      explanatory artifacts, and keep pushing harder tasks as models improve."
   - version: 2
-    date: "2026-12-28"
     type: update
-    cause: "https://x.com/bcherny/status/2136639215517786301"
-    change: "Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases."
-    why: "Inference: Boris frames 1b as another version of a big ask (keep every check green and report only when a person is needed), so the reasoning looks like tip 12's: give Claude a large, ongoing outcome instead of a single fix. Past bugs are a concrete record of what the checks missed, and simple type and lint checks are less likely to break as the code changes. Boris does not state this reasoning himself."
+    source: x-2136639215517786301
+    posted-at: 2026-12-26T01:44:20.000Z
+    recorded-at: 2026-12-28
+    author: human:bcherny
+    change: "Added Boris's follow-up 1b under tip 12: have Claude look at every past
+      bug and regression and implement the CI checks that would have prevented
+      them, preferring simple checks such as types and lint rules, keeping fixes
+      robust, and hill climbing toward guardrails that would have prevented 90%
+      of past breakages. Also linked his Dec 26 repost of the prompt for large
+      brownfield codebases."
+    why: "Inference: Boris frames 1b as another version of a big ask (keep every
+      check green and report only when a person is needed), so the reasoning
+      looks like tip 12's: give Claude a large, ongoing outcome instead of a
+      single fix. Past bugs are a concrete record of what the checks missed, and
+      simple type and lint checks are less likely to break as the code changes.
+      Boris does not state this reasoning himself."
+x-ua-updated-at: 2026-12-28
 ---
 
 # Boris Cherny: How I Use Claude Code Today (12-Part Thread)

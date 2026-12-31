@@ -1,14 +1,70 @@
 ---
-entry_kind: collected
-id: serval-design-system-foundations
-title: "Serval design system foundations for coding agents"
-category: design-systems
-tags: [design-systems, tokens, surfaces, oklch, agents, skills]
-author: "Pablo Gupta (@semantic_mess, Serval)"
-source_url: "https://www.serval.com/blog/design-system-foundations"
-date_saved: "2026-12-25"
-summary: "Collapse design tokens into a 4-role deterministic surface engine (page, inset, card, float) plus a /become-designer agent skill to stop coding-agent drift."
-apply_to: [code, skills, hooks, plan-files]
+type: Collected Advice
+title: Serval design system foundations for coding agents
+description: Collapse design tokens into a 4-role deterministic surface engine
+  (page, inset, card, float) plus a /become-designer agent skill to stop
+  coding-agent drift.
+resource: https://www.serval.com/blog/design-system-foundations
+tags:
+  - design-systems
+  - tokens
+  - surfaces
+  - oklch
+  - agents
+  - skills
+status: stable
+sources:
+  - id: serval-article
+    resource: https://www.serval.com/blog/design-system-foundations
+    title: Serval design system foundations
+    author: human:semantic_mess
+    x-ua-author-name: Pablo Gupta
+    x-ua-published-at: 2026-12-23
+  - id: x-2135834032713904452
+    resource: https://x.com/semantic_mess/status/2135834032713904452
+    title: Pablo Gupta (@semantic_mess, Serval) on X
+    author: human:semantic_mess
+    x-ua-post-id: "2135834032713904452"
+    x-ua-published-at: 2026-12-23T20:24:49.000Z
+    x-ua-author-id: "1382077800291586055"
+    x-ua-conversation-id: "2135834032713904452"
+x-ua-id: serval-design-system-foundations
+x-ua-entry-kind: collected
+x-ua-category: design-systems
+x-ua-author:
+  display: Pablo Gupta (@semantic_mess, Serval)
+  handle: semantic_mess
+  x_user_id: "1382077800291586055"
+  actor: human:semantic_mess
+x-ua-posted-at: 2026-12-23
+x-ua-posted-at-basis: serval-article
+x-ua-latest-source-at: 2026-12-23T20:24:49.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+  - hooks
+  - plan-files
+x-ua-why:
+  summary: Collapse design tokens into a 4-role deterministic surface engine
+    (page, inset, card, float) plus a /become-designer agent skill to stop
+    coding-agent drift.
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/serval-design-system-foundations.png
+  alt: Dithered stacked platforms in blue with a pink top slab, showing layered
+    surfaces.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: serval-article
+    posted-at: 2026-12-23
+    recorded-at: 2026-12-25
+    author: human:semantic_mess
+    why: Collapse design tokens into a 4-role deterministic surface engine (page,
+      inset, card, float) plus a /become-designer agent skill to stop
+      coding-agent drift.
 ---
 
 # Serval design system foundations for coding agents

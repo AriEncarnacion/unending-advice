@@ -1,41 +1,122 @@
 ---
-entry_kind: personal-perspective
-id: agent-design-system-foundations
-title: "Design-system foundations agents can follow"
-author: "Kawaruuu (me)"
+type: Personal Perspective
+title: Design-system foundations agents can follow
+description: Draft comparison of Serval, Emil, Diego, and the agent-native
+  compliance blueprint on how a design system should constrain coding agents,
+  with a tentative question about defaults versus progressive CSS recipes.
+tags:
+  - design-systems
+  - tokens
+  - surfaces
+  - oklch
+  - agents
+  - skills
 status: draft
-category: design-systems
-tags: [design-systems, tokens, surfaces, oklch, agents, skills]
-draws_from:
+sources:
   - id: serval-design-system-foundations
-    note: "Four surface roles, four deterministic rules, /become-designer, and Theme Lab as the preview surface."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/serval-design-system-foundations.md
+    title: Serval design system foundations for coding agents
   - id: emil-kowalski-composable-ui-skills
-    note: "Encode taste into tokens, component metadata, and a linter; keep a /surfaces skill; treat Theme Lab as a disposable preview tool."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+    title: Composable UI skills, doctor audits, and disposable tools
   - id: diegohaz-oklch-tactile-buttons
-    note: "Single-token OKLCH buttons with relative-color derivatives, inset lighting, and a documented press contract."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-oklch-tactile-buttons.md
+    title: Single-token OKLCH tactile CSS buttons
   - id: diegohaz-pure-css-squircles
-    note: "Progressive-enhancement squircles with compensated radius, plus the concentric-radius caveat against making them a system default."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-pure-css-squircles.md
+    title: Pure CSS squircles with compensated border-radius
   - id: agent-native-ds-compliance-blueprint
-    note: "Four enforcement layers: discovery, deterministic static checks, agent hooks, and CI visual or DOM contracts."
-positions:
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/agent-native-ds-compliance-blueprint.md
+    title: Agent-native design system compliance blueprint
+x-ua-id: agent-design-system-foundations
+x-ua-entry-kind: personal-perspective
+x-ua-category: design-systems
+x-ua-author:
+  display: Kawaruuu (me)
+  handle: Kawaruuu3
+  actor: human:Kawaruuu3
+x-ua-created-at: 2026-12-28
+x-ua-updated-at: 2026-12-28
+x-ua-apply-to:
+  - code
+  - skills
+  - hooks
+  - plan-files
+x-ua-draws-from:
+  - id: serval-design-system-foundations
+    note: Four surface roles, four deterministic rules, /become-designer, and Theme
+      Lab as the preview surface.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/serval-design-system-foundations.md
+  - id: emil-kowalski-composable-ui-skills
+    note: Encode taste into tokens, component metadata, and a linter; keep a
+      /surfaces skill; treat Theme Lab as a disposable preview tool.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
+  - id: diegohaz-oklch-tactile-buttons
+    note: Single-token OKLCH buttons with relative-color derivatives, inset
+      lighting, and a documented press contract.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-oklch-tactile-buttons.md
+  - id: diegohaz-pure-css-squircles
+    note: Progressive-enhancement squircles with compensated radius, plus the
+      concentric-radius caveat against making them a system default.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-pure-css-squircles.md
+  - id: agent-native-ds-compliance-blueprint
+    note: "Four enforcement layers: discovery, deterministic static checks, agent
+      hooks, and CI visual or DOM contracts."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/agent-native-ds-compliance-blueprint.md
+x-ua-positions:
   - source: serval-design-system-foundations
-    stance: "Agents drifted because the codebase offered several valid ways to solve the same UI problem. Collapse tokens into page, inset, card, and float, then compute borders, contrast, hover/press washes, and elevation from four deterministic rules. /become-designer forces the agent to pick a component and surface role before it writes fill, edge, or shadow. Theme Lab is the disposable preview surface."
+    stance: Agents drifted because the codebase offered several valid ways to solve
+      the same UI problem. Collapse tokens into page, inset, card, and float,
+      then compute borders, contrast, hover/press washes, and elevation from
+      four deterministic rules. /become-designer forces the agent to pick a
+      component and surface role before it writes fill, edge, or shadow. Theme
+      Lab is the disposable preview surface.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/serval-design-system-foundations.md
   - source: emil-kowalski-composable-ui-skills
-    stance: "Encode design-system taste into tokens, component metadata such as whenNotToUse, limits, and aliases, and a linter that catches raw hex, one-off spacing, and duplicate primary buttons. Keep a narrow /surfaces skill. Build small disposable preview tools; Theme Lab is useful because it previews tokens."
+    stance: Encode design-system taste into tokens, component metadata such as
+      whenNotToUse, limits, and aliases, and a linter that catches raw hex,
+      one-off spacing, and duplicate primary buttons. Keep a narrow /surfaces
+      skill. Build small disposable preview tools; Theme Lab is useful because
+      it previews tokens.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md
   - source: diegohaz-oklch-tactile-buttons
-    stance: "Drive every highlight, shadow, and gradient from one --color using OKLCH relative colors. Skip standard borders. Use dual inset shadows at rest, then invert the lighting and squish from the bottom on press. Skills should forbid one-off hex hover colors on filled buttons and require OKLCH relative derivatives from a single token."
+    stance: Drive every highlight, shadow, and gradient from one --color using OKLCH
+      relative colors. Skip standard borders. Use dual inset shadows at rest,
+      then invert the lighting and squish from the bottom on press. Skills
+      should forbid one-off hex hover colors on filled buttons and require OKLCH
+      relative derivatives from a single token.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-oklch-tactile-buttons.md
   - source: diegohaz-pure-css-squircles
-    stance: "corner-shape: squircle changes the curve inside the existing border-radius box, so compensate border-radius and wrap the enhancement in @supports. Nested squircles need a separate concentric-radius recipe. Diego noted he is not shipping this in Ariakit because concentric border radii do not align cleanly with squircles. Treat corner-shape as progressive enhancement."
+    stance: "corner-shape: squircle changes the curve inside the existing
+      border-radius box, so compensate border-radius and wrap the enhancement in
+      @supports. Nested squircles need a separate concentric-radius recipe.
+      Diego noted he is not shipping this in Ariakit because concentric border
+      radii do not align cleanly with squircles. Treat corner-shape as
+      progressive enhancement."
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/ui-craft/diegohaz-pure-css-squircles.md
   - source: agent-native-ds-compliance-blueprint
-    stance: "Agents guess unless the design system is discoverable, checkable, and enforced in the loop. Use discovery, deterministic static checks with no LLM in the check, agent loop hooks, and CI visual or DOM contracts. Keep AGENTS.md a short router. Hooks are a safety net after docs and ds check, not a substitute for them."
-tensions:
-  - "Serval wants system-wide deterministic surface roles and rules. Diego's squircle recipe is progressive enhancement with browser-support limits, and he is not shipping squircles in Ariakit because concentric radii do not align cleanly."
-  - "Diego's tactile buttons derive lighting from one --color and skip standard borders. Serval computes borders from OKLCH lightness steps between page and float, and uses RGB ink-blending for hover and press instead of ad-hoc grays."
-  - "Emil encodes taste in tokens, metadata, a linter, and a narrow /surfaces skill. The compliance blueprint adds discovery, ds check, hooks, and CI visual contracts as enforcement layers around whatever the system defines."
-date_created: "2026-12-28"
-updated: "2026-12-28"
-summary: "Draft comparison of Serval, Emil, Diego, and the agent-native compliance blueprint on how a design system should constrain coding agents, with a tentative question about defaults versus progressive CSS recipes."
-apply_to: [code, skills, hooks, plan-files]
+    stance: Agents guess unless the design system is discoverable, checkable, and
+      enforced in the loop. Use discovery, deterministic static checks with no
+      LLM in the check, agent loop hooks, and CI visual or DOM contracts. Keep
+      AGENTS.md a short router. Hooks are a safety net after docs and ds check,
+      not a substitute for them.
+    resource: https://github.com/AriEncarnacion/unending-advice/blob/main/collected/design-systems/agent-native-ds-compliance-blueprint.md
+x-ua-tensions:
+  - Serval wants system-wide deterministic surface roles and rules. Diego's
+    squircle recipe is progressive enhancement with browser-support limits, and
+    he is not shipping squircles in Ariakit because concentric radii do not
+    align cleanly.
+  - Diego's tactile buttons derive lighting from one --color and skip standard
+    borders. Serval computes borders from OKLCH lightness steps between page and
+    float, and uses RGB ink-blending for hover and press instead of ad-hoc
+    grays.
+  - Emil encodes taste in tokens, metadata, a linter, and a narrow /surfaces
+    skill. The compliance blueprint adds discovery, ds check, hooks, and CI
+    visual contracts as enforcement layers around whatever the system defines.
+x-ua-thumbnail:
+  resource: /assets/thumbnails/agent-design-system-foundations.png
+  alt: Dithered spirit level and book above stacked pink token trays.
+x-ua-version: 1
 ---
 
 # Design-system foundations agents can follow

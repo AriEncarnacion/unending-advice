@@ -1,0 +1,23 @@
+# Collected advice timeline
+
+Generated from original post dates (collected) or creation dates (personal). Oldest first.
+
+* 2024-08-29T18:48:00.000Z — [Production legal agent verification and eval patterns](legal-tech/production-agent-patterns.md) — Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)
+* 2025-11-26 — [Production agent evals and infrastructure](agent-evals/production-evals-and-infra.md) — Synthesis (Anthropic, Legora/Modal, OpenAI)
+* 2026-11-11 — [Agent-native design system compliance blueprint](design-systems/agent-native-ds-compliance-blueprint.md) — Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)
+* 2026-12-09T16:22:18.000Z — [Composable UI skills, doctor audits, and disposable tools](hooks-and-skills/emil-kowalski-composable-ui-skills.md) — Emil Kowalski (@emilkowalski)
+  * 2026-12-25T22:36:36Z — update v2: Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.
+* 2026-12-10T20:05:54.000Z — [Pure CSS toolbar separators with flex gap rules](ui-craft/diegohaz-css-toolbar-separators.md) — @diegohaz
+* 2026-12-13T00:20:38.000Z — [Pure CSS rolling number counter](ui-craft/diegohaz-pure-css-rolling-numbers.md) — @diegohaz
+* 2026-12-18T01:57:09.000Z — [Single-token OKLCH tactile CSS buttons](ui-craft/diegohaz-oklch-tactile-buttons.md) — @diegohaz
+* 2026-12-22T12:15:51.000Z — [Fin: Rewrite tests from scratch inside an enforced testing harness](agent-evals/fin-rewrite-test-suite.md) — Brian Scanlan (@brian_scanlan)
+* 2026-12-23 — [Serval design system foundations for coding agents](design-systems/serval-design-system-foundations.md) — Pablo Gupta (@semantic_mess, Serval)
+* 2026-12-23T19:36:09.000Z — [Boris Cherny: How I Use Claude Code Today (12-Part Thread)](hooks-and-skills/boris-cherny-how-i-use-claude-code.md) — Boris Cherny (@bcherny)
+  * 2026-12-26T01:44:20.000Z — update v2: Added Boris's follow-up 1b under tip 12: have Claude look at every past bug and regression and implement the CI checks that would have prevented them, preferring simple checks such as types and lint rules, keeping fixes robust, and hill climbing toward guardrails that would have prevented 90% of past breakages. Also linked his Dec 26 repost of the prompt for large brownfield codebases.
+* 2026-12-24T12:11:22.000Z — [Pure CSS squircles with compensated border-radius](ui-craft/diegohaz-pure-css-squircles.md) — @diegohaz
+* 2026-12-24T20:14:13.000Z — [Theo: Claude Prompts for Codebase Improvements (10 Prompts)](hooks-and-skills/theo-claude-codebase-prompts.md) — Theo (@theo)
+* 2026-12-26T20:34:44.000Z — [Thariq: Prompt to surface unstated taste and design decisions](hooks-and-skills/thariq-taste-decisions-prompt.md) — Thariq (@trq212)
+  * 2026-12-26T20:35:33.000Z — update v2: Added Thariq's example-output screenshot from the same thread (a design decision log with a Why column) and his reply that the prompt is too opinionated to build into every harness.
+* 2026-12-28T00:21:52.000Z — [Gregg Berry: Treat your MCP as your company's website for agents](hooks-and-skills/greggberry-mcp-is-your-website.md) — Gregg Berry (@greggberry_)
+* 2026-12-28T17:11:32.000Z — [Hewar: A 13-step agent design process that replaces Figma handoffs](design-systems/hewar-agent-design-process.md) — Hewar (@hewarsaber)
+

@@ -1,14 +1,65 @@
 ---
-entry_kind: collected
-id: diegohaz-pure-css-rolling-numbers
-title: "Pure CSS rolling number counter"
-category: ui-craft
-tags: [css, counters, property, animation, accessibility, math]
-author: "@diegohaz"
-source_url: "https://x.com/diegohaz/status/2131907109495201991"
-date_saved: "2026-12-25"
-summary: "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback."
-apply_to: [code, skills]
+type: Collected Advice
+title: Pure CSS rolling number counter
+description: Pure CSS rolling number counter using @property, CSS math
+  (round/mod/clamp), forward carry rollovers, and accessible screen-reader
+  fallback.
+resource: https://x.com/diegohaz/status/2131907109495201991
+tags:
+  - css
+  - counters
+  - property
+  - animation
+  - accessibility
+  - math
+status: stable
+sources:
+  - id: x-2131907109495201991
+    resource: https://x.com/diegohaz/status/2131907109495201991
+    title: "@diegohaz on X"
+    author: human:diegohaz
+    x-ua-post-id: "2131907109495201991"
+    x-ua-published-at: 2026-12-13T00:20:38.000Z
+    x-ua-author-id: "56391956"
+    x-ua-conversation-id: "2131907109495201991"
+  - id: codepen-io-diegohaz-pen-ogwoqww
+    resource: https://codepen.io/diegohaz/pen/ogWOQWw
+    title: Pure CSS rolling number counter
+    author: human:diegohaz
+x-ua-id: diegohaz-pure-css-rolling-numbers
+x-ua-entry-kind: collected
+x-ua-category: ui-craft
+x-ua-author:
+  display: "@diegohaz"
+  handle: diegohaz
+  x_user_id: "56391956"
+  actor: human:diegohaz
+x-ua-posted-at: 2026-12-13T00:20:38.000Z
+x-ua-posted-at-basis: x-2131907109495201991
+x-ua-latest-source-at: 2026-12-13T00:20:38.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+x-ua-why:
+  summary: Pure CSS rolling number counter using @property, CSS math
+    (round/mod/clamp), forward carry rollovers, and accessible screen-reader
+    fallback.
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/diegohaz-pure-css-rolling-numbers.png
+  alt: Dithered pink mechanical counter with five rolling digit drums.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2131907109495201991
+    posted-at: 2026-12-13T00:20:38.000Z
+    recorded-at: 2026-12-25
+    author: human:diegohaz
+    why: Pure CSS rolling number counter using @property, CSS math
+      (round/mod/clamp), forward carry rollovers, and accessible screen-reader
+      fallback.
 ---
 
 # Pure CSS rolling number counter

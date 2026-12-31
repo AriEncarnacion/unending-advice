@@ -6,6 +6,11 @@
   "scripts": {
     "index": "node scripts/kb.mjs build",
     "build": "node scripts/kb.mjs build",
-    "search": "node scripts/kb.mjs search"
+    "search": "node scripts/kb.mjs search",
+    "validate": "node scripts/kb.mjs validate",
+    "timeline": "node scripts/kb.mjs timeline"
+  },
+  "dependencies": {
+    "yaml": "^2.6.1"
   }
 }

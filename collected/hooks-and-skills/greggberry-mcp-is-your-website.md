@@ -1,19 +1,75 @@
 ---
-entry_kind: collected
-id: greggberry-mcp-is-your-website
+type: Collected Advice
 title: "Gregg Berry: Treat your MCP as your company's website for agents"
-category: hooks-and-skills
-tags: [mcp, agent-connectors, cli, developer-docs, pricing, feedback-loops, agent-native]
-author: "Gregg Berry (@greggberry_)"
-source_url: "https://x.com/greggberry_/status/2137343237778018380"
-date_saved: "2026-12-29"
-summary: "Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how."
-apply_to: [code, skills, plan-files]
+description: "Agents take the path of least resistance and trust stale
+  pretraining memory, so a company's MCP (or CLI) should carry everything an
+  agent needs, like a website does for humans: deterministic cost-estimate
+  tools, getting-started docs as on-demand skills, and a route for agents to
+  file bug reports and feature requests with why and how."
+resource: https://x.com/greggberry_/status/2137343237778018380
+tags:
+  - mcp
+  - agent-connectors
+  - cli
+  - developer-docs
+  - pricing
+  - feedback-loops
+  - agent-native
+status: stable
 sources:
-  - "https://x.com/greggberry_/status/2137343237778018380"
-see_also:
-  - id: agent-native-ds-compliance-blueprint
-    note: "Another angle on serving agents through an MCP surface (design-system compliance)"
+  - id: x-2137343237778018380
+    resource: https://x.com/greggberry_/status/2137343237778018380
+    title: Gregg Berry (@greggberry_) on X
+    author: human:greggberry_
+    x-ua-post-id: "2137343237778018380"
+    x-ua-published-at: 2026-12-28T00:21:52.000Z
+    x-ua-author-id: "3342111909"
+    x-ua-conversation-id: "2137343237778018380"
+x-ua-id: greggberry-mcp-is-your-website
+x-ua-entry-kind: collected
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Gregg Berry (@greggberry_)
+  handle: greggberry_
+  x_user_id: "3342111909"
+  actor: human:greggberry_
+x-ua-posted-at: 2026-12-28T00:21:52.000Z
+x-ua-posted-at-basis: x-2137343237778018380
+x-ua-latest-source-at: 2026-12-28T00:21:52.000Z
+x-ua-saved-at: 2026-12-29
+x-ua-apply-to:
+  - code
+  - skills
+  - plan-files
+x-ua-why:
+  summary: "Agents take the path of least resistance and trust stale pretraining
+    memory, so a company's MCP (or CLI) should carry everything an agent needs,
+    like a website does for humans: deterministic cost-estimate tools,
+    getting-started docs as on-demand skills, and a route for agents to file bug
+    reports and feature requests with why and how."
+  section: Why
+x-ua-thumbnail:
+  resource: /assets/thumbnails/greggberry-mcp-is-your-website.png
+  alt: Dithered browser window, keypad, open book, pink bug tile, and a blue engine.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2137343237778018380
+    posted-at: 2026-12-28T00:21:52.000Z
+    recorded-at: 2026-12-29
+    author: human:greggberry_
+    why: "Agents take the path of least resistance and trust stale pretraining
+      memory, so a company's MCP (or CLI) should carry everything an agent
+      needs, like a website does for humans: deterministic cost-estimate tools,
+      getting-started docs as on-demand skills, and a route for agents to file
+      bug reports and feature requests with why and how."
+x-ua-relations:
+  - type: see_also
+    id: agent-native-ds-compliance-blueprint
+    path: /design-systems/agent-native-ds-compliance-blueprint.md
+    note: Another angle on serving agents through an MCP surface (design-system
+      compliance)
 ---
 
 # Gregg Berry: Treat your MCP as your company's website for agents

@@ -1,14 +1,61 @@
 ---
-entry_kind: collected
-id: diegohaz-pure-css-squircles
-title: "Pure CSS squircles with compensated border-radius"
-category: ui-craft
-tags: [css, squircles, corner-shape, superellipse, border-radius]
-author: "@diegohaz"
-source_url: "https://x.com/diegohaz/status/2136072237145104403"
-date_saved: "2026-12-25"
-summary: "Pure CSS squircles using corner-shape: superellipse() with mathematically compensated border-radius so corners do not appear visually shrunk."
-apply_to: [code, skills, plan-files]
+type: Collected Advice
+title: Pure CSS squircles with compensated border-radius
+description: "Pure CSS squircles using corner-shape: superellipse() with
+  mathematically compensated border-radius so corners do not appear visually
+  shrunk."
+resource: https://x.com/diegohaz/status/2136072237145104403
+tags:
+  - css
+  - squircles
+  - corner-shape
+  - superellipse
+  - border-radius
+status: stable
+sources:
+  - id: x-2136072237145104403
+    resource: https://x.com/diegohaz/status/2136072237145104403
+    title: "@diegohaz on X"
+    author: human:diegohaz
+    x-ua-post-id: "2136072237145104403"
+    x-ua-published-at: 2026-12-24T12:11:22.000Z
+    x-ua-author-id: "56391956"
+    x-ua-conversation-id: "2136072237145104403"
+x-ua-id: diegohaz-pure-css-squircles
+x-ua-entry-kind: collected
+x-ua-category: ui-craft
+x-ua-author:
+  display: "@diegohaz"
+  handle: diegohaz
+  x_user_id: "56391956"
+  actor: human:diegohaz
+x-ua-posted-at: 2026-12-24T12:11:22.000Z
+x-ua-posted-at-basis: x-2136072237145104403
+x-ua-latest-source-at: 2026-12-24T12:11:22.000Z
+x-ua-saved-at: 2026-12-25
+x-ua-apply-to:
+  - code
+  - skills
+  - plan-files
+x-ua-why:
+  summary: "Pure CSS squircles using corner-shape: superellipse() with
+    mathematically compensated border-radius so corners do not appear visually
+    shrunk."
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/diegohaz-pure-css-squircles.png
+  alt: Dithered blue ink drawing of a rounded square corner measured by a pink
+    compass.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2136072237145104403
+    posted-at: 2026-12-24T12:11:22.000Z
+    recorded-at: 2026-12-25
+    author: human:diegohaz
+    why: "Pure CSS squircles using corner-shape: superellipse() with mathematically
+      compensated border-radius so corners do not appear visually shrunk."
 ---
 
 # Pure CSS squircles with compensated border-radius

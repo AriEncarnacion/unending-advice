@@ -1,0 +1,277 @@
+{
+  "generated_from": "collected entries",
+  "categories": {
+    "design-systems": [
+      "hewar-agent-design-process",
+      "serval-design-system-foundations",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "hooks-and-skills": [
+      "greggberry-mcp-is-your-website",
+      "thariq-taste-decisions-prompt",
+      "theo-claude-codebase-prompts",
+      "boris-cherny-how-i-use-claude-code",
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "ui-craft": [
+      "diegohaz-pure-css-squircles",
+      "diegohaz-oklch-tactile-buttons",
+      "diegohaz-pure-css-rolling-numbers",
+      "diegohaz-css-toolbar-separators"
+    ],
+    "agent-evals": [
+      "fin-rewrite-test-suite",
+      "production-evals-and-infra"
+    ],
+    "legal-tech": [
+      "production-agent-patterns"
+    ]
+  },
+  "tags": {
+    "design-process": [
+      "hewar-agent-design-process"
+    ],
+    "prototyping": [
+      "hewar-agent-design-process"
+    ],
+    "variations": [
+      "hewar-agent-design-process"
+    ],
+    "mobbin-mcp": [
+      "hewar-agent-design-process"
+    ],
+    "lint-rules": [
+      "hewar-agent-design-process"
+    ],
+    "empty-states": [
+      "hewar-agent-design-process"
+    ],
+    "break-ui": [
+      "hewar-agent-design-process"
+    ],
+    "shared-components": [
+      "hewar-agent-design-process"
+    ],
+    "multi-agent": [
+      "hewar-agent-design-process"
+    ],
+    "mcp": [
+      "greggberry-mcp-is-your-website",
+      "boris-cherny-how-i-use-claude-code",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "agent-connectors": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "cli": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "developer-docs": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "pricing": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "feedback-loops": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "agent-native": [
+      "greggberry-mcp-is-your-website"
+    ],
+    "prompts": [
+      "thariq-taste-decisions-prompt",
+      "theo-claude-codebase-prompts",
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "taste": [
+      "thariq-taste-decisions-prompt"
+    ],
+    "design-decisions": [
+      "thariq-taste-decisions-prompt"
+    ],
+    "slop": [
+      "thariq-taste-decisions-prompt",
+      "theo-claude-codebase-prompts"
+    ],
+    "prompt-hygiene": [
+      "thariq-taste-decisions-prompt"
+    ],
+    "claude-code": [
+      "theo-claude-codebase-prompts",
+      "boris-cherny-how-i-use-claude-code",
+      "fin-rewrite-test-suite"
+    ],
+    "codebase-improvements": [
+      "theo-claude-codebase-prompts"
+    ],
+    "performance": [
+      "theo-claude-codebase-prompts"
+    ],
+    "ci": [
+      "theo-claude-codebase-prompts",
+      "fin-rewrite-test-suite",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "evals": [
+      "theo-claude-codebase-prompts",
+      "production-evals-and-infra",
+      "production-agent-patterns"
+    ],
+    "agent-history": [
+      "theo-claude-codebase-prompts"
+    ],
+    "css": [
+      "diegohaz-pure-css-squircles",
+      "diegohaz-oklch-tactile-buttons",
+      "diegohaz-pure-css-rolling-numbers",
+      "diegohaz-css-toolbar-separators"
+    ],
+    "squircles": [
+      "diegohaz-pure-css-squircles"
+    ],
+    "corner-shape": [
+      "diegohaz-pure-css-squircles"
+    ],
+    "superellipse": [
+      "diegohaz-pure-css-squircles"
+    ],
+    "border-radius": [
+      "diegohaz-pure-css-squircles"
+    ],
+    "agent-workflows": [
+      "boris-cherny-how-i-use-claude-code"
+    ],
+    "routines": [
+      "boris-cherny-how-i-use-claude-code"
+    ],
+    "verification": [
+      "boris-cherny-how-i-use-claude-code",
+      "production-agent-patterns"
+    ],
+    "code-review": [
+      "boris-cherny-how-i-use-claude-code"
+    ],
+    "design-principles": [
+      "boris-cherny-how-i-use-claude-code"
+    ],
+    "design-systems": [
+      "serval-design-system-foundations",
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "tokens": [
+      "serval-design-system-foundations"
+    ],
+    "surfaces": [
+      "serval-design-system-foundations"
+    ],
+    "oklch": [
+      "serval-design-system-foundations",
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "agents": [
+      "serval-design-system-foundations",
+      "fin-rewrite-test-suite",
+      "emil-kowalski-composable-ui-skills",
+      "agent-native-ds-compliance-blueprint",
+      "production-evals-and-infra",
+      "production-agent-patterns"
+    ],
+    "skills": [
+      "serval-design-system-foundations",
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "testing": [
+      "fin-rewrite-test-suite"
+    ],
+    "test-harness": [
+      "fin-rewrite-test-suite"
+    ],
+    "linting": [
+      "fin-rewrite-test-suite"
+    ],
+    "testing-pyramid": [
+      "fin-rewrite-test-suite"
+    ],
+    "mutation-testing": [
+      "fin-rewrite-test-suite"
+    ],
+    "buttons": [
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "relative-colors": [
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "tactile": [
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "shadows": [
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "counters": [
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "property": [
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "animation": [
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "accessibility": [
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "math": [
+      "diegohaz-pure-css-rolling-numbers"
+    ],
+    "flexbox": [
+      "diegohaz-css-toolbar-separators"
+    ],
+    "toolbar": [
+      "diegohaz-css-toolbar-separators"
+    ],
+    "column-rule": [
+      "diegohaz-css-toolbar-separators"
+    ],
+    "row-rule": [
+      "diegohaz-css-toolbar-separators"
+    ],
+    "wrap": [
+      "diegohaz-css-toolbar-separators"
+    ],
+    "ui": [
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "doctor": [
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "tools": [
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "lint": [
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "hooks": [
+      "agent-native-ds-compliance-blueprint"
+    ],
+    "pass-k": [
+      "production-evals-and-infra"
+    ],
+    "sandboxes": [
+      "production-evals-and-infra"
+    ],
+    "playwright": [
+      "production-evals-and-infra"
+    ],
+    "graders": [
+      "production-evals-and-infra"
+    ],
+    "legal": [
+      "production-agent-patterns"
+    ],
+    "citations": [
+      "production-agent-patterns"
+    ],
+    "research": [
+      "production-agent-patterns"
+    ]
+  }
+}

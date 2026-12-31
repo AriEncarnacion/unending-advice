@@ -2,15 +2,15 @@
 
 The owner's own synthesized opinions, kept apart from collected entries at the data level.
 
-Each file is a personal perspective with:
+This directory is an OKF v0.3 bundle. Each file is a personal perspective with:
 
-- `entry_kind: personal-perspective`
-- `author: Kawaruuu (me)`
-- `status: draft` or `status: adopted`
-- `draws_from` collected entry ids, each with a short note
-- `positions` and `tensions` recorded from those sources
+- `type: Personal Perspective`
+- `x-ua-author.display: Kawaruuu (me)`
+- `status: draft`, or `status: stable` with `x-ua-adoption: adopted`
+- `x-ua-draws-from` collected entry ids, each with a short note
+- `x-ua-positions` and `x-ua-tensions` recorded from those sources
 
-Browse [`INDEX.md`](INDEX.md) or load [`index.json`](index.json).
+Browse [`index.md`](index.md) or load [`index.json`](index.json).
 
 Collected entries from other authors live in [`../collected/`](../collected/).
 

@@ -1,14 +1,160 @@
 ---
-entry_kind: collected
-id: theo-claude-codebase-prompts
+type: Collected Advice
 title: "Theo: Claude Prompts for Codebase Improvements (10 Prompts)"
-category: hooks-and-skills
-tags: [claude-code, prompts, codebase-improvements, performance, ci, evals, slop, agent-history]
-author: "Theo (@theo)"
-source_url: "https://x.com/theo/status/2136193752117252340"
-date_saved: "2026-12-26"
-summary: "Theo's thread of 10 Claude prompts for improving a codebase: preserve agent history, cut compute bottlenecks, speed up slow tool calls, hunt hidden 10x performance wins, turn agent history into evals, audit slop, cut cost and wait time, close stale PRs and issues, purge useless unit tests, and make CI faster and cheaper."
-apply_to: [skills, hooks, plan-files, code]
+description: "Theo's thread of 10 Claude prompts for improving a codebase:
+  preserve agent history, cut compute bottlenecks, speed up slow tool calls,
+  hunt hidden 10x performance wins, turn agent history into evals, audit slop,
+  cut cost and wait time, close stale PRs and issues, purge useless unit tests,
+  and make CI faster and cheaper."
+resource: https://x.com/theo/status/2136193752117252340
+tags:
+  - claude-code
+  - prompts
+  - codebase-improvements
+  - performance
+  - ci
+  - evals
+  - slop
+  - agent-history
+status: stable
+sources:
+  - id: x-2136193752117252340
+    resource: https://x.com/theo/status/2136193752117252340
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193752117252340"
+    x-ua-published-at: 2026-12-24T20:14:13.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193754206015597
+    resource: https://x.com/theo/status/2136193754206015597
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193754206015597"
+    x-ua-published-at: 2026-12-24T20:14:14.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193755938222190
+    resource: https://x.com/theo/status/2136193755938222190
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193755938222190"
+    x-ua-published-at: 2026-12-24T20:14:14.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193757372686745
+    resource: https://x.com/theo/status/2136193757372686745
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193757372686745"
+    x-ua-published-at: 2026-12-24T20:14:14.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193758953976207
+    resource: https://x.com/theo/status/2136193758953976207
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193758953976207"
+    x-ua-published-at: 2026-12-24T20:14:15.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193760891724100
+    resource: https://x.com/theo/status/2136193760891724100
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193760891724100"
+    x-ua-published-at: 2026-12-24T20:14:15.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193762397438207
+    resource: https://x.com/theo/status/2136193762397438207
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193762397438207"
+    x-ua-published-at: 2026-12-24T20:14:16.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193763924226372
+    resource: https://x.com/theo/status/2136193763924226372
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193763924226372"
+    x-ua-published-at: 2026-12-24T20:14:16.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193765660610755
+    resource: https://x.com/theo/status/2136193765660610755
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193765660610755"
+    x-ua-published-at: 2026-12-24T20:14:16.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193767246094538
+    resource: https://x.com/theo/status/2136193767246094538
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193767246094538"
+    x-ua-published-at: 2026-12-24T20:14:17.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193768747589704
+    resource: https://x.com/theo/status/2136193768747589704
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193768747589704"
+    x-ua-published-at: 2026-12-24T20:14:17.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+  - id: x-2136193769913581966
+    resource: https://x.com/theo/status/2136193769913581966
+    title: Theo (@theo) on X
+    author: human:theo
+    x-ua-post-id: "2136193769913581966"
+    x-ua-published-at: 2026-12-24T20:14:17.000Z
+    x-ua-author-id: "786375418685165568"
+    x-ua-conversation-id: "2136193752117252340"
+x-ua-id: theo-claude-codebase-prompts
+x-ua-entry-kind: collected
+x-ua-category: hooks-and-skills
+x-ua-author:
+  display: Theo (@theo)
+  handle: theo
+  x_user_id: "786375418685165568"
+  actor: human:theo
+x-ua-posted-at: 2026-12-24T20:14:13.000Z
+x-ua-posted-at-basis: x-2136193752117252340
+x-ua-latest-source-at: 2026-12-24T20:14:17.000Z
+x-ua-saved-at: 2026-12-26
+x-ua-apply-to:
+  - skills
+  - hooks
+  - plan-files
+  - code
+x-ua-why:
+  summary: "Theo's thread of 10 Claude prompts for improving a codebase: preserve
+    agent history, cut compute bottlenecks, speed up slow tool calls, hunt
+    hidden 10x performance wins, turn agent history into evals, audit slop, cut
+    cost and wait time, close stale PRs and issues, purge useless unit tests,
+    and make CI faster and cheaper."
+  section: Core Takeaway
+x-ua-thumbnail:
+  resource: /assets/thumbnails/theo-claude-codebase-prompts.png
+  alt: Dithered pink magnifying glass over tangled blue parts beside a
+    compartmented tray of sorted pieces.
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2136193752117252340
+    posted-at: 2026-12-24T20:14:13.000Z
+    recorded-at: 2026-12-26
+    author: human:theo
+    why: "Theo's thread of 10 Claude prompts for improving a codebase: preserve
+      agent history, cut compute bottlenecks, speed up slow tool calls, hunt
+      hidden 10x performance wins, turn agent history into evals, audit slop,
+      cut cost and wait time, close stale PRs and issues, purge useless unit
+      tests, and make CI faster and cheaper."
 ---
 
 # Theo: Claude Prompts for Codebase Improvements (10 Prompts)

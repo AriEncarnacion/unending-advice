@@ -1,0 +1,372 @@
+{
+  "note": "Processed source IDs for collected writes. Daily bookmark cursors stay in collected/authors.json. Skipped unrelated bookmarks are not published here.",
+  "excluded_post_ids": [
+    "2136965333894443166",
+    "2137326363421872508"
+  ],
+  "sources": {
+    "2131118228088975810": {
+      "outcome": "added",
+      "entry_id": "diegohaz-css-toolbar-separators",
+      "resource": "https://x.com/diegohaz/status/2131118228088975810"
+    },
+    "2133743339505651786": {
+      "outcome": "added",
+      "entry_id": "diegohaz-oklch-tactile-buttons",
+      "resource": "https://x.com/diegohaz/status/2133743339505651786"
+    },
+    "2131907109495201991": {
+      "outcome": "added",
+      "entry_id": "diegohaz-pure-css-rolling-numbers",
+      "resource": "https://x.com/diegohaz/status/2131907109495201991"
+    },
+    "codepen-io-diegohaz-pen-ogwoqww": {
+      "outcome": "added",
+      "entry_id": "diegohaz-pure-css-rolling-numbers",
+      "resource": "https://codepen.io/diegohaz/pen/ogWOQWw"
+    },
+    "2136072237145104403": {
+      "outcome": "added",
+      "entry_id": "diegohaz-pure-css-squircles",
+      "resource": "https://x.com/diegohaz/status/2136072237145104403"
+    },
+    "nysds-mcp-server": {
+      "outcome": "added",
+      "entry_id": "agent-native-ds-compliance-blueprint",
+      "resource": "https://designsystem.ny.gov/about/updates/nysds-mcp-server/"
+    },
+    "samrose-me-blog-ds-harness": {
+      "outcome": "added",
+      "entry_id": "agent-native-ds-compliance-blueprint",
+      "resource": "https://samrose.me/blog/ds-harness/"
+    },
+    "github-com-sam-b-rose-design-system-harness": {
+      "outcome": "added",
+      "entry_id": "agent-native-ds-compliance-blueprint",
+      "resource": "https://github.com/sam-b-rose/design-system-harness"
+    },
+    "2137597329800593723": {
+      "outcome": "added",
+      "entry_id": "hewar-agent-design-process",
+      "resource": "https://x.com/hewarsaber/status/2137597329800593723"
+    },
+    "2137599712412787015": {
+      "outcome": "added",
+      "entry_id": "hewar-agent-design-process",
+      "resource": "https://x.com/hewarsaber/status/2137599712412787015"
+    },
+    "serval-article": {
+      "outcome": "added",
+      "entry_id": "serval-design-system-foundations",
+      "resource": "https://www.serval.com/blog/design-system-foundations"
+    },
+    "2135834032713904452": {
+      "outcome": "added",
+      "entry_id": "serval-design-system-foundations",
+      "resource": "https://x.com/semantic_mess/status/2135834032713904452"
+    },
+    "2135821781680509089": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821781680509089"
+    },
+    "2136639215517786301": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2136639215517786301"
+    },
+    "2135821783450460597": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821783450460597"
+    },
+    "2135821785723757018": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821785723757018"
+    },
+    "2135821787854422273": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821787854422273"
+    },
+    "2135821789733499201": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821789733499201"
+    },
+    "2135821792099041602": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821792099041602"
+    },
+    "2135821793848156191": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821793848156191"
+    },
+    "2135821795576156378": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821795576156378"
+    },
+    "2135821797371326959": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821797371326959"
+    },
+    "2135821799330050445": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821799330050445"
+    },
+    "2135821801209184764": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821801209184764"
+    },
+    "2135821803000156538": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821803000156538"
+    },
+    "2135821804933611812": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821804933611812"
+    },
+    "2136982002243101156": {
+      "outcome": "added",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2136982002243101156"
+    },
+    "2135821806426837235": {
+      "outcome": "updated",
+      "entry_id": "boris-cherny-how-i-use-claude-code",
+      "resource": "https://x.com/bcherny/status/2135821806426837235"
+    },
+    "aiforui-dev": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://aiforui.dev/"
+    },
+    "github-com-emilkowalski-skills-pull-78": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://github.com/emilkowalski/skills/pull/78"
+    },
+    "github-com-emilkowalski-skills": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://github.com/emilkowalski/skills"
+    },
+    "aiforui-dev-prompts": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://aiforui.dev/prompts"
+    },
+    "2133541558259515411": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://x.com/emilkowalski/status/2133541558259515411"
+    },
+    "2131439559682777407": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://x.com/emilkowalski/status/2131439559682777407"
+    },
+    "2130796150353506634": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://x.com/emilkowalski/status/2130796150353506634"
+    },
+    "2130699568144863633": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://x.com/emilkowalski/status/2130699568144863633"
+    },
+    "github-com-emilkowalski-skills-pull-80": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://github.com/emilkowalski/skills/pull/80"
+    },
+    "github-com-emilkowalski-skills-pull-81": {
+      "outcome": "added",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://github.com/emilkowalski/skills/pull/81"
+    },
+    "github-com-emilkowalski-skills-pull-79": {
+      "outcome": "updated",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "resource": "https://github.com/emilkowalski/skills/pull/79"
+    },
+    "2137343237778018380": {
+      "outcome": "added",
+      "entry_id": "greggberry-mcp-is-your-website",
+      "resource": "https://x.com/greggberry_/status/2137343237778018380"
+    },
+    "2136923689232855137": {
+      "outcome": "added",
+      "entry_id": "thariq-taste-decisions-prompt",
+      "resource": "https://x.com/trq212/status/2136923689232855137"
+    },
+    "2136923893533376975": {
+      "outcome": "added",
+      "entry_id": "thariq-taste-decisions-prompt",
+      "resource": "https://x.com/trq212/status/2136923893533376975"
+    },
+    "2137014544056676410": {
+      "outcome": "updated",
+      "entry_id": "thariq-taste-decisions-prompt",
+      "resource": "https://x.com/trq212/status/2137014544056676410"
+    },
+    "2136193752117252340": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193752117252340"
+    },
+    "2136193754206015597": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193754206015597"
+    },
+    "2136193755938222190": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193755938222190"
+    },
+    "2136193757372686745": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193757372686745"
+    },
+    "2136193758953976207": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193758953976207"
+    },
+    "2136193760891724100": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193760891724100"
+    },
+    "2136193762397438207": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193762397438207"
+    },
+    "2136193763924226372": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193763924226372"
+    },
+    "2136193765660610755": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193765660610755"
+    },
+    "2136193767246094538": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193767246094538"
+    },
+    "2136193768747589704": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193768747589704"
+    },
+    "2136193769913581966": {
+      "outcome": "added",
+      "entry_id": "theo-claude-codebase-prompts",
+      "resource": "https://x.com/theo/status/2136193769913581966"
+    },
+    "fin-article": {
+      "outcome": "added",
+      "entry_id": "fin-rewrite-test-suite",
+      "resource": "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite"
+    },
+    "2135348590784442790": {
+      "outcome": "added",
+      "entry_id": "fin-rewrite-test-suite",
+      "resource": "https://x.com/brian_scanlan/status/2135348590784442790"
+    },
+    "www-anthropic-com-engineering-demystifying-evals-for-ai-agents": {
+      "outcome": "added",
+      "entry_id": "production-evals-and-infra",
+      "resource": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents"
+    },
+    "legora-com-engineering-building-scalable-evals-infrastructure-for-legal-agents": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://legora.com/engineering/building-scalable-evals-infrastructure-for-legal-agents"
+    },
+    "modal-com-blog-how-legora-runs-thousand-scale-parallel-agent-evals-on-modal-sand": {
+      "outcome": "added",
+      "entry_id": "production-evals-and-infra",
+      "resource": "https://modal.com/blog/how-legora-runs-thousand-scale-parallel-agent-evals-on-modal-sandboxes"
+    },
+    "www-anthropic-com-research-harness-design-long-running-apps": {
+      "outcome": "added",
+      "entry_id": "production-evals-and-infra",
+      "resource": "https://www.anthropic.com/research/harness-design-long-running-apps"
+    },
+    "anthropic-effective-harnesses": {
+      "outcome": "added",
+      "entry_id": "production-evals-and-infra",
+      "resource": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents"
+    },
+    "developers-openai-com-api-docs-guides-trace-grading": {
+      "outcome": "added",
+      "entry_id": "production-evals-and-infra",
+      "resource": "https://developers.openai.com/api/docs/guides/trace-grading"
+    },
+    "www-harvey-ai-blog-introducing-legal-agent-benchmark-2-0": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
+    },
+    "www-harvey-ai-blog-how-harvey-is-building-reviews-and-verification": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.harvey.ai/blog/how-harvey-is-building-reviews-and-verification"
+    },
+    "harvey-biglaw-bench": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.harvey.ai/blog/introducing-biglaw-bench"
+    },
+    "www-thomsonreuters-com-en-us-posts-innovation-rebuilding-for-the-agent-era-the-n": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.thomsonreuters.com/en-us/posts/innovation/rebuilding-for-the-agent-era-the-next-generation-of-cocounsel-legal/"
+    },
+    "www-thomsonreuters-com-en-us-posts-innovation-why-legal-ai-needs-a-new-standard-": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.thomsonreuters.com/en-us/posts/innovation/why-legal-ai-needs-a-new-standard-inside-thomson-reuters-cocobench/"
+    },
+    "www-thomsonreuters-com-en-us-posts-innovation-when-legal-ai-is-evaluated-like-le": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.thomsonreuters.com/en-us/posts/innovation/when-legal-ai-is-evaluated-like-legal-work-the-results-change/"
+    },
+    "www-hebbia-com-blog-inside-hebbias-deeper-research-agent": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.hebbia.com/blog/inside-hebbias-deeper-research-agent"
+    },
+    "www-vals-ai-benchmarks-legal-index": {
+      "outcome": "added",
+      "entry_id": "production-agent-patterns",
+      "resource": "https://www.vals.ai/benchmarks/legal_index"
+    },
+    "2136965333894443166": {
+      "outcome": "excluded",
+      "reason": "Always exclude this Thariq post by ID."
+    },
+    "2137326363421872508": {
+      "outcome": "excluded",
+      "reason": "Always exclude this Thariq post by ID."
+    }
+  }
+}

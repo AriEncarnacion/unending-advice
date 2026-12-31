@@ -1,17 +1,74 @@
 ---
-entry_kind: collected
-id: fin-rewrite-test-suite
+type: Collected Advice
 title: "Fin: Rewrite tests from scratch inside an enforced testing harness"
-category: agent-evals
-tags: [testing, test-harness, linting, testing-pyramid, mutation-testing, ci, claude-code, agents]
-author: "Brian Scanlan (@brian_scanlan)"
-source_url: "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite"
-date_saved: "2026-12-28"
-summary: "Fin had Claude rewrite its tests from scratch because the value of individual tests is hard to judge across ~100,000 tests, while test cost is easy to measure and AI makes writing tests nearly free. It enforces fast, isolated, deterministic tests with lint rules and a diagnostic test runner instead of relying on prompts."
-apply_to: [code, skills, hooks, plan-files]
+description: Fin had Claude rewrite its tests from scratch because the value of
+  individual tests is hard to judge across ~100,000 tests, while test cost is
+  easy to measure and AI makes writing tests nearly free. It enforces fast,
+  isolated, deterministic tests with lint rules and a diagnostic test runner
+  instead of relying on prompts.
+resource: https://fin.ai/blog/should-you-rewrite-your-whole-test-suite
+tags:
+  - testing
+  - test-harness
+  - linting
+  - testing-pyramid
+  - mutation-testing
+  - ci
+  - claude-code
+  - agents
+status: stable
 sources:
-  - "https://fin.ai/blog/should-you-rewrite-your-whole-test-suite"
-  - "https://x.com/brian_scanlan/status/2135348590784442790"
+  - id: fin-article
+    resource: https://fin.ai/blog/should-you-rewrite-your-whole-test-suite
+    title: Should you rewrite your whole test suite?
+    author: human:John-McDowell
+    x-ua-author-name: John McDowell
+    x-ua-published-at: 2026-12-22
+  - id: x-2135348590784442790
+    resource: https://x.com/brian_scanlan/status/2135348590784442790
+    title: Brian Scanlan (@brian_scanlan) on X
+    author: human:brian_scanlan
+    x-ua-post-id: "2135348590784442790"
+    x-ua-published-at: 2026-12-22T12:15:51.000Z
+    x-ua-author-id: "42494932"
+    x-ua-conversation-id: "2135348590784442790"
+x-ua-id: fin-rewrite-test-suite
+x-ua-entry-kind: collected
+x-ua-category: agent-evals
+x-ua-author:
+  display: Brian Scanlan (@brian_scanlan)
+  handle: brian_scanlan
+  x_user_id: "42494932"
+  actor: human:brian_scanlan
+x-ua-posted-at: 2026-12-22T12:15:51.000Z
+x-ua-posted-at-basis: x-2135348590784442790
+x-ua-latest-source-at: 2026-12-22T12:15:51.000Z
+x-ua-saved-at: 2026-12-28
+x-ua-apply-to:
+  - code
+  - skills
+  - hooks
+  - plan-files
+x-ua-why:
+  summary: The value of individual tests is hard to judge across ~100,000 tests,
+    while test cost is easy to measure and AI makes writing tests nearly free.
+  section: Why it works
+x-ua-thumbnail:
+  resource: /assets/thumbnails/fin-rewrite-test-suite.png
+  alt: Dithered blue ink drawing of a tangled heap of old punched tape and wires
+    beside a stepped pyramid of blocks highlighted in pink, with a stopwatch in
+    front.
+  page-asset: asset:fin-test-rewrite.jpg
+x-ua-version: 1
+x-ua-revisions:
+  - version: 1
+    type: create
+    source: x-2135348590784442790
+    posted-at: 2026-12-22T12:15:51.000Z
+    recorded-at: 2026-12-28
+    author: human:brian_scanlan
+    why: The value of individual tests is hard to judge across ~100,000 tests, while
+      test cost is easy to measure and AI makes writing tests nearly free.
 ---
 
 # Fin: Rewrite tests from scratch inside an enforced testing harness
