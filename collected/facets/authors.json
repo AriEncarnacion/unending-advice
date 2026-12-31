@@ -17,7 +17,10 @@
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
-      "diegohaz-css-toolbar-separators"
+      "diegohaz-css-toolbar-separators",
+      "diegohaz-ui-background-patterns",
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
     ],
     "bcherny": [
       "boris-cherny-how-i-use-claude-code"
@@ -28,11 +31,41 @@
     "brian_scanlan": [
       "fin-rewrite-test-suite"
     ],
+    "aecyydesign": [
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
     "emilkowalski": [
       "emil-kowalski-composable-ui-skills"
     ],
+    "ai_ftw_": [
+      "sanity-files-in-mcp"
+    ],
+    "rakshaa_t": [
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "ClaudeDevs": [
+      "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "mhenrixon": [
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
+    "BrenBuilds": [
+      "poteto-determinism-over-software-factory"
+    ],
+    "n___vc": [
+      "systomic-design-system-lint-rules"
+    ],
+    "newsycombinator": [
+      "birep-llm-ui-smells"
+    ],
+    "Ibelick": [
+      "ibelick-extract-taste-skill"
+    ],
     "Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)": [
       "agent-native-ds-compliance-blueprint"
+    ],
+    "ericzakariasson": [
+      "eric-zakariasson-agent-harness-token-efficiency"
     ],
     "Synthesis (Anthropic, Legora/Modal, OpenAI)": [
       "production-evals-and-infra"

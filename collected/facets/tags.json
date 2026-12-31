@@ -4,6 +4,10 @@
     "design-systems": [
       "hewar-agent-design-process",
       "serval-design-system-foundations",
+      "raksha-ai-ui-motion-prompts",
+      "systomic-design-system-lint-rules",
+      "birep-llm-ui-smells",
+      "ibelick-extract-taste-skill",
       "agent-native-ds-compliance-blueprint"
     ],
     "hooks-and-skills": [
@@ -11,16 +15,25 @@
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
-      "emil-kowalski-composable-ui-skills"
+      "emil-kowalski-composable-ui-skills",
+      "sanity-files-in-mcp",
+      "claude-devs-unhobbling-agent-harnesses",
+      "mhenrixon-macos-spotlight-exclude-code",
+      "eric-zakariasson-agent-harness-token-efficiency"
     ],
     "ui-craft": [
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
-      "diegohaz-css-toolbar-separators"
+      "diegohaz-css-toolbar-separators",
+      "aecyy-two-step-3d-glass-icon-prompts",
+      "diegohaz-ui-background-patterns",
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
     ],
     "agent-evals": [
       "fin-rewrite-test-suite",
+      "poteto-determinism-over-software-factory",
       "production-evals-and-infra"
     ],
     "legal-tech": [
@@ -53,11 +66,13 @@
       "hewar-agent-design-process"
     ],
     "multi-agent": [
-      "hewar-agent-design-process"
+      "hewar-agent-design-process",
+      "claude-devs-unhobbling-agent-harnesses"
     ],
     "mcp": [
       "greggberry-mcp-is-your-website",
       "boris-cherny-how-i-use-claude-code",
+      "sanity-files-in-mcp",
       "agent-native-ds-compliance-blueprint"
     ],
     "agent-connectors": [
@@ -84,7 +99,8 @@
       "emil-kowalski-composable-ui-skills"
     ],
     "taste": [
-      "thariq-taste-decisions-prompt"
+      "thariq-taste-decisions-prompt",
+      "ibelick-extract-taste-skill"
     ],
     "design-decisions": [
       "thariq-taste-decisions-prompt"
@@ -99,13 +115,17 @@
     "claude-code": [
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
-      "fin-rewrite-test-suite"
+      "fin-rewrite-test-suite",
+      "raksha-ai-ui-motion-prompts",
+      "claude-devs-unhobbling-agent-harnesses",
+      "mhenrixon-macos-spotlight-exclude-code"
     ],
     "codebase-improvements": [
       "theo-claude-codebase-prompts"
     ],
     "performance": [
-      "theo-claude-codebase-prompts"
+      "theo-claude-codebase-prompts",
+      "mhenrixon-macos-spotlight-exclude-code"
     ],
     "ci": [
       "theo-claude-codebase-prompts",
@@ -114,6 +134,7 @@
     ],
     "evals": [
       "theo-claude-codebase-prompts",
+      "poteto-determinism-over-software-factory",
       "production-evals-and-infra",
       "production-agent-patterns"
     ],
@@ -124,7 +145,10 @@
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
-      "diegohaz-css-toolbar-separators"
+      "diegohaz-css-toolbar-separators",
+      "diegohaz-ui-background-patterns",
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
     ],
     "squircles": [
       "diegohaz-pure-css-squircles"
@@ -146,6 +170,7 @@
     ],
     "verification": [
       "boris-cherny-how-i-use-claude-code",
+      "claude-devs-unhobbling-agent-harnesses",
       "production-agent-patterns"
     ],
     "code-review": [
@@ -156,10 +181,15 @@
     ],
     "design-systems": [
       "serval-design-system-foundations",
+      "raksha-ai-ui-motion-prompts",
+      "systomic-design-system-lint-rules",
+      "birep-llm-ui-smells",
+      "ibelick-extract-taste-skill",
       "agent-native-ds-compliance-blueprint"
     ],
     "tokens": [
-      "serval-design-system-foundations"
+      "serval-design-system-foundations",
+      "ibelick-extract-taste-skill"
     ],
     "surfaces": [
       "serval-design-system-foundations"
@@ -172,22 +202,27 @@
       "serval-design-system-foundations",
       "fin-rewrite-test-suite",
       "emil-kowalski-composable-ui-skills",
+      "sanity-files-in-mcp",
+      "ibelick-extract-taste-skill",
       "agent-native-ds-compliance-blueprint",
       "production-evals-and-infra",
       "production-agent-patterns"
     ],
     "skills": [
       "serval-design-system-foundations",
-      "emil-kowalski-composable-ui-skills"
+      "emil-kowalski-composable-ui-skills",
+      "ibelick-extract-taste-skill"
     ],
     "testing": [
-      "fin-rewrite-test-suite"
+      "fin-rewrite-test-suite",
+      "poteto-determinism-over-software-factory"
     ],
     "test-harness": [
       "fin-rewrite-test-suite"
     ],
     "linting": [
-      "fin-rewrite-test-suite"
+      "fin-rewrite-test-suite",
+      "systomic-design-system-lint-rules"
     ],
     "testing-pyramid": [
       "fin-rewrite-test-suite"
@@ -237,6 +272,24 @@
     "wrap": [
       "diegohaz-css-toolbar-separators"
     ],
+    "image-generation": [
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "prompting": [
+      "aecyy-two-step-3d-glass-icon-prompts",
+      "raksha-ai-ui-motion-prompts",
+      "claude-devs-unhobbling-agent-harnesses",
+      "birep-llm-ui-smells"
+    ],
+    "icons": [
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "3d-glass": [
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "workflow": [
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
     "ui": [
       "emil-kowalski-composable-ui-skills"
     ],
@@ -246,11 +299,134 @@
     "tools": [
       "emil-kowalski-composable-ui-skills"
     ],
+    "files": [
+      "sanity-files-in-mcp"
+    ],
+    "token-efficiency": [
+      "sanity-files-in-mcp",
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "uploads": [
+      "sanity-files-in-mcp"
+    ],
+    "infrastructure": [
+      "sanity-files-in-mcp"
+    ],
+    "ui-craft": [
+      "raksha-ai-ui-motion-prompts",
+      "diegohaz-ui-background-patterns",
+      "birep-llm-ui-smells"
+    ],
+    "motion": [
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "figma-mcp": [
+      "raksha-ai-ui-motion-prompts"
+    ],
+    "patterns": [
+      "diegohaz-ui-background-patterns"
+    ],
+    "masks": [
+      "diegohaz-ui-background-patterns"
+    ],
+    "visual-hierarchy": [
+      "diegohaz-ui-background-patterns"
+    ],
+    "states": [
+      "diegohaz-ui-background-patterns"
+    ],
+    "agent-harness": [
+      "claude-devs-unhobbling-agent-harnesses",
+      "poteto-determinism-over-software-factory",
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "tool-design": [
+      "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "macos": [
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
+    "spotlight": [
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
+    "local-infra": [
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
+    "determinism": [
+      "poteto-determinism-over-software-factory"
+    ],
+    "static-analysis": [
+      "poteto-determinism-over-software-factory"
+    ],
+    "codebase-shape": [
+      "poteto-determinism-over-software-factory"
+    ],
+    "navigation": [
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "hit-area": [
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "gap": [
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "pseudo-elements": [
+      "diegohaz-nav-link-gap-dead-zones",
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "ux": [
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "oxlint": [
+      "systomic-design-system-lint-rules"
+    ],
+    "stylelint": [
+      "systomic-design-system-lint-rules"
+    ],
+    "compliance": [
+      "systomic-design-system-lint-rules"
+    ],
+    "agent-native-ds": [
+      "systomic-design-system-lint-rules"
+    ],
+    "tabs": [
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "radial-gradient": [
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "has-selector": [
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "anti-aliasing": [
+      "diegohaz-folder-tab-outward-curves"
+    ],
+    "anti-slop": [
+      "birep-llm-ui-smells"
+    ],
+    "visual-restraint": [
+      "birep-llm-ui-smells"
+    ],
+    "visual-reference": [
+      "ibelick-extract-taste-skill"
+    ],
     "lint": [
       "agent-native-ds-compliance-blueprint"
     ],
     "hooks": [
       "agent-native-ds-compliance-blueprint"
+    ],
+    "prompt-caching": [
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "tool-offloading": [
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "system-prompts": [
+      "eric-zakariasson-agent-harness-token-efficiency"
+    ],
+    "cursor": [
+      "eric-zakariasson-agent-harness-token-efficiency"
     ],
     "pass-k": [
       "production-evals-and-infra"

@@ -4,9 +4,22 @@ Generated from original post dates (collected) or creation dates (personal). Old
 
 * 2024-08-29T18:48:00.000Z — [Production legal agent verification and eval patterns](legal-tech/production-agent-patterns.md) — Synthesis (Harvey, Thomson Reuters CoCounsel, Legora, Hebbia, Vals Legal Index)
 * 2025-11-26 — [Production agent evals and infrastructure](agent-evals/production-evals-and-infra.md) — Synthesis (Anthropic, Legora/Modal, OpenAI)
+* 2026-09-23T20:12:00.000Z — [Cursor: Optimize agent harness token efficiency by changing what the harness sends](hooks-and-skills/eric-zakariasson-agent-harness-token-efficiency.md) — Eric Zakariasson (@ericzakariasson)
 * 2026-11-11 — [Agent-native design system compliance blueprint](design-systems/agent-native-ds-compliance-blueprint.md) — Synthesis (NYSDS, Sam Rose ds-harness, Storybook MCP, Figma Code Connect)
+* 2026-12-04T08:20:22.000Z — [Ibelick: Extract visual taste into a live code canvas instead of prose](design-systems/ibelick-extract-taste-skill.md) — Ibelick (@Ibelick)
+* 2026-12-06T16:10:26.000Z — [birep: LLM UI smells and the motivated-move rule](design-systems/birep-llm-ui-smells.md) — birep (via @newsycombinator)
+* 2026-12-06T21:11:39.000Z — [Diego Haz: Folder-style tab outward curves with radial-gradient subtraction](ui-craft/diegohaz-folder-tab-outward-curves.md) — Diego Haz (@diegohaz)
+* 2026-12-07T14:19:14.000Z — [systomic: Turn design system component contracts into Oxlint and Stylelint rules](design-systems/systomic-design-system-lint-rules.md) — nick (@n___vc)
+* 2026-12-07T17:43:50.000Z — [Diego Haz: Eliminate nav link CSS gap dead zones with ::before hit bridges](ui-craft/diegohaz-nav-link-gap-dead-zones.md) — Diego Haz (@diegohaz)
+* 2026-12-08T13:50:49.000Z — [poteto (via Bren): Push agent judgment into 7 layers of deterministic codebase governance](agent-evals/poteto-determinism-over-software-factory.md) — Bren (@BrenBuilds) & lauren (@poteto)
+* 2026-12-08T17:59:12.000Z — [Mikael Henriksson: Exclude ~/Code from macOS Spotlight when running continuous agents](hooks-and-skills/mhenrixon-macos-spotlight-exclude-code.md) — Mikael Henriksson (@mhenrixon)
+* 2026-12-08T19:04:11.000Z — [ClaudeDevs: Unhobbling agent harnesses by removing outdated structure](hooks-and-skills/claude-devs-unhobbling-agent-harnesses.md) — ClaudeDevs (@ClaudeDevs)
+* 2026-12-09T00:42:22.000Z — [Diego Haz: UI background patterns that earn their place with fade masks and semantic meaning](ui-craft/diegohaz-ui-background-patterns.md) — Diego Haz (@diegohaz)
+* 2026-12-09T13:08:22.000Z — [Raksha T: North Star screens, first-principles prompting, and wireframe-first motion](design-systems/raksha-ai-ui-motion-prompts.md) — Raksha T (@rakshaa_t)
+* 2026-12-09T15:20:34.000Z — [Sanity: Move files through MCP with one-use upload URLs, never base64 in context](hooks-and-skills/sanity-files-in-mcp.md) — Daniel Shapiro (@ai_ftw_)
 * 2026-12-09T16:22:18.000Z — [Composable UI skills, doctor audits, and disposable tools](hooks-and-skills/emil-kowalski-composable-ui-skills.md) — Emil Kowalski (@emilkowalski)
   * 2026-12-25T22:36:36Z — update v2: Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.
+* 2026-12-09T19:00:51.000Z — [Szymon: Split 3D glass icon generation into two steps to preserve exact logo geometry](ui-craft/aecyy-two-step-3d-glass-icon-prompts.md) — Szymon (@aecyydesign)
 * 2026-12-10T20:05:54.000Z — [Pure CSS toolbar separators with flex gap rules](ui-craft/diegohaz-css-toolbar-separators.md) — @diegohaz
 * 2026-12-13T00:20:38.000Z — [Pure CSS rolling number counter](ui-craft/diegohaz-pure-css-rolling-numbers.md) — @diegohaz
 * 2026-12-18T01:57:09.000Z — [Single-token OKLCH tactile CSS buttons](ui-craft/diegohaz-oklch-tactile-buttons.md) — @diegohaz

@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 15,
+  "count": 28,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -604,6 +604,56 @@
       "summary": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap."
     },
     {
+      "id": "aecyy-two-step-3d-glass-icon-prompts",
+      "concept_id": "ui-craft/aecyy-two-step-3d-glass-icon-prompts",
+      "path": "collected/ui-craft/aecyy-two-step-3d-glass-icon-prompts.md",
+      "type": "Collected Advice",
+      "title": "Szymon: Split 3D glass icon generation into two steps to preserve exact logo geometry",
+      "description": "Asking an image model to extrude a 2D logo and render refractive glass in one pass warps sharp corners; extrude to plain matte white first, then apply optical glass material in a second pass with a geometry-lock prompt.",
+      "author": {
+        "display": "Szymon (@aecyydesign)",
+        "handle": "aecyydesign",
+        "x_user_id": "1498743045621223430",
+        "actor": "human:aecyydesign"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "image-generation",
+        "prompting",
+        "icons",
+        "3d-glass",
+        "workflow"
+      ],
+      "posted_at": "2026-12-09T19:00:51.000Z",
+      "latest_source_at": "2026-12-09T19:00:54.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Solving 3D extrusion, camera angle, lighting, and optical refraction in a single image-generation pass causes models to warp and soften logo silhouettes; isolating geometry into a matte white first pass lets the second pass swap only the surface material while locking exact proportions.",
+      "apply_to": [
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/aecyydesign/status/2130739470605635925",
+        "https://x.com/aecyydesign/status/2130739478444548352",
+        "https://x.com/aecyydesign/status/2130739483112800602"
+      ],
+      "post_ids": [
+        "2130739470605635925",
+        "2130739478444548352",
+        "2130739483112800602"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/aecyy-two-step-3d-glass-icon-prompts.png",
+        "alt": "Dithered blue ink drawing of a crisp solid matte white geometric cube on the left beside the exact same geometry cast in pink-highlighted faceted crystal glass on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/aecyydesign/status/2130739470605635925",
+      "date_saved": "2026-12-30",
+      "summary": "Asking an image model to extrude a 2D logo and render refractive glass in one pass warps sharp corners; extrude to plain matte white first, then apply optical glass material in a second pass with a geometry-lock prompt."
+    },
+    {
       "id": "emil-kowalski-composable-ui-skills",
       "concept_id": "hooks-and-skills/emil-kowalski-composable-ui-skills",
       "path": "collected/hooks-and-skills/emil-kowalski-composable-ui-skills.md",
@@ -665,6 +715,548 @@
       "summary": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools."
     },
     {
+      "id": "sanity-files-in-mcp",
+      "concept_id": "hooks-and-skills/sanity-files-in-mcp",
+      "path": "collected/hooks-and-skills/sanity-files-in-mcp.md",
+      "type": "Collected Advice",
+      "title": "Sanity: Move files through MCP with one-use upload URLs, never base64 in context",
+      "description": "Base64-encoding a 178 KB image into an agent's context costs ~161,000 tokens and CLI fallbacks break in sandboxed environments; Sanity solved 500k+ agent uploads with one-use upload URLs and cut server upload memory 99.96% using fetch redirect error.",
+      "author": {
+        "display": "Daniel Shapiro (@ai_ftw_)",
+        "handle": "ai_ftw_",
+        "x_user_id": "2081721520921952256",
+        "actor": "human:ai_ftw_"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "mcp",
+        "files",
+        "token-efficiency",
+        "uploads",
+        "agents",
+        "infrastructure"
+      ],
+      "posted_at": "2026-12-09T15:20:34.000Z",
+      "latest_source_at": "2026-12-09T15:20:34.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Passing binary files through model context as base64 blows up token budgets (~161k tokens for 178 KB) and CLI workarounds fail in egress-restricted sandboxes or require separate auth; issuing a one-use upload URL lets the agent POST bytes directly out of band without ever touching the context window.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://www.sanity.io/engineering/what-half-a-million-agent-uploads-taught-us-about-files-in-mcp",
+        "https://x.com/ai_ftw_/status/2130684034498076713"
+      ],
+      "post_ids": [
+        "2130684034498076713"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/sanity-files-in-mcp.png",
+        "alt": "Dithered blue ink drawing of a clogged funnel overflowing with film reels on the left beside a pink-highlighted direct brass pneumatic tube and perforated ticket voucher on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://www.sanity.io/engineering/what-half-a-million-agent-uploads-taught-us-about-files-in-mcp",
+      "date_saved": "2026-12-30",
+      "summary": "Base64-encoding a 178 KB image into an agent's context costs ~161,000 tokens and CLI fallbacks break in sandboxed environments; Sanity solved 500k+ agent uploads with one-use upload URLs and cut server upload memory 99.96% using fetch redirect error."
+    },
+    {
+      "id": "raksha-ai-ui-motion-prompts",
+      "concept_id": "design-systems/raksha-ai-ui-motion-prompts",
+      "path": "collected/design-systems/raksha-ai-ui-motion-prompts.md",
+      "type": "Collected Advice",
+      "title": "Raksha T: North Star screens, first-principles prompting, and wireframe-first motion",
+      "description": "Get cleaner AI UI and motion by hand-crafting one North Star screen per project so Claude extracts alignment rules, prompting \"from first principles\" to prevent literal copying, simulating complex motion in wireframes first, and exploring components before full screens.",
+      "author": {
+        "display": "Raksha T (@rakshaa_t)",
+        "handle": "rakshaa_t",
+        "x_user_id": "1799089847920922624",
+        "actor": "human:rakshaa_t"
+      },
+      "category": "design-systems",
+      "tags": [
+        "prompting",
+        "ui-craft",
+        "motion",
+        "design-systems",
+        "figma-mcp",
+        "claude-code"
+      ],
+      "posted_at": "2026-12-09T13:08:22.000Z",
+      "latest_source_at": "2026-12-09T14:23:12.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Models struggle to generalize alignment across projects, copy references too literally, and waste tokens when styling and animating simultaneously; separating a handmade North Star screen, first-principles prompting, wireframe-only motion, and component-first exploration keeps quality high and token cost low.",
+      "apply_to": [
+        "skills",
+        "plan-files",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/rakshaa_t/status/2130650764616114340",
+        "https://x.com/rakshaa_t/status/2130650922711994645",
+        "https://x.com/rakshaa_t/status/2130653216622973026"
+      ],
+      "post_ids": [
+        "2130650764616114340",
+        "2130650922711994645",
+        "2130653216622973026"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/raksha-ai-ui-motion-prompts.png",
+        "alt": "Dithered blue ink drawing of a wireframe cube, brass metronome pendulum, drafting blueprint card, and a pink-highlighted brass North Star compass rose on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/rakshaa_t/status/2130650764616114340",
+      "date_saved": "2026-12-30",
+      "summary": "Get cleaner AI UI and motion by hand-crafting one North Star screen per project so Claude extracts alignment rules, prompting \"from first principles\" to prevent literal copying, simulating complex motion in wireframes first, and exploring components before full screens."
+    },
+    {
+      "id": "diegohaz-ui-background-patterns",
+      "concept_id": "ui-craft/diegohaz-ui-background-patterns",
+      "path": "collected/ui-craft/diegohaz-ui-background-patterns.md",
+      "type": "Collected Advice",
+      "title": "Diego Haz: UI background patterns that earn their place with fade masks and semantic meaning",
+      "description": "Subtle grid, diagonal hatch, and dot background patterns elevate UI when restrained to low opacity, shaped with directional or radial fade masks so text stays crisp, and tied to real state like unavailable slots or danger zones.",
+      "author": {
+        "display": "Diego Haz (@diegohaz)",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "ui-craft",
+        "patterns",
+        "masks",
+        "visual-hierarchy",
+        "states"
+      ],
+      "posted_at": "2026-12-09T00:42:22.000Z",
+      "latest_source_at": "2026-12-09T00:42:22.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Flat wall-to-wall background textures compete with typography; pairing low-opacity patterns with radial/directional fade masks keeps headlines readable and lets pattern choice carry semantic state (unavailable slots, danger zones) rather than mere decoration.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2130463029305151597"
+      ],
+      "post_ids": [
+        "2130463029305151597"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-ui-background-patterns.png",
+        "alt": "Dithered blue ink drawing of three overlapping architectural pattern stencils (dots, hatch, grid) softened by a pink-highlighted diagonal ruler and circular vignette lens in the center."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2130463029305151597",
+      "date_saved": "2026-12-30",
+      "summary": "Subtle grid, diagonal hatch, and dot background patterns elevate UI when restrained to low opacity, shaped with directional or radial fade masks so text stays crisp, and tied to real state like unavailable slots or danger zones."
+    },
+    {
+      "id": "claude-devs-unhobbling-agent-harnesses",
+      "concept_id": "hooks-and-skills/claude-devs-unhobbling-agent-harnesses",
+      "path": "collected/hooks-and-skills/claude-devs-unhobbling-agent-harnesses.md",
+      "type": "Collected Advice",
+      "title": "ClaudeDevs: Unhobbling agent harnesses by removing outdated structure",
+      "description": "Harness guardrails built for weaker models become ceilings for stronger ones; replace rigid rules, narrow overlapping tools, emphasis boosters, and fixed sub-agent roles with clear goals, general tools, and prompt/harness audits.",
+      "author": {
+        "display": "ClaudeDevs (@ClaudeDevs)",
+        "handle": "ClaudeDevs",
+        "x_user_id": "2024518793679294464",
+        "actor": "human:ClaudeDevs"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "agent-harness",
+        "claude-code",
+        "prompting",
+        "tool-design",
+        "multi-agent",
+        "verification"
+      ],
+      "posted_at": "2026-12-08T19:04:11.000Z",
+      "latest_source_at": "2026-12-08T19:04:11.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Rules, narrow tools, and rigid multi-agent orchestration written for earlier models lock in suboptimal workflows as models improve; replacing them with general tools, goal-oriented guidance, and real resource signals cut benchmark cost ~23% while raising accuracy.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://claude.dev/blog/unhobbling-agent-harnesses/",
+        "https://x.com/ClaudeDevs/status/2130377920824877172"
+      ],
+      "post_ids": [
+        "2130377920824877172"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/claude-devs-unhobbling-agent-harnesses.png",
+        "alt": "Dithered blue ink drawing of opened rusty padlocks and cut leather harness straps on the left beside a pink-highlighted Swiss army multi-tool and brass compass on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "date_saved": "2026-12-30",
+      "summary": "Harness guardrails built for weaker models become ceilings for stronger ones; replace rigid rules, narrow overlapping tools, emphasis boosters, and fixed sub-agent roles with clear goals, general tools, and prompt/harness audits."
+    },
+    {
+      "id": "mhenrixon-macos-spotlight-exclude-code",
+      "concept_id": "hooks-and-skills/mhenrixon-macos-spotlight-exclude-code",
+      "path": "collected/hooks-and-skills/mhenrixon-macos-spotlight-exclude-code.md",
+      "type": "Collected Advice",
+      "title": "Mikael Henriksson: Exclude ~/Code from macOS Spotlight when running continuous agents",
+      "description": "Continuous 24/7 coding agents trigger constant file churn that causes macOS Spotlight to burn massive CPU re-indexing; adding ~/Code to Spotlight's exclusion list immediately frees that CPU under heavy load.",
+      "author": {
+        "display": "Mikael Henriksson (@mhenrixon)",
+        "handle": "mhenrixon",
+        "x_user_id": "1518667546370756609",
+        "actor": "human:mhenrixon"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "macos",
+        "spotlight",
+        "claude-code",
+        "performance",
+        "local-infra"
+      ],
+      "posted_at": "2026-12-08T17:59:12.000Z",
+      "latest_source_at": "2026-12-08T17:59:12.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Multiple continuous coding agents create nonstop filesystem writes (builds, worktrees, node_modules, test artifacts), causing macOS Spotlight's mdworker to continuously re-index and starve CPU; excluding ~/Code stops the background contention.",
+      "apply_to": [
+        "plan-files",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/mhenrixon/status/2130361566247735634"
+      ],
+      "post_ids": [
+        "2130361566247735634"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/mhenrixon-macos-spotlight-exclude-code.png",
+        "alt": "Dithered blue ink drawing of a brass magnifying glass blocked by a pink-highlighted solid wooden divider wall, with a calm metal heatsink radiator and closed archive box on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/mhenrixon/status/2130361566247735634",
+      "date_saved": "2026-12-30",
+      "summary": "Continuous 24/7 coding agents trigger constant file churn that causes macOS Spotlight to burn massive CPU re-indexing; adding ~/Code to Spotlight's exclusion list immediately frees that CPU under heavy load."
+    },
+    {
+      "id": "poteto-determinism-over-software-factory",
+      "concept_id": "agent-evals/poteto-determinism-over-software-factory",
+      "path": "collected/agent-evals/poteto-determinism-over-software-factory.md",
+      "type": "Collected Advice",
+      "title": "poteto (via Bren): Push agent judgment into 7 layers of deterministic codebase governance",
+      "description": "Replace vague \"software factory\" wrappers with seven concrete deterministic layers—from types, static analysis, and behavior/mutation testing to runtime invariants and CI—reserving agent judgment only for the tiny sliver no tool can decide.",
+      "author": {
+        "display": "Bren (@BrenBuilds) & lauren (@poteto)",
+        "handle": "BrenBuilds",
+        "x_user_id": "1997394557034799105",
+        "actor": "human:BrenBuilds"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "determinism",
+        "testing",
+        "static-analysis",
+        "agent-harness",
+        "evals",
+        "codebase-shape"
+      ],
+      "posted_at": "2026-12-08T13:50:49.000Z",
+      "latest_source_at": "2026-12-08T13:50:49.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Pushing agent judgment into deterministic codebase checks produces more predictable outcomes, higher token efficiency, and zero vendor lock-in because the codebase governs itself; only the tiny remaining sliver of rules/skills needs agent judgment and evals.",
+      "apply_to": [
+        "code",
+        "hooks",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/BrenBuilds/status/2130299058782609603",
+        "https://x.com/poteto/status/2130046873268334977"
+      ],
+      "post_ids": [
+        "2130299058782609603",
+        "2130046873268334977"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/poteto-determinism-over-software-factory.png",
+        "alt": "Dithered blue ink drawing of a sturdy stacked foundation of seven interlocking precision gears with a pink-highlighted brass plumb bob beside a fragile paper windmill."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/BrenBuilds/status/2130299058782609603",
+      "date_saved": "2026-12-30",
+      "summary": "Replace vague \"software factory\" wrappers with seven concrete deterministic layers—from types, static analysis, and behavior/mutation testing to runtime invariants and CI—reserving agent judgment only for the tiny sliver no tool can decide."
+    },
+    {
+      "id": "diegohaz-nav-link-gap-dead-zones",
+      "concept_id": "ui-craft/diegohaz-nav-link-gap-dead-zones",
+      "path": "collected/ui-craft/diegohaz-nav-link-gap-dead-zones.md",
+      "type": "Collected Advice",
+      "title": "Diego Haz: Eliminate nav link CSS gap dead zones with ::before hit bridges",
+      "description": "CSS gap between nav links belongs to the list, causing hover flicker and missed clicks; bridge each gap with an absolute ::before on li + li > a, giving the whole gap to the next item to avoid edge cases.",
+      "author": {
+        "display": "Diego Haz (@diegohaz)",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "navigation",
+        "hit-area",
+        "gap",
+        "pseudo-elements",
+        "ux"
+      ],
+      "posted_at": "2026-12-07T17:43:50.000Z",
+      "latest_source_at": "2026-12-08T18:31:46.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "CSS gap belongs to the parent list rather than any link, creating dead click pixels and hover blink; giving the full gap to the next item's ::before eliminates dead zones cleanly without the edge cases that break a 50/50 split.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2129995311670051095",
+        "https://x.com/diegohaz/status/2130369762547073161"
+      ],
+      "post_ids": [
+        "2129995311670051095",
+        "2130369762547073161"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-nav-link-gap-dead-zones.png",
+        "alt": "Dithered blue ink drawing of four stacked domino tiles with pink-highlighted thin bridge shims filling the narrow gaps between them."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2129995311670051095",
+      "date_saved": "2026-12-30",
+      "summary": "CSS gap between nav links belongs to the list, causing hover flicker and missed clicks; bridge each gap with an absolute ::before on li + li > a, giving the whole gap to the next item to avoid edge cases."
+    },
+    {
+      "id": "systomic-design-system-lint-rules",
+      "concept_id": "design-systems/systomic-design-system-lint-rules",
+      "path": "collected/design-systems/systomic-design-system-lint-rules.md",
+      "type": "Collected Advice",
+      "title": "systomic: Turn design system component contracts into Oxlint and Stylelint rules",
+      "description": "Design systems drift one call site at a time; systomic lets components declare usage contracts in comments and enforces them via Oxlint and Stylelint across Tailwind, inline styles, StyleX, and stylesheets.",
+      "author": {
+        "display": "nick (@n___vc)",
+        "handle": "n___vc",
+        "x_user_id": "129433615",
+        "actor": "human:n___vc"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "oxlint",
+        "stylelint",
+        "linting",
+        "compliance",
+        "agent-native-ds"
+      ],
+      "posted_at": "2026-12-07T14:19:14.000Z",
+      "latest_source_at": "2026-12-07T14:19:14.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Design systems rarely break in one place—they drift one call site at a time; colocalizing component contracts as comments and enforcing them with Oxlint catches hardcoded spacing, missing dialog titles, and off-spec animations where code is written.",
+      "apply_to": [
+        "code",
+        "hooks",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/n___vc/status/2129943822071111845",
+        "https://systomic.dev"
+      ],
+      "post_ids": [
+        "2129943822071111845"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/systomic-design-system-lint-rules.png",
+        "alt": "Dithered blue ink drawing of a pink-highlighted metal machinist caliper gauge measuring uniform wooden blocks on a drafting grid, with one misaligned block set aside."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://systomic.dev",
+      "date_saved": "2026-12-30",
+      "summary": "Design systems drift one call site at a time; systomic lets components declare usage contracts in comments and enforces them via Oxlint and Stylelint across Tailwind, inline styles, StyleX, and stylesheets."
+    },
+    {
+      "id": "diegohaz-folder-tab-outward-curves",
+      "concept_id": "ui-craft/diegohaz-folder-tab-outward-curves",
+      "path": "collected/ui-craft/diegohaz-folder-tab-outward-curves.md",
+      "type": "Collected Advice",
+      "title": "Diego Haz: Folder-style tab outward curves with radial-gradient subtraction",
+      "description": "Build crisp outward concave corners on active folder tabs using ::before and ::after radial-gradient cutouts with subpixel anti-aliasing stops, plus a :has() rule so the first tab drops its left curve cleanly.",
+      "author": {
+        "display": "Diego Haz (@diegohaz)",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "tabs",
+        "radial-gradient",
+        "pseudo-elements",
+        "has-selector",
+        "anti-aliasing"
+      ],
+      "posted_at": "2026-12-06T21:11:39.000Z",
+      "latest_source_at": "2026-12-06T21:11:39.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Subtracting a radial-gradient circle from a var(--r) square draws both the concave fill and a 1px border stroke in one pseudo-element, while 0.4px subpixel stop feathering eliminates jagged diagonal pixels and :has() prevents the first tab's left curve from jutting past the panel edge.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2129685221671113043",
+        "https://x.com/diegohaz/status/2129685223948374105",
+        "https://codepen.io/diegohaz/pen/vEmPKzv"
+      ],
+      "post_ids": [
+        "2129685221671113043",
+        "2129685223948374105"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-folder-tab-outward-curves.png",
+        "alt": "Dithered blue ink drawing of a manila file folder tab in profile with pink-highlighted drafting compasses and circular rings resting at its two concave bottom corners."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2129685221671113043",
+      "date_saved": "2026-12-30",
+      "summary": "Build crisp outward concave corners on active folder tabs using ::before and ::after radial-gradient cutouts with subpixel anti-aliasing stops, plus a :has() rule so the first tab drops its left curve cleanly."
+    },
+    {
+      "id": "birep-llm-ui-smells",
+      "concept_id": "design-systems/birep-llm-ui-smells",
+      "path": "collected/design-systems/birep-llm-ui-smells.md",
+      "type": "Collected Advice",
+      "title": "birep: LLM UI smells and the motivated-move rule",
+      "description": "LLMs emit decorative UI slop because of distributional convergence, RLHF flamboyance bias, and prompt context leakage; eliminate it by cutting every visual element that does not orient the user, show state, or guide an action.",
+      "author": {
+        "display": "birep (via @newsycombinator)",
+        "handle": "newsycombinator",
+        "x_user_id": "14335498",
+        "actor": "human:birep"
+      },
+      "category": "design-systems",
+      "tags": [
+        "ui-craft",
+        "anti-slop",
+        "design-systems",
+        "prompting",
+        "visual-restraint"
+      ],
+      "posted_at": "2026-12-06T16:10:26.000Z",
+      "latest_source_at": "2026-12-06T16:10:26.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Models default to flashy, noisy UI because of training-set averages, RLHF rewards for high-effort-looking output, and prompt details leaking into copy; applying the cinema \"motivated move\" test strips out unmotivated flourishes.",
+      "apply_to": [
+        "skills",
+        "code",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "https://x.com/newsycombinator/status/2129609420149809417"
+      ],
+      "post_ids": [
+        "2129609420149809417"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/birep-llm-ui-smells.png",
+        "alt": "Dithered blue ink drawing of a tangled pile of ornate glass orbs and ribbons being pushed aside by a crisp pink-highlighted drafting triangle on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "date_saved": "2026-12-30",
+      "summary": "LLMs emit decorative UI slop because of distributional convergence, RLHF flamboyance bias, and prompt context leakage; eliminate it by cutting every visual element that does not orient the user, show state, or guide an action."
+    },
+    {
+      "id": "ibelick-extract-taste-skill",
+      "concept_id": "design-systems/ibelick-extract-taste-skill",
+      "path": "collected/design-systems/ibelick-extract-taste-skill.md",
+      "type": "Collected Advice",
+      "title": "Ibelick: Extract visual taste into a live code canvas instead of prose",
+      "description": "The extract-taste skill turns any visual reference (website, image, video, album cover) into a measured HTML/CSS canvas of real tokens, typography, signature moments, and components so agents build from live examples instead of vague style words.",
+      "author": {
+        "display": "Ibelick (@Ibelick)",
+        "handle": "Ibelick",
+        "x_user_id": "55315637",
+        "actor": "human:Ibelick"
+      },
+      "category": "design-systems",
+      "tags": [
+        "design-systems",
+        "skills",
+        "taste",
+        "visual-reference",
+        "tokens",
+        "agents"
+      ],
+      "posted_at": "2026-12-04T08:20:22.000Z",
+      "latest_source_at": "2026-12-04T08:20:22.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Prose descriptions of visual style lose the exact ratios, colors, and motion that make a design feel right; capturing a reference as measured, live, editable code on a canvas gives both humans and agents concrete tokens and components to build from.",
+      "apply_to": [
+        "skills",
+        "code",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/Ibelick/status/2128766346716500384",
+        "https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md"
+      ],
+      "post_ids": [
+        "2128766346716500384"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/ibelick-extract-taste-skill.png",
+        "alt": "Dithered blue ink drawing of a framed architectural poster on the left, a pink-highlighted chemist pipette and optical prism extracting geometric swatches in the center, and a wooden tray of color chips and rulers on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/Ibelick/status/2128766346716500384",
+      "date_saved": "2026-12-30",
+      "summary": "The extract-taste skill turns any visual reference (website, image, video, album cover) into a measured HTML/CSS canvas of real tokens, typography, signature moments, and components so agents build from live examples instead of vague style words."
+    },
+    {
       "id": "agent-native-ds-compliance-blueprint",
       "concept_id": "design-systems/agent-native-ds-compliance-blueprint",
       "path": "collected/design-systems/agent-native-ds-compliance-blueprint.md",
@@ -709,6 +1301,55 @@
       "source_url": "https://designsystem.ny.gov/about/updates/nysds-mcp-server/",
       "date_saved": "2026-12-25",
       "summary": "Four-layer architecture for forcing coding agents to comply with a design system: discovery, deterministic static enforcement (ds check), agent loop hooks, and CI visual/DOM contracts."
+    },
+    {
+      "id": "eric-zakariasson-agent-harness-token-efficiency",
+      "concept_id": "hooks-and-skills/eric-zakariasson-agent-harness-token-efficiency",
+      "path": "collected/hooks-and-skills/eric-zakariasson-agent-harness-token-efficiency.md",
+      "type": "Collected Advice",
+      "title": "Cursor: Optimize agent harness token efficiency by changing what the harness sends",
+      "description": "Lower price-weighted token cost per completed task by trimming static prompts into plain definitions, offloading low-frequency tool schemas, and fixing cache prefix layout—never by telling the model to conserve tokens.",
+      "author": {
+        "display": "Eric Zakariasson (@ericzakariasson)",
+        "handle": "ericzakariasson",
+        "x_user_id": "505835394",
+        "actor": "human:ericzakariasson"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "agent-harness",
+        "token-efficiency",
+        "prompt-caching",
+        "tool-offloading",
+        "system-prompts",
+        "cursor"
+      ],
+      "posted_at": "2026-09-23T20:12:00.000Z",
+      "latest_source_at": "2026-09-23T20:12:00.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Telling a model to conserve tokens makes it quit on ambitious tasks; real savings come from measuring price-weighted cost per task, stripping old guardrails, offloading rarely used tools, and keeping the cached prefix byte-identical.",
+      "apply_to": [
+        "code",
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/ericzakariasson/status/2102853511637774551"
+      ],
+      "post_ids": [
+        "2102853511637774551"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/eric-zakariasson-agent-harness-token-efficiency.png",
+        "alt": "Dithered blue ink drawing of a brass balance scale weighed down by bloated paper scrolls beside a pink-highlighted mechanical carburetor nozzle, a tidy stack of punched cards, and a pocket stopwatch."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/ericzakariasson/status/2102853511637774551",
+      "date_saved": "2026-12-30",
+      "summary": "Lower price-weighted token cost per completed task by trimming static prompts into plain definitions, offloading low-frequency tool schemas, and fixing cache prefix layout—never by telling the model to conserve tokens."
     },
     {
       "id": "production-evals-and-infra",
