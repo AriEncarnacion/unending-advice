@@ -4,6 +4,7 @@
     "design-systems": [
       "hewar-agent-design-process",
       "serval-design-system-foundations",
+      "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
       "systomic-design-system-lint-rules",
       "birep-llm-ui-smells",
@@ -15,6 +16,7 @@
       "thariq-taste-decisions-prompt",
       "theo-claude-codebase-prompts",
       "boris-cherny-how-i-use-claude-code",
+      "pitus-auto-propose-skills-from-repetition",
       "emil-kowalski-composable-ui-skills",
       "sanity-files-in-mcp",
       "claude-devs-unhobbling-agent-harnesses",
@@ -25,7 +27,11 @@
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "andreas-instant-subsequent-tooltips",
       "diegohaz-css-toolbar-separators",
+      "diegohaz-border-shape-checkbox-card",
       "aecyy-two-step-3d-glass-icon-prompts",
       "diegohaz-ui-background-patterns",
       "diegohaz-nav-link-gap-dead-zones",
@@ -33,6 +39,7 @@
     ],
     "agent-evals": [
       "fin-rewrite-test-suite",
+      "claude-devs-approvals-outcome-based-review",
       "poteto-determinism-over-software-factory",
       "production-evals-and-infra"
     ],
@@ -130,10 +137,12 @@
     "ci": [
       "theo-claude-codebase-prompts",
       "fin-rewrite-test-suite",
+      "claude-devs-approvals-outcome-based-review",
       "agent-native-ds-compliance-blueprint"
     ],
     "evals": [
       "theo-claude-codebase-prompts",
+      "claude-devs-approvals-outcome-based-review",
       "poteto-determinism-over-software-factory",
       "production-evals-and-infra",
       "production-agent-patterns"
@@ -145,7 +154,9 @@
       "diegohaz-pure-css-squircles",
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
+      "andreas-instant-subsequent-tooltips",
       "diegohaz-css-toolbar-separators",
+      "diegohaz-border-shape-checkbox-card",
       "diegohaz-ui-background-patterns",
       "diegohaz-nav-link-gap-dead-zones",
       "diegohaz-folder-tab-outward-curves"
@@ -174,13 +185,16 @@
       "production-agent-patterns"
     ],
     "code-review": [
-      "boris-cherny-how-i-use-claude-code"
+      "boris-cherny-how-i-use-claude-code",
+      "claude-devs-approvals-outcome-based-review"
     ],
     "design-principles": [
       "boris-cherny-how-i-use-claude-code"
     ],
     "design-systems": [
       "serval-design-system-foundations",
+      "pitus-auto-propose-skills-from-repetition",
+      "jaksen-icon-design-skill",
       "raksha-ai-ui-motion-prompts",
       "systomic-design-system-lint-rules",
       "birep-llm-ui-smells",
@@ -201,6 +215,7 @@
     "agents": [
       "serval-design-system-foundations",
       "fin-rewrite-test-suite",
+      "claude-devs-approvals-outcome-based-review",
       "emil-kowalski-composable-ui-skills",
       "sanity-files-in-mcp",
       "ibelick-extract-taste-skill",
@@ -210,6 +225,8 @@
     ],
     "skills": [
       "serval-design-system-foundations",
+      "pitus-auto-propose-skills-from-repetition",
+      "jaksen-icon-design-skill",
       "emil-kowalski-composable-ui-skills",
       "ibelick-extract-taste-skill"
     ],
@@ -249,13 +266,53 @@
       "diegohaz-pure-css-rolling-numbers"
     ],
     "animation": [
-      "diegohaz-pure-css-rolling-numbers"
+      "diegohaz-pure-css-rolling-numbers",
+      "njesenberger-two-shape-heart-animation"
     ],
     "accessibility": [
       "diegohaz-pure-css-rolling-numbers"
     ],
     "math": [
       "diegohaz-pure-css-rolling-numbers"
+    ],
+    "svg": [
+      "njesenberger-two-shape-heart-animation",
+      "jaksen-icon-design-skill"
+    ],
+    "micro-interactions": [
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "vector-geometry": [
+      "njesenberger-two-shape-heart-animation"
+    ],
+    "ui-craft": [
+      "njesenberger-two-shape-heart-animation",
+      "buninux-make-better-toasts",
+      "raksha-ai-ui-motion-prompts",
+      "diegohaz-ui-background-patterns",
+      "birep-llm-ui-smells"
+    ],
+    "toasts": [
+      "buninux-make-better-toasts"
+    ],
+    "hit-area": [
+      "buninux-make-better-toasts",
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "notifications": [
+      "buninux-make-better-toasts"
+    ],
+    "tooltips": [
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "ux": [
+      "andreas-instant-subsequent-tooltips",
+      "diegohaz-nav-link-gap-dead-zones"
+    ],
+    "toolbars": [
+      "andreas-instant-subsequent-tooltips"
     ],
     "flexbox": [
       "diegohaz-css-toolbar-separators"
@@ -272,6 +329,44 @@
     "wrap": [
       "diegohaz-css-toolbar-separators"
     ],
+    "approvals": [
+      "claude-devs-approvals-outcome-based-review"
+    ],
+    "governance": [
+      "claude-devs-approvals-outcome-based-review"
+    ],
+    "agent-ux": [
+      "pitus-auto-propose-skills-from-repetition"
+    ],
+    "workflow": [
+      "pitus-auto-propose-skills-from-repetition",
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "slash-commands": [
+      "pitus-auto-propose-skills-from-repetition"
+    ],
+    "icons": [
+      "jaksen-icon-design-skill",
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "optical-alignment": [
+      "jaksen-icon-design-skill"
+    ],
+    "border-shape": [
+      "diegohaz-border-shape-checkbox-card"
+    ],
+    "polygon": [
+      "diegohaz-border-shape-checkbox-card"
+    ],
+    "checkbox": [
+      "diegohaz-border-shape-checkbox-card"
+    ],
+    "cards": [
+      "diegohaz-border-shape-checkbox-card"
+    ],
+    "responsive": [
+      "diegohaz-border-shape-checkbox-card"
+    ],
     "image-generation": [
       "aecyy-two-step-3d-glass-icon-prompts"
     ],
@@ -281,13 +376,7 @@
       "claude-devs-unhobbling-agent-harnesses",
       "birep-llm-ui-smells"
     ],
-    "icons": [
-      "aecyy-two-step-3d-glass-icon-prompts"
-    ],
     "3d-glass": [
-      "aecyy-two-step-3d-glass-icon-prompts"
-    ],
-    "workflow": [
       "aecyy-two-step-3d-glass-icon-prompts"
     ],
     "ui": [
@@ -311,11 +400,6 @@
     ],
     "infrastructure": [
       "sanity-files-in-mcp"
-    ],
-    "ui-craft": [
-      "raksha-ai-ui-motion-prompts",
-      "diegohaz-ui-background-patterns",
-      "birep-llm-ui-smells"
     ],
     "motion": [
       "raksha-ai-ui-motion-prompts"
@@ -364,18 +448,12 @@
     "navigation": [
       "diegohaz-nav-link-gap-dead-zones"
     ],
-    "hit-area": [
-      "diegohaz-nav-link-gap-dead-zones"
-    ],
     "gap": [
       "diegohaz-nav-link-gap-dead-zones"
     ],
     "pseudo-elements": [
       "diegohaz-nav-link-gap-dead-zones",
       "diegohaz-folder-tab-outward-curves"
-    ],
-    "ux": [
-      "diegohaz-nav-link-gap-dead-zones"
     ],
     "oxlint": [
       "systomic-design-system-lint-rules"

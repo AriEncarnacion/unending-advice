@@ -18,6 +18,7 @@
       "diegohaz-oklch-tactile-buttons",
       "diegohaz-pure-css-rolling-numbers",
       "diegohaz-css-toolbar-separators",
+      "diegohaz-border-shape-checkbox-card",
       "diegohaz-ui-background-patterns",
       "diegohaz-nav-link-gap-dead-zones",
       "diegohaz-folder-tab-outward-curves"
@@ -31,6 +32,25 @@
     "brian_scanlan": [
       "fin-rewrite-test-suite"
     ],
+    "njesenberger": [
+      "njesenberger-two-shape-heart-animation"
+    ],
+    "buninux": [
+      "buninux-make-better-toasts"
+    ],
+    "andreaskruszaki": [
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "ClaudeDevs": [
+      "claude-devs-approvals-outcome-based-review",
+      "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "pitus_": [
+      "pitus-auto-propose-skills-from-repetition"
+    ],
+    "jaksen": [
+      "jaksen-icon-design-skill"
+    ],
     "aecyydesign": [
       "aecyy-two-step-3d-glass-icon-prompts"
     ],
@@ -42,9 +62,6 @@
     ],
     "rakshaa_t": [
       "raksha-ai-ui-motion-prompts"
-    ],
-    "ClaudeDevs": [
-      "claude-devs-unhobbling-agent-harnesses"
     ],
     "mhenrixon": [
       "mhenrixon-macos-spotlight-exclude-code"

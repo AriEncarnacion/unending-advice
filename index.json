@@ -1,7 +1,7 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 28,
+  "count": 35,
   "default_sort": "posted_at_desc",
   "entries": [
     {
@@ -557,6 +557,147 @@
       "summary": "Pure CSS rolling number counter using @property, CSS math (round/mod/clamp), forward carry rollovers, and accessible screen-reader fallback."
     },
     {
+      "id": "njesenberger-two-shape-heart-animation",
+      "concept_id": "ui-craft/njesenberger-two-shape-heart-animation",
+      "path": "collected/ui-craft/njesenberger-two-shape-heart-animation.md",
+      "type": "Collected Advice",
+      "title": "Nicolas Jesenberger: Build animated hearts from two overlapping wing halves instead of circles + triangle",
+      "description": "Constructing a heart icon from two symmetric overlapping half-heart curves rather than two circles plus a bottom triangle simplifies the vector geometry and yields a smoother, more organic micro-interaction bounce.",
+      "author": {
+        "display": "Nicolas Jesenberger (@njesenberger)",
+        "handle": "njesenberger",
+        "x_user_id": "999588510",
+        "actor": "human:njesenberger"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "svg",
+        "animation",
+        "micro-interactions",
+        "vector-geometry",
+        "ui-craft"
+      ],
+      "posted_at": "2026-12-11T16:05:40.000Z",
+      "latest_source_at": "2026-12-11T16:05:40.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Splitting an animated heart into two overlapping symmetric half-heart wing curves instead of two circles plus a triangle eliminates the rigid seam at the waist and lets both lobes pivot smoothly around the bottom point with cleaner, fewer primitives.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/njesenberger/status/2131420160125001857",
+        "https://x.com/njesenberger/status/2131123631514329265"
+      ],
+      "post_ids": [
+        "2131420160125001857",
+        "2131123631514329265"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/njesenberger-two-shape-heart-animation.png",
+        "alt": "Dithered blue ink drawing of two circles and a triangle on the left beside two pink-highlighted symmetric teardrop wing stencils overlapping at a central pivot pin on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/njesenberger/status/2131420160125001857",
+      "date_saved": "2026-12-30",
+      "summary": "Constructing a heart icon from two symmetric overlapping half-heart curves rather than two circles plus a bottom triangle simplifies the vector geometry and yields a smoother, more organic micro-interaction bounce."
+    },
+    {
+      "id": "buninux-make-better-toasts",
+      "concept_id": "ui-craft/buninux-make-better-toasts",
+      "path": "collected/ui-craft/buninux-make-better-toasts.md",
+      "type": "Collected Advice",
+      "title": "Dmitrii Bunin: Six concrete refinements that make UI toasts calmer and harder to misclick",
+      "description": "Improve toast ergonomics by moving the close button outside the top-right corner with a radial countdown timer, expanding the primary Undo action into a full-height hit zone, dropping harsh borders for subtle shadow/glow, and stacking multiple toasts cleanly.",
+      "author": {
+        "display": "Dmitrii Bunin (@buninux)",
+        "handle": "buninux",
+        "x_user_id": "3355059467",
+        "actor": "human:buninux"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "ui-craft",
+        "toasts",
+        "hit-area",
+        "micro-interactions",
+        "notifications"
+      ],
+      "posted_at": "2026-12-11T12:25:11.000Z",
+      "latest_source_at": "2026-12-11T12:25:11.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Placing a tiny Undo pill right beside an inline close X causes accidental dismissals; detaching the close button outside the top-right corner with a visible auto-dismiss timer ring frees the entire right end of the toast for a generous, impossible-to-miss primary action target.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/buninux/status/2131364671446024498"
+      ],
+      "post_ids": [
+        "2131364671446024498"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/buninux-make-better-toasts.png",
+        "alt": "Dithered blue ink drawing of two stacked rounded index trays with a wide brass push-plate on the right end and a pink-highlighted detached circular pocket timer pinned outside the top-right corner."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/buninux/status/2131364671446024498",
+      "date_saved": "2026-12-30",
+      "summary": "Improve toast ergonomics by moving the close button outside the top-right corner with a radial countdown timer, expanding the primary Undo action into a full-height hit zone, dropping harsh borders for subtle shadow/glow, and stacking multiple toasts cleanly."
+    },
+    {
+      "id": "andreas-instant-subsequent-tooltips",
+      "concept_id": "ui-craft/andreas-instant-subsequent-tooltips",
+      "path": "collected/ui-craft/andreas-instant-subsequent-tooltips.md",
+      "type": "Collected Advice",
+      "title": "Andreas: Wait on the first tooltip, then show subsequent tooltips at 0ms",
+      "description": "Delay the initial tooltip (~500ms) so accidental cursor passes don't flash noise, then apply transition-duration 0ms via [data-instant] while a tooltip group is active so tooltips keep up instantaneously as the pointer scans a toolbar.",
+      "author": {
+        "display": "Andreas (@andreaskruszaki)",
+        "handle": "andreaskruszaki",
+        "x_user_id": "1188153437562855426",
+        "actor": "human:andreaskruszaki"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "tooltips",
+        "micro-interactions",
+        "ux",
+        "toolbars"
+      ],
+      "posted_at": "2026-12-11T10:49:00.000Z",
+      "latest_source_at": "2026-12-11T10:49:00.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "A fixed 500ms delay on every tooltip makes scanning a toolbar feel sluggish, while 0ms on the first tooltip causes distracting flicker on accidental passes; waiting once and switching to 0ms for subsequent hovers matches the user's intent to explore the toolbar.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/andreaskruszaki/status/2131340466368983234"
+      ],
+      "post_ids": [
+        "2131340466368983234"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/andreas-instant-subsequent-tooltips.png",
+        "alt": "Dithered blue ink drawing of five typewriter keys with a brass hourglass over the first key and four pink-highlighted popped-up paper flags aligned instantaneously above the remaining keys."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/andreaskruszaki/status/2131340466368983234",
+      "date_saved": "2026-12-30",
+      "summary": "Delay the initial tooltip (~500ms) so accidental cursor passes don't flash noise, then apply transition-duration 0ms via [data-instant] while a tooltip group is active so tooltips keep up instantaneously as the pointer scans a toolbar."
+    },
+    {
       "id": "diegohaz-css-toolbar-separators",
       "concept_id": "ui-craft/diegohaz-css-toolbar-separators",
       "path": "collected/ui-craft/diegohaz-css-toolbar-separators.md",
@@ -602,6 +743,199 @@
       "source_url": "https://x.com/diegohaz/status/2131118228088975810",
       "date_saved": "2026-12-25",
       "summary": "Pure CSS flexbox toolbar dividers using column-rule, row-rule, and flex-wrap: balance with zero trailing separators on wrap."
+    },
+    {
+      "id": "claude-devs-approvals-outcome-based-review",
+      "concept_id": "agent-evals/claude-devs-approvals-outcome-based-review",
+      "path": "collected/agent-evals/claude-devs-approvals-outcome-based-review.md",
+      "type": "Collected Advice",
+      "title": "ClaudeDevs: Claude Approvals and building code-review evals from real incidents",
+      "description": "When PR volume doubles every 45 days, AI review comments alone don't unblock shipping if humans still approve every PR; pair deterministic policy files, observe mode, and risk classifiers with evals built from real user-impact outcomes (incidents, reverts, fix-forwards) rather than subjective review comments.",
+      "author": {
+        "display": "ClaudeDevs (@ClaudeDevs)",
+        "handle": "ClaudeDevs",
+        "x_user_id": "2024518793679294464",
+        "actor": "human:ClaudeDevs"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "code-review",
+        "approvals",
+        "evals",
+        "ci",
+        "agents",
+        "governance"
+      ],
+      "posted_at": "2026-12-10T19:51:12.000Z",
+      "latest_source_at": "2026-12-10T19:51:14.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Adding an AI code reviewer alone still leaves humans as the merge bottleneck (and pushes teams into rubber-stamping); deterministic approval policies with risk classifiers, observe-mode rollout, and evals grounded in real user-impact incidents cut Anthropic's revert rate by ~2/3 while landing 7x more changes.",
+      "apply_to": [
+        "plan-files",
+        "hooks",
+        "code"
+      ],
+      "source_urls": [
+        "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+        "https://x.com/ClaudeDevs/status/2131114528100237504",
+        "https://code.claude.com/docs/en/approvals-setup"
+      ],
+      "post_ids": [
+        "2131114528100237504"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/claude-devs-approvals-outcome-based-review.png",
+        "alt": "Dithered blue ink drawing of a pink-highlighted brass railroad switch lever sorting blueprints onto an open express track and a twin-padlock vault gate beside a tally counter."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "date_saved": "2026-12-30",
+      "summary": "When PR volume doubles every 45 days, AI review comments alone don't unblock shipping if humans still approve every PR; pair deterministic policy files, observe mode, and risk classifiers with evals built from real user-impact outcomes (incidents, reverts, fix-forwards) rather than subjective review comments."
+    },
+    {
+      "id": "pitus-auto-propose-skills-from-repetition",
+      "concept_id": "hooks-and-skills/pitus-auto-propose-skills-from-repetition",
+      "path": "collected/hooks-and-skills/pitus-auto-propose-skills-from-repetition.md",
+      "type": "Collected Advice",
+      "title": "Phil Pitus: Surface an inline 'Turn this into a skill?' card when users repeat tasks",
+      "description": "Instead of making users remember to author skills manually, detect frequently repeated prompts and show a non-blocking inline card above the composer that saves the workflow as a /slash skill in one click.",
+      "author": {
+        "display": "Phil Pitus (@pitus_)",
+        "handle": "pitus_",
+        "x_user_id": "1522902201852743680",
+        "actor": "human:pitus_"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "agent-ux",
+        "skills",
+        "workflow",
+        "slash-commands",
+        "design-systems"
+      ],
+      "posted_at": "2026-12-10T14:51:31.000Z",
+      "latest_source_at": "2026-12-10T14:51:31.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Users rarely pause mid-task to write reusable skills even when they repeat the same prompt every week; proposing a skill inline right when repetition is detected turns passive usage into a one-click /slash command without interrupting the active run.",
+      "apply_to": [
+        "plan-files",
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/pitus_/status/2131039108982038843"
+      ],
+      "post_ids": [
+        "2131039108982038843"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/pitus-auto-propose-skills-from-repetition.png",
+        "alt": "Dithered blue ink drawing of five identical stamped paper tickets leading to a pink-highlighted brass master key and a compact mechanical stamp press."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/pitus_/status/2131039108982038843",
+      "date_saved": "2026-12-30",
+      "summary": "Instead of making users remember to author skills manually, detect frequently repeated prompts and show a non-blocking inline card above the composer that saves the workflow as a /slash skill in one click."
+    },
+    {
+      "id": "jaksen-icon-design-skill",
+      "concept_id": "design-systems/jaksen-icon-design-skill",
+      "path": "collected/design-systems/jaksen-icon-design-skill.md",
+      "type": "Collected Advice",
+      "title": "Jaksen: Open-source icon-design skill with host-system matching and optical review",
+      "description": "A cross-agent icon-design skill (Claude Code, Codex, Cursor) that reuses the host icon set first, draws gap icons matching host geometry and stroke weight across styles (Lucide, Phosphor, Tabler, Pixelarticons, Duotone), and verifies them optically beside UI text.",
+      "author": {
+        "display": "Jaksen (@jaksen)",
+        "handle": "jaksen",
+        "x_user_id": "1771555269341761536",
+        "actor": "human:jaksen"
+      },
+      "category": "design-systems",
+      "tags": [
+        "icons",
+        "svg",
+        "design-systems",
+        "skills",
+        "optical-alignment"
+      ],
+      "posted_at": "2026-12-10T02:49:51.000Z",
+      "latest_source_at": "2026-12-12T01:29:01.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 2,
+      "why": "Agents routinely invent mismatched SVGs instead of reusing the app's icon library or checking optical weight at UI sizes; enforcing a strict reuse-first hierarchy, on-demand single-reference loading, and 16px/24px light+dark optical checks lets one skill adapt cleanly across stroke, pixel, and duotone icon families.",
+      "apply_to": [
+        "skills",
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/jaksen/status/2130857498949169598",
+        "https://github.com/Jaksenc/icon-design",
+        "https://x.com/jaksen/status/2131561931005739038"
+      ],
+      "post_ids": [
+        "2130857498949169598",
+        "2131561931005739038"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/jaksen-icon-design-skill.png",
+        "alt": "Dithered blue ink drawing of a wooden letterpress tray holding uniform metal icon stamps on the left and a pink-highlighted freshly carved custom brass stamp and engraving burin on the right."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://github.com/Jaksenc/icon-design",
+      "date_saved": "2026-12-30",
+      "summary": "A cross-agent icon-design skill (Claude Code, Codex, Cursor) that reuses the host icon set first, draws gap icons matching host geometry and stroke weight across styles (Lucide, Phosphor, Tabler, Pixelarticons, Duotone), and verifies them optically beside UI text."
+    },
+    {
+      "id": "diegohaz-border-shape-checkbox-card",
+      "concept_id": "ui-craft/diegohaz-border-shape-checkbox-card",
+      "path": "collected/ui-craft/diegohaz-border-shape-checkbox-card.md",
+      "type": "Collected Advice",
+      "title": "Diego Haz: Checkbox card corner cutout with CSS border-shape and polygon(round)",
+      "description": "Cut a card's corner cleanly around a circular checkbox using CSS border-shape and polygon(round), deriving every coordinate from --check and --gap in em units so the cutout scales automatically with text size.",
+      "author": {
+        "display": "Diego Haz (@diegohaz)",
+        "handle": "diegohaz",
+        "x_user_id": "56391956",
+        "actor": "human:diegohaz"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "css",
+        "border-shape",
+        "polygon",
+        "checkbox",
+        "cards",
+        "responsive"
+      ],
+      "posted_at": "2026-12-10T00:24:36.000Z",
+      "latest_source_at": "2026-12-10T00:24:36.000Z",
+      "saved_at": "2026-12-30",
+      "status": "stable",
+      "version": 1,
+      "why": "Deriving the polygon(round) cutout purely from --check and --gap in em units eliminates hardcoded SVG masks or pixel offsets so the card border follows the checkbox cleanly at any font size, while border-shape renders a continuous stroked outline around the notch.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/diegohaz/status/2130820943236730979"
+      ],
+      "post_ids": [
+        "2130820943236730979"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/diegohaz-border-shape-checkbox-card.png",
+        "alt": "Dithered blue ink drawing of a thick cardstock tile with a pink-highlighted circular notch cut out of its top-left corner holding a round brass seal, beside a drafting compass and corner punch."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/diegohaz/status/2130820943236730979",
+      "date_saved": "2026-12-30",
+      "summary": "Cut a card's corner cleanly around a circular checkbox using CSS border-shape and polygon(round), deriving every coordinate from --check and --gap in em units so the cutout scales automatically with text size."
     },
     {
       "id": "aecyy-two-step-3d-glass-icon-prompts",
