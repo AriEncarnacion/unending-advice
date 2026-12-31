@@ -1005,12 +1005,12 @@
       "batch": 3
     },
     "2132607485080903734": {
-      "status": "needs_check",
-      "reason": "article body not readable via API",
+      "status": "added",
+      "entry": "barsky-agent-spacing-decision-order",
       "author": "barskysworld",
       "posted_at": "2026-12-14T22:43:41.000Z",
       "processed_at": "2026-12-30",
-      "batch": 3
+      "batch": 6
     },
     "2132626704933781604": {
       "status": "skipped",
@@ -2069,12 +2069,12 @@
       "batch": 5
     },
     "2136723307953262903": {
-      "status": "needs_check",
-      "reason": "article body not readable via API",
+      "status": "added",
+      "entry": "addyosmani-delegate-bigger-work-to-claude-code",
       "author": "@addyosmani",
       "posted_at": "2026-12-26T07:18:29.000Z",
-      "checked_at": "2026-12-30T21:30:00-08:00",
-      "batch": 5
+      "checked_at": "2026-12-30T21:35:00-08:00",
+      "batch": 6
     },
     "2136799616368595199": {
       "status": "skipped",
@@ -2189,12 +2189,12 @@
       "batch": 5
     },
     "2137184084099015090": {
-      "status": "needs_check",
-      "reason": "article body not readable via API",
+      "status": "skipped",
+      "reason": "Forward-looking vision essay on distributing apps as source code; no concrete reusable technique",
       "author": "@RhysSullivan",
       "posted_at": "2026-12-27T13:49:27.000Z",
-      "checked_at": "2026-12-30T21:30:00-08:00",
-      "batch": 5
+      "checked_at": "2026-12-30T21:35:00-08:00",
+      "batch": 6
     },
     "2137236204248764563": {
       "status": "skipped",
@@ -2293,5 +2293,5 @@
       "batch": 5
     }
   },
-  "updated_at": "2026-12-30T21:30:00-08:00"
+  "updated_at": "2026-12-30T21:35:00-08:00"
 }
