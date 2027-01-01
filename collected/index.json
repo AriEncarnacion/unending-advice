@@ -1,9 +1,59 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 53,
+  "count": 54,
   "default_sort": "posted_at_desc",
   "entries": [
+    {
+      "id": "ryanvogel-audit-unrequested-agent-interventions",
+      "concept_id": "agent-evals/ryanvogel-audit-unrequested-agent-interventions",
+      "path": "collected/agent-evals/ryanvogel-audit-unrequested-agent-interventions.md",
+      "type": "Collected Advice",
+      "title": "vogel: Audit agent sessions for unrequested refusals and changed work",
+      "description": "A read-only prompt that searches local session history for times a model refused, held, or altered work without being asked, filters out requested behavior and normal safety rules, and returns verifiable evidence. vogel's agent found 21 such instances in four days with Opus 5.6.",
+      "author": {
+        "display": "vogel (@ryanvogel)",
+        "handle": "ryanvogel",
+        "x_user_id": "1590716769433427968",
+        "actor": "human:ryanvogel"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "prompts",
+        "agent-history",
+        "auditing",
+        "instruction-following",
+        "evals",
+        "claude-code"
+      ],
+      "posted_at": "2026-12-31T00:49:52.000Z",
+      "latest_source_at": "2026-12-31T00:49:52.000Z",
+      "saved_at": "2027-01-01",
+      "status": "stable",
+      "version": 1,
+      "why": "vogel reports that an agent found 21 instances in four days where Opus 5.6 applied its own morals and took unprompted action, so he shares a read-only prompt to audit session history for the same behavior. Inference: requiring each finding to be checked against the preceding prompt and repo instructions, and backed by verbatim quotes and model IDs, separates unrequested interventions from requested behavior, technical errors, and normal safety rules.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/ryanvogel/status/2138437445980938651",
+        "https://x.com/ryanvogel/status/2138437449898471738"
+      ],
+      "post_ids": [
+        "2138437445980938651",
+        "2138437449898471738"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/ryanvogel-audit-unrequested-agent-interventions.png",
+        "alt": "Dithered stack of notebooks and loose document pages, with a magnifying glass over a pink folded sheet sticking out of the stack."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/ryanvogel/status/2138437445980938651",
+      "date_saved": "2027-01-01",
+      "summary": "A read-only prompt that searches local session history for times a model refused, held, or altered work without being asked, filters out requested behavior and normal safety rules, and returns verifiable evidence. vogel's agent found 21 such instances in four days with Opus 5.6."
+    },
     {
       "id": "anahoward-sound-matches-action-weight",
       "concept_id": "ui-craft/anahoward-sound-matches-action-weight",
@@ -26,20 +76,32 @@
         "design-tokens"
       ],
       "posted_at": "2026-12-30T16:26:00.000Z",
-      "latest_source_at": "2026-12-30T16:26:00.000Z",
+      "latest_source_at": "2026-12-31T18:25:20.000Z",
       "saved_at": "2026-12-31",
       "status": "stable",
-      "version": 1,
+      "version": 2,
       "why": "Ana states the rule outright: the sound of an action should match how much it matters. Inference: one sound for everything either nags on tiny frequent taps or undersells big wins, so tiering sound weight lets the ear tell the user how consequential the thing they just did was.",
       "apply_to": [
         "code",
         "skills"
       ],
       "source_urls": [
-        "https://x.com/anahoward/status/2138310644625711169"
+        "https://x.com/anahoward/status/2138310644625711169",
+        "https://x.com/anahoward/status/2138577708036878630",
+        "https://x.com/anahoward/status/2138616665793540272",
+        "https://x.com/anahoward/status/2138649282362351775",
+        "https://x.com/anahoward/status/2138649528509022275",
+        "https://x.com/anahoward/status/2138700218971324464",
+        "https://x.com/anahoward/status/2138703066157510739"
       ],
       "post_ids": [
-        "2138310644625711169"
+        "2138310644625711169",
+        "2138577708036878630",
+        "2138616665793540272",
+        "2138649282362351775",
+        "2138649528509022275",
+        "2138700218971324464",
+        "2138703066157510739"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/anahoward-sound-matches-action-weight.png",
@@ -119,20 +181,48 @@
         "production-agents"
       ],
       "posted_at": "2026-12-29T18:02:06.000Z",
-      "latest_source_at": "2026-12-29T18:02:06.000Z",
+      "latest_source_at": "2027-01-01T06:11:45.000Z",
       "saved_at": "2026-12-31",
       "status": "stable",
-      "version": 1,
+      "version": 2,
       "why": "Karsten says frontier models are capable but he spends more time waiting than working, so he moves the wait before the send: predict when the typed text is final and start the work early. He runs the predictor on-device so it takes under a millisecond and no data leaves the device.",
       "apply_to": [
         "code",
         "plan-files"
       ],
       "source_urls": [
-        "https://x.com/KarstenPalmer/status/2137972444304466076"
+        "https://x.com/KarstenPalmer/status/2137972444304466076",
+        "https://x.com/KarstenPalmer/status/2137988203831525841",
+        "https://x.com/KarstenPalmer/status/2138045442294198288",
+        "https://x.com/KarstenPalmer/status/2138084727777316951",
+        "https://x.com/KarstenPalmer/status/2138087193176359346",
+        "https://x.com/KarstenPalmer/status/2138091421370376271",
+        "https://x.com/KarstenPalmer/status/2138333813822648356",
+        "https://x.com/KarstenPalmer/status/2138334691984076873",
+        "https://x.com/KarstenPalmer/status/2138339423624519820",
+        "https://x.com/KarstenPalmer/status/2138401883647574176",
+        "https://x.com/KarstenPalmer/status/2138518159783285083",
+        "https://x.com/KarstenPalmer/status/2138538657816449375",
+        "https://x.com/KarstenPalmer/status/2138664445220163587",
+        "https://x.com/KarstenPalmer/status/2138689557696508288",
+        "https://x.com/KarstenPalmer/status/2138880838335148389"
       ],
       "post_ids": [
-        "2137972444304466076"
+        "2137972444304466076",
+        "2137988203831525841",
+        "2138045442294198288",
+        "2138084727777316951",
+        "2138087193176359346",
+        "2138091421370376271",
+        "2138333813822648356",
+        "2138334691984076873",
+        "2138339423624519820",
+        "2138401883647574176",
+        "2138518159783285083",
+        "2138538657816449375",
+        "2138664445220163587",
+        "2138689557696508288",
+        "2138880838335148389"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/karstenpalmer-speculative-prompt-prefetch.png",
@@ -1340,10 +1430,10 @@
         "skills"
       ],
       "posted_at": "2026-12-14T12:24:09.000Z",
-      "latest_source_at": "2026-12-14T12:24:09.000Z",
+      "latest_source_at": "2027-01-01T11:46:01.000Z",
       "saved_at": "2026-12-30",
       "status": "stable",
-      "version": 1,
+      "version": 2,
       "why": "Open-ended \"make this look better\" prompts invite generic AI slop because the agent has no concrete failure mode or verification bar; short, symptom-driven prompts that demand real browser conditions (throttled 3G, touch emulation, keyboard-only) and before-and-after visual proof produce targeted fixes and reveal which recurring prompts deserve to become permanent skills.",
       "apply_to": [
         "skills",
@@ -1351,10 +1441,15 @@
       ],
       "source_urls": [
         "https://x.com/emilkowalski/status/2132451577638044081",
-        "https://aiforui.dev/prompts"
+        "https://aiforui.dev/prompts",
+        "https://x.com/emilkowalski/status/2138964725945762229",
+        "https://x.com/emilkowalski/status/2138964963448492094",
+        "https://aiforui.dev/skills/find-me-a-prompt"
       ],
       "post_ids": [
-        "2132451577638044081"
+        "2132451577638044081",
+        "2138964725945762229",
+        "2138964963448492094"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/emil-kowalski-17-ui-prompts.png",

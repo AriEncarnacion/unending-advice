@@ -32,6 +32,7 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-11T16:05:40.000Z — [Nicolas Jesenberger: Build animated hearts from two overlapping wing halves instead of circles + triangle](ui-craft/njesenberger-two-shape-heart-animation.md) — Nicolas Jesenberger (@njesenberger)
 * 2026-12-13T00:20:38.000Z — [Pure CSS rolling number counter](ui-craft/diegohaz-pure-css-rolling-numbers.md) — @diegohaz
 * 2026-12-14T12:24:09.000Z — [Emil Kowalski: 18 targeted UI prompts across five build-and-review phases](hooks-and-skills/emil-kowalski-17-ui-prompts.md) — Emil Kowalski (@emilkowalski)
+  * 2027-01-01T11:45:05.000Z — update v2: Added Emil's /find-me-a-prompt skill, which selects evidence-backed prompts from this collection for the current project.
 * 2026-12-14T16:20:11.000Z — [Emil Kowalski: Use mix-blend-mode: plus-lighter for text over colorful backgrounds](ui-craft/emil-kowalski-plus-lighter-text.md) — Emil Kowalski (@emilkowalski)
 * 2026-12-14T22:34:49.000Z — [Eric Zakariasson: Reinventing a repo's SDLC with the Inverted Pyramid of Constraints](hooks-and-skills/eric-zakariasson-agent-sdlc-prompt.md) — Eric Zakariasson (@ericzakariasson)
 * 2026-12-14T22:43:41.000Z — [Michael Barsky: Give agents six ordered questions to choose spacing](design-systems/barsky-agent-spacing-decision-order.md) — Michael Barsky (@barskysworld)
@@ -60,6 +61,9 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-28T00:21:52.000Z — [Gregg Berry: Treat your MCP as your company's website for agents](hooks-and-skills/greggberry-mcp-is-your-website.md) — Gregg Berry (@greggberry_)
 * 2026-12-28T17:11:32.000Z — [Hewar: A 13-step agent design process that replaces Figma handoffs](design-systems/hewar-agent-design-process.md) — Hewar (@hewarsaber)
 * 2026-12-29T18:02:06.000Z — [Karsten Palmer: Predict the final prompt while the user types, and pre-run the model](agent-evals/karstenpalmer-speculative-prompt-prefetch.md) — Karsten Palmer (@KarstenPalmer)
+  * 2026-12-30T01:54:53.000Z — update v2: Added Karsten's follow-up replies on cancelling speculative work, side effects, prediction signals, model size, languages, and cost.
 * 2026-12-29T19:10:56.000Z — [Chris Tate: Behaviors as the shared interaction layer, from UI to terminal](design-systems/ctatedev-tui-shared-behaviors.md) — Chris Tate (@ctatedev)
 * 2026-12-30T16:26:00.000Z — [Ana: Scale a UI sound to how much the action matters](ui-craft/anahoward-sound-matches-action-weight.md) — Ana (@anahoward)
+  * 2026-12-31T12:42:01.000Z — update v2: Added ruido's separate press and release sounds and Ana's explanation for using more web audio.
+* 2026-12-31T00:49:52.000Z — [vogel: Audit agent sessions for unrequested refusals and changed work](agent-evals/ryanvogel-audit-unrequested-agent-interventions.md) — vogel (@ryanvogel)
 

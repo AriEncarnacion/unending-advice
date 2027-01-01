@@ -1,6 +1,15 @@
 {
   "generated_from": "collected entries",
   "categories": {
+    "agent-evals": [
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "karstenpalmer-speculative-prompt-prefetch",
+      "fin-rewrite-test-suite",
+      "claude-devs-eval-design-hillclimbing",
+      "claude-devs-approvals-outcome-based-review",
+      "poteto-determinism-over-software-factory",
+      "production-evals-and-infra"
+    ],
     "ui-craft": [
       "anahoward-sound-matches-action-weight",
       "eduard-bodak-clip-path-and-history-lag-slider",
@@ -35,14 +44,6 @@
       "ibelick-extract-taste-skill",
       "agent-native-ds-compliance-blueprint"
     ],
-    "agent-evals": [
-      "karstenpalmer-speculative-prompt-prefetch",
-      "fin-rewrite-test-suite",
-      "claude-devs-eval-design-hillclimbing",
-      "claude-devs-approvals-outcome-based-review",
-      "poteto-determinism-over-software-factory",
-      "production-evals-and-infra"
-    ],
     "hooks-and-skills": [
       "greggberry-mcp-is-your-website",
       "kostyniuk-derive-types-prompt",
@@ -66,6 +67,46 @@
     ]
   },
   "tags": {
+    "prompts": [
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "kostyniuk-derive-types-prompt",
+      "thariq-taste-decisions-prompt",
+      "theo-claude-codebase-prompts",
+      "claude-devs-eval-design-hillclimbing",
+      "eric-zakariasson-agent-sdlc-prompt",
+      "emil-kowalski-17-ui-prompts",
+      "emil-kowalski-composable-ui-skills"
+    ],
+    "agent-history": [
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "theo-claude-codebase-prompts"
+    ],
+    "auditing": [
+      "ryanvogel-audit-unrequested-agent-interventions"
+    ],
+    "instruction-following": [
+      "ryanvogel-audit-unrequested-agent-interventions"
+    ],
+    "evals": [
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "theo-claude-codebase-prompts",
+      "claude-devs-eval-design-hillclimbing",
+      "claude-devs-approvals-outcome-based-review",
+      "poteto-determinism-over-software-factory",
+      "production-evals-and-infra",
+      "production-agent-patterns"
+    ],
+    "claude-code": [
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "theo-claude-codebase-prompts",
+      "boris-cherny-how-i-use-claude-code",
+      "fin-rewrite-test-suite",
+      "claude-devs-rethinking-long-session-best-practices",
+      "raksha-ai-ui-motion-prompts",
+      "claude-devs-unhobbling-agent-harnesses",
+      "mhenrixon-macos-spotlight-exclude-code"
+    ],
     "sound-design": [
       "anahoward-sound-matches-action-weight"
     ],
@@ -173,15 +214,6 @@
     "agent-native": [
       "greggberry-mcp-is-your-website"
     ],
-    "prompts": [
-      "kostyniuk-derive-types-prompt",
-      "thariq-taste-decisions-prompt",
-      "theo-claude-codebase-prompts",
-      "claude-devs-eval-design-hillclimbing",
-      "eric-zakariasson-agent-sdlc-prompt",
-      "emil-kowalski-17-ui-prompts",
-      "emil-kowalski-composable-ui-skills"
-    ],
     "typescript": [
       "kostyniuk-derive-types-prompt"
     ],
@@ -207,16 +239,6 @@
     ],
     "prompt-hygiene": [
       "thariq-taste-decisions-prompt"
-    ],
-    "claude-code": [
-      "addyosmani-delegate-bigger-work-to-claude-code",
-      "theo-claude-codebase-prompts",
-      "boris-cherny-how-i-use-claude-code",
-      "fin-rewrite-test-suite",
-      "claude-devs-rethinking-long-session-best-practices",
-      "raksha-ai-ui-motion-prompts",
-      "claude-devs-unhobbling-agent-harnesses",
-      "mhenrixon-macos-spotlight-exclude-code"
     ],
     "verification": [
       "addyosmani-delegate-bigger-work-to-claude-code",
@@ -313,17 +335,6 @@
       "claude-devs-rethinking-long-session-best-practices",
       "claude-devs-approvals-outcome-based-review",
       "agent-native-ds-compliance-blueprint"
-    ],
-    "evals": [
-      "theo-claude-codebase-prompts",
-      "claude-devs-eval-design-hillclimbing",
-      "claude-devs-approvals-outcome-based-review",
-      "poteto-determinism-over-software-factory",
-      "production-evals-and-infra",
-      "production-agent-patterns"
-    ],
-    "agent-history": [
-      "theo-claude-codebase-prompts"
     ],
     "squircles": [
       "diegohaz-pure-css-squircles"
