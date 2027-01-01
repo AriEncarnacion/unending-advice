@@ -1,6 +1,9 @@
 {
   "generated_from": "collected entries",
   "authors": {
+    "ryanvogel": [
+      "ryanvogel-audit-unrequested-agent-interventions"
+    ],
     "anahoward": [
       "anahoward-sound-matches-action-weight"
     ],

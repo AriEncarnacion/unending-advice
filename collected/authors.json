@@ -1,11 +1,11 @@
 {
   "generated_by": "Knowledge base daily sync",
   "note": "Cursors for the daily sync. last_seen_post_id is the newest post seen from that author, including replies and reposts. authors.json did not exist before Dec 28, 2026; watched authors were derived from collected entry frontmatter.",
-  "last_run": "2026-12-31",
+  "last_run": "2027-01-01",
   "authors": [
     {
       "handle": "diegohaz",
-      "last_seen_post_id": "2138436020341215669",
+      "last_seen_post_id": "2138995510791090410",
       "entries": [
         "diegohaz-pure-css-rolling-numbers",
         "diegohaz-pure-css-squircles",
@@ -24,7 +24,7 @@
     {
       "handle": "bcherny",
       "name": "Boris Cherny",
-      "last_seen_post_id": "2137291554884870175",
+      "last_seen_post_id": "2138724650305925587",
       "entries": [
         "boris-cherny-how-i-use-claude-code"
       ]
@@ -32,7 +32,7 @@
     {
       "handle": "emilkowalski",
       "name": "Emil Kowalski",
-      "last_seen_post_id": "2133911970093154467",
+      "last_seen_post_id": "2138971860847276368",
       "entries": [
         "emil-kowalski-composable-ui-skills"
       ]
@@ -48,7 +48,7 @@
     {
       "handle": "theo",
       "name": "Theo",
-      "last_seen_post_id": "2138570400355549351",
+      "last_seen_post_id": "2138935199866261871",
       "entries": [
         "theo-claude-codebase-prompts"
       ]
@@ -72,7 +72,7 @@
     {
       "handle": "hewarsaber",
       "name": "Hewar",
-      "last_seen_post_id": "2138617661202616683",
+      "last_seen_post_id": "2138776962101346496",
       "entries": [
         "hewar-agent-design-process"
       ]
@@ -80,7 +80,7 @@
     {
       "handle": "anahoward",
       "name": "Ana",
-      "last_seen_post_id": "2138310644625711169",
+      "last_seen_post_id": "2138998491112161708",
       "entries": [
         "anahoward-sound-matches-action-weight"
       ]
@@ -88,7 +88,7 @@
     {
       "handle": "KarstenPalmer",
       "name": "Karsten Palmer",
-      "last_seen_post_id": "2137972444304466076",
+      "last_seen_post_id": "2138887037491318985",
       "entries": [
         "karstenpalmer-speculative-prompt-prefetch"
       ]
@@ -96,9 +96,17 @@
     {
       "handle": "ctatedev",
       "name": "Chris Tate",
-      "last_seen_post_id": "2137989763873263957",
+      "last_seen_post_id": "2139003697023627591",
       "entries": [
         "ctatedev-tui-shared-behaviors"
+      ]
+    },
+    {
+      "handle": "ryanvogel",
+      "name": "vogel",
+      "last_seen_post_id": "2138437449898471738",
+      "entries": [
+        "ryanvogel-audit-unrequested-agent-interventions"
       ]
     }
   ],
@@ -120,12 +128,13 @@
       "last_checked_merged_at": "2026-12-12T20:51:51Z",
       "last_seen_version": "0.1.0",
       "version_source": "package.json (no GitHub Releases or tags)",
-      "last_checked_version_at": "2026-12-31"
+      "last_checked_version_at": "2027-01-01"
     }
   ],
   "bookmarks": {
-    "newest_cataloged_bookmark_post_id": "2138321325336780953",
+    "newest_cataloged_bookmark_post_id": "2138437449898471738",
     "processed_bookmark_post_ids": [
+      "2138437449898471738",
       "2138321325336780953",
       "2137343237778018380",
       "2137732748949516356",
