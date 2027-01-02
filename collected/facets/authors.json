@@ -1,6 +1,26 @@
 {
   "generated_from": "collected entries",
   "authors": {
+    "andreaskruszaki": [
+      "andreaskruszaki-name-buttons-by-action",
+      "andreas-user-invalid-form-validation",
+      "andreas-instant-subsequent-tooltips"
+    ],
+    "stoicdesignn": [
+      "stoicdesignn-icon-cutout-piece"
+    ],
+    "Mariko9902": [
+      "mariko-clean-agent-prs-hide-bugs"
+    ],
+    "colinhacks": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "mattpocockuk": [
+      "mattpocock-decision-reviews-and-agent-board"
+    ],
+    "ozzyxs1a": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
     "ryanvogel": [
       "ryanvogel-audit-unrequested-agent-interventions"
     ],
@@ -55,10 +75,6 @@
     ],
     "brian_scanlan": [
       "fin-rewrite-test-suite"
-    ],
-    "andreaskruszaki": [
-      "andreas-user-invalid-form-validation",
-      "andreas-instant-subsequent-tooltips"
     ],
     "jh3yy": [
       "jh3yy-webgl-funnel-mesh-deformation"

@@ -2680,7 +2680,270 @@
       "posted_at": "2026-12-31T00:49:52.000Z",
       "processed_at": "2027-01-01",
       "batch": "daily-2027-01-01"
+    },
+    "2138921198729719829": {
+      "outcome": "added",
+      "entry_id": "mattpocock-decision-reviews-and-agent-board",
+      "resource": "https://x.com/mattpocockuk/status/2138921198729719829",
+      "author": "@mattpocockuk",
+      "posted_at": "2027-01-01T08:52:07.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139000642647806191": {
+      "outcome": "added",
+      "entry_id": "mariko-clean-agent-prs-hide-bugs",
+      "resource": "https://x.com/Mariko9902/status/2139000642647806191",
+      "author": "@Mariko9902",
+      "posted_at": "2027-01-01T14:07:48.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139247666387378419": {
+      "outcome": "added",
+      "entry_id": "mariko-clean-agent-prs-hide-bugs",
+      "resource": "https://x.com/Mariko9902/status/2139247666387378419",
+      "author": "@Mariko9902",
+      "posted_at": "2027-01-02T06:29:23.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139242498178634211": {
+      "outcome": "added",
+      "entry_id": "mariko-clean-agent-prs-hide-bugs",
+      "resource": "https://x.com/Mariko9902/status/2139242498178634211",
+      "author": "@Mariko9902",
+      "posted_at": "2027-01-02T06:08:51.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139243842213929383": {
+      "outcome": "added",
+      "entry_id": "mariko-clean-agent-prs-hide-bugs",
+      "resource": "https://x.com/Mariko9902/status/2139243842213929383",
+      "author": "@Mariko9902",
+      "posted_at": "2027-01-02T06:14:11.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139308220279861295": {
+      "outcome": "added",
+      "entry_id": "andreaskruszaki-name-buttons-by-action",
+      "resource": "https://x.com/andreaskruszaki/status/2139308220279861295",
+      "author": "@andreaskruszaki",
+      "posted_at": "2027-01-02T10:30:00.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138610794182922432": {
+      "outcome": "added",
+      "entry_id": "ozzyxs1a-map-of-what-agents-can-delete",
+      "resource": "https://x.com/ozzyxs1a/status/2138610794182922432",
+      "author": "@ozzyxs1a",
+      "posted_at": "2026-12-31T12:18:41.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138983638352187605": {
+      "outcome": "added",
+      "entry_id": "colinhacks-database-deslop-rules",
+      "resource": "https://x.com/colinhacks/status/2138983638352187605",
+      "author": "@colinhacks",
+      "posted_at": "2027-01-01T13:00:14.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139128927067283567": {
+      "outcome": "added",
+      "entry_id": "colinhacks-database-deslop-rules",
+      "resource": "https://x.com/colinhacks/status/2139128927067283567",
+      "author": "@colinhacks",
+      "posted_at": "2027-01-01T22:37:33.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139214274874720674": {
+      "outcome": "added",
+      "entry_id": "colinhacks-database-deslop-rules",
+      "resource": "https://x.com/colinhacks/status/2139214274874720674",
+      "author": "@colinhacks",
+      "posted_at": "2027-01-02T04:16:42.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139007095920054622": {
+      "outcome": "added",
+      "entry_id": "stoicdesignn-icon-cutout-piece",
+      "resource": "https://x.com/stoicdesignn/status/2139007095920054622",
+      "author": "@stoicdesignn",
+      "posted_at": "2027-01-01T14:33:27.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139034329032356136": {
+      "outcome": "updated",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "version": 3,
+      "resource": "https://x.com/emilkowalski/status/2139034329032356136",
+      "author": "@emilkowalski",
+      "posted_at": "2027-01-01T16:21:40.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139085093041778911": {
+      "outcome": "updated",
+      "entry_id": "emil-kowalski-composable-ui-skills",
+      "version": 3,
+      "resource": "https://x.com/emilkowalski/status/2139085093041778911",
+      "author": "@emilkowalski",
+      "posted_at": "2027-01-01T19:43:23.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139272807393689985": {
+      "outcome": "skipped",
+      "reason": "Personal time-management essay (X Article) outside the knowledge base's UI, design-system, agent, and legal-tech scope",
+      "resource": "https://x.com/addyosmani/status/2139272807393689985",
+      "author": "@addyosmani",
+      "posted_at": "2027-01-02T08:09:17.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139004024750031256": {
+      "outcome": "skipped",
+      "reason": "PCB art photos with no technique",
+      "resource": "https://x.com/bonecato/status/2139004024750031256",
+      "author": "@bonecato",
+      "posted_at": "2027-01-01T14:21:14.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138941385453547599": {
+      "outcome": "skipped",
+      "reason": "Product design showcase photos with no technique",
+      "resource": "https://x.com/PeterTarka/status/2138941385453547599",
+      "author": "@PeterTarka",
+      "posted_at": "2027-01-01T10:12:20.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139092311380537731": {
+      "outcome": "skipped",
+      "reason": "Launch of a macOS menu-bar app (Cloche); product showcase video with no technique (checked site and video)",
+      "resource": "https://x.com/0xrinx/status/2139092311380537731",
+      "author": "@0xrinx",
+      "posted_at": "2027-01-01T20:12:04.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139022885503037793": {
+      "outcome": "skipped",
+      "reason": "Art/engine showcase images with no technique",
+      "resource": "https://x.com/greater_expanse/status/2139022885503037793",
+      "author": "@greater_expanse",
+      "posted_at": "2027-01-01T15:36:11.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139322287211897339": {
+      "outcome": "skipped",
+      "reason": "Personal site preview images with no technique breakdown",
+      "resource": "https://x.com/edo_lunardi/status/2139322287211897339",
+      "author": "@edo_lunardi",
+      "posted_at": "2027-01-02T11:25:54.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138949567148433826": {
+      "outcome": "skipped",
+      "reason": "Industry predictions for 2027, not a technique or practice",
+      "resource": "https://x.com/rauchg/status/2138949567148433826",
+      "author": "@rauchg",
+      "posted_at": "2027-01-01T10:44:51.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139011674442994046": {
+      "outcome": "skipped",
+      "reason": "Free font release showcase with no technique",
+      "resource": "https://x.com/studio__aaa/status/2139011674442994046",
+      "author": "@studio__aaa",
+      "posted_at": "2027-01-01T14:51:38.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139006051710292213": {
+      "outcome": "skipped",
+      "reason": "AI news roundup, not a technique",
+      "resource": "https://x.com/mossyish/status/2139006051710292213",
+      "author": "@mossyish",
+      "posted_at": "2027-01-01T14:29:18.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139025440400413131": {
+      "outcome": "skipped",
+      "reason": "Privacy news commentary about Anthropic and Sift, not a technique",
+      "resource": "https://x.com/Conner_Brown/status/2139025440400413131",
+      "author": "@Conner_Brown",
+      "posted_at": "2027-01-01T15:46:20.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139031639967551915": {
+      "outcome": "skipped",
+      "reason": "Mesh art showcase images with no technique",
+      "resource": "https://x.com/_colonel_panic/status/2139031639967551915",
+      "author": "@_colonel_panic",
+      "posted_at": "2027-01-01T16:10:58.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139091753680380265": {
+      "outcome": "skipped",
+      "reason": "Instructions for requesting personal data from Sift; privacy news, not in knowledge base scope",
+      "resource": "https://x.com/danielspoynter/status/2139091753680380265",
+      "author": "@danielspoynter",
+      "posted_at": "2027-01-01T20:09:51.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138623582246736026": {
+      "outcome": "skipped",
+      "reason": "Scientific research links (drug-resistance paper), outside scope",
+      "resource": "https://x.com/RealAntonShur/status/2138623582246736026",
+      "author": "@RealAntonShur",
+      "posted_at": "2026-12-31T13:09:30.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139005759749075254": {
+      "outcome": "skipped",
+      "reason": "Design highlights image collage with no technique",
+      "resource": "https://x.com/kyleanthony/status/2139005759749075254",
+      "author": "@kyleanthony",
+      "posted_at": "2027-01-01T14:28:08.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2138907333023723572": {
+      "outcome": "skipped",
+      "reason": "Product photos of a purchase (Korean-language post), not knowledge",
+      "resource": "https://x.com/Talk_K0CH1/status/2138907333023723572",
+      "author": "@Talk_K0CH1",
+      "posted_at": "2027-01-01T07:57:01.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
+    },
+    "2139031914250195386": {
+      "outcome": "skipped",
+      "reason": "PCB art photos with no technique",
+      "resource": "https://x.com/SourCode2026/status/2139031914250195386",
+      "author": "@SourCode2026",
+      "posted_at": "2027-01-01T16:12:04.000Z",
+      "processed_at": "2027-01-02",
+      "batch": "daily-2027-01-02"
     }
   },
-  "updated_at": "2027-01-01"
+  "updated_at": "2027-01-02"
 }

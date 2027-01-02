@@ -1,9 +1,304 @@
 {
   "okf_version": "0.3",
   "kind": "collected",
-  "count": 54,
+  "count": 60,
   "default_sort": "posted_at_desc",
   "entries": [
+    {
+      "id": "andreaskruszaki-name-buttons-by-action",
+      "concept_id": "ui-craft/andreaskruszaki-name-buttons-by-action",
+      "path": "collected/ui-craft/andreaskruszaki-name-buttons-by-action.md",
+      "type": "Collected Advice",
+      "title": "Andreas: Make a button say what it does",
+      "description": "Label dialog buttons with the action they take (\"Cancel flight\" / \"Keep flight\") instead of generic Cancel/OK, so a user never has to guess whether Cancel means the flight or the dialog.",
+      "author": {
+        "display": "Andreas (@andreaskruszaki)",
+        "handle": "andreaskruszaki",
+        "x_user_id": "1188153437562855426",
+        "actor": "human:andreaskruszaki"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "buttons",
+        "dialogs",
+        "microcopy",
+        "ux-writing",
+        "destructive-actions"
+      ],
+      "posted_at": "2027-01-02T10:30:00.000Z",
+      "latest_source_at": "2027-01-02T10:30:00.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "Andreas's demo shows a \"Cancel your flight?\" dialog where the generic Cancel button keeps the flight booked, the opposite of what the word suggests. Inference: when the question itself contains the verb, generic labels become ambiguous, so naming the exact action removes the guess.",
+      "apply_to": [
+        "code",
+        "skills"
+      ],
+      "source_urls": [
+        "https://x.com/andreaskruszaki/status/2139308220279861295"
+      ],
+      "post_ids": [
+        "2139308220279861295"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/andreaskruszaki-name-buttons-by-action.png",
+        "alt": "Dithered hard-shell suitcase with a folded boarding pass leaning on it and a blank pink luggage tag on the handle."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/andreaskruszaki/status/2139308220279861295",
+      "date_saved": "2027-01-02",
+      "summary": "Label dialog buttons with the action they take (\"Cancel flight\" / \"Keep flight\") instead of generic Cancel/OK, so a user never has to guess whether Cancel means the flight or the dialog."
+    },
+    {
+      "id": "stoicdesignn-icon-cutout-piece",
+      "concept_id": "ui-craft/stoicdesignn-icon-cutout-piece",
+      "path": "collected/ui-craft/stoicdesignn-icon-cutout-piece.md",
+      "type": "Collected Advice",
+      "title": "stoic: Move the dialog icon out of the title and into its own cutout",
+      "description": "Take the warning icon out of the title line and give it a separate corner piece cut into the dialog, so title and body share one clean left edge 16px in, with an even 4px gap around the curve.",
+      "author": {
+        "display": "stoic (@stoicdesignn)",
+        "handle": "stoicdesignn",
+        "x_user_id": "2121125318002081792",
+        "actor": "human:stoicdesignn"
+      },
+      "category": "ui-craft",
+      "tags": [
+        "dialogs",
+        "icons",
+        "alignment",
+        "spacing",
+        "shape"
+      ],
+      "posted_at": "2027-01-01T14:33:27.000Z",
+      "latest_source_at": "2027-01-01T14:33:27.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "stoic's stated goal is \"one clean left edge, 16px in\". Inference: an icon inline with the title pushes the title's text away from the body's left edge, so moving the icon into its own piece lets both lines align, and the even 4px gap keeps the two pieces reading as one shape.",
+      "apply_to": [
+        "code"
+      ],
+      "source_urls": [
+        "https://x.com/stoicdesignn/status/2139007095920054622"
+      ],
+      "post_ids": [
+        "2139007095920054622"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/stoicdesignn-icon-cutout-piece.png",
+        "alt": "Dithered pale stone slab with a notch in one corner holding a small pink tile with an even gap, and a steel ruler beside it."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/stoicdesignn/status/2139007095920054622",
+      "date_saved": "2027-01-02",
+      "summary": "Take the warning icon out of the title line and give it a separate corner piece cut into the dialog, so title and body share one clean left edge 16px in, with an even 4px gap around the curve."
+    },
+    {
+      "id": "mariko-clean-agent-prs-hide-bugs",
+      "concept_id": "agent-evals/mariko-clean-agent-prs-hide-bugs",
+      "path": "collected/agent-evals/mariko-clean-agent-prs-hide-bugs.md",
+      "type": "Collected Advice",
+      "title": "Mariko: Clean agent PRs are harder to review, not easier",
+      "description": "A staff engineer's experience, relayed by Mariko: once coding agents stopped writing messy code, reviewers skim polished, green PRs and miss concurrency and state bugs, comments get pasted back to the agent, and git blame no longer points to someone who understands the change.",
+      "author": {
+        "display": "Mariko (@Mariko9902)",
+        "handle": "Mariko9902",
+        "x_user_id": "1838514970306449408",
+        "actor": "human:Mariko9902"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "code-review",
+        "coding-agents",
+        "review-fatigue",
+        "decision-records",
+        "git-blame"
+      ],
+      "posted_at": "2027-01-01T14:07:48.000Z",
+      "latest_source_at": "2027-01-02T06:29:23.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "Mariko's point is that a messy diff puts a reviewer on guard, while a clean, well-typed, green PR makes their eyes glaze over, so subtle concurrency or state bugs slip through. In replies she says the fix is to commit short decision records and \"why\" notes next to the code and to focus review on boundaries, contracts, and tests.",
+      "apply_to": [
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/Mariko9902/status/2139000642647806191",
+        "https://x.com/Mariko9902/status/2139247666387378419",
+        "https://x.com/Mariko9902/status/2139242498178634211",
+        "https://x.com/Mariko9902/status/2139243842213929383"
+      ],
+      "post_ids": [
+        "2139000642647806191",
+        "2139247666387378419",
+        "2139242498178634211",
+        "2139243842213929383"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/mariko-clean-agent-prs-hide-bugs.png",
+        "alt": "Dithered stack of clean white tiles with a magnifying loupe showing a thin pink crack on the top tile."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/Mariko9902/status/2139000642647806191",
+      "date_saved": "2027-01-02",
+      "summary": "A staff engineer's experience, relayed by Mariko: once coding agents stopped writing messy code, reviewers skim polished, green PRs and miss concurrency and state bugs, comments get pasted back to the agent, and git blame no longer points to someone who understands the change."
+    },
+    {
+      "id": "colinhacks-database-deslop-rules",
+      "concept_id": "hooks-and-skills/colinhacks-database-deslop-rules",
+      "path": "collected/hooks-and-skills/colinhacks-database-deslop-rules.md",
+      "type": "Collected Advice",
+      "title": "Colin McDonnell: Database Deslop, 33 rules agents can apply to schemas, migrations, and queries",
+      "description": "An MIT-licensed rulebook, installable as a SKILL.md, with 33 core rules for schema modeling, migration safety, transactions, and query performance, plus extension packs that agents load only for the dialect, ORM, driver, and host a repo uses.",
+      "author": {
+        "display": "Colin McDonnell (@colinhacks)",
+        "handle": "colinhacks",
+        "x_user_id": "888220718",
+        "actor": "human:colinhacks"
+      },
+      "category": "hooks-and-skills",
+      "tags": [
+        "skills",
+        "databases",
+        "migrations",
+        "schema-design",
+        "sql",
+        "orm",
+        "rubrics"
+      ],
+      "posted_at": "2027-01-01T13:00:14.000Z",
+      "latest_source_at": "2027-01-02T04:16:42.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "Colin argues in replies that it is useful to give agents \"north star\" guidance that current models \"only fuzzily encode and are known to regularly violate\", because so much existing code breaks these practices. He keeps the rules prose-y so agents apply them through their own analysis, while his own tools enforce them structurally.",
+      "apply_to": [
+        "code",
+        "skills",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/colinhacks/status/2138983638352187605",
+        "https://x.com/colinhacks/status/2139128927067283567",
+        "https://x.com/colinhacks/status/2139214274874720674",
+        "https://dbdeslop.com"
+      ],
+      "post_ids": [
+        "2138983638352187605",
+        "2139128927067283567",
+        "2139214274874720674"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/colinhacks-database-deslop-rules.png",
+        "alt": "Dithered open card-catalog drawer packed with index cards, a pink binder clip on the front cards, and a small key beside it."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/colinhacks/status/2138983638352187605",
+      "date_saved": "2027-01-02",
+      "summary": "An MIT-licensed rulebook, installable as a SKILL.md, with 33 core rules for schema modeling, migration safety, transactions, and query performance, plus extension packs that agents load only for the dialect, ORM, driver, and host a repo uses."
+    },
+    {
+      "id": "mattpocock-decision-reviews-and-agent-board",
+      "concept_id": "agent-evals/mattpocock-decision-reviews-and-agent-board",
+      "path": "collected/agent-evals/mattpocock-decision-reviews-and-agent-board.md",
+      "type": "Collected Advice",
+      "title": "Matt Pocock: Review decisions instead of code, and tune the compaction window",
+      "description": "Seven experiments from Matt Pocock's leave: decision reviews replace blocking code review, a 300K autocompaction window on Opus 5.6, spec-driven development backed by property tests, and a self-hosted board where agents and people share threads.",
+      "author": {
+        "display": "Matt Pocock (@mattpocockuk)",
+        "handle": "mattpocockuk",
+        "x_user_id": "346640777",
+        "actor": "human:mattpocockuk"
+      },
+      "category": "agent-evals",
+      "tags": [
+        "code-review",
+        "decision-records",
+        "context-compaction",
+        "spec-driven-development",
+        "property-testing",
+        "multi-agent",
+        "skills"
+      ],
+      "posted_at": "2027-01-01T08:52:07.000Z",
+      "latest_source_at": "2027-01-01T08:52:07.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "Matt says decision reviews make decisions, not code, the unit of review. Inference from his PR: when agents write most of the code, the calls a reviewer can actually own are the choices visible outside a module, so those get recorded and reviewed while everything behind the interface is left to automated checks. He ran a long experiment before settling on 300K as his autocompaction window, and layers property tests on specs because specs drift.",
+      "apply_to": [
+        "skills",
+        "hooks",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/mattpocockuk/status/2138921198729719829",
+        "https://github.com/mattpocock/skills/pull/1622",
+        "https://github.com/mattpocock/cookout"
+      ],
+      "post_ids": [
+        "2138921198729719829"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/mattpocock-decision-reviews-and-agent-board.png",
+        "alt": "Dithered cork pinboard with rows of index cards and one pink card, a rubber stamp and an hourglass in front."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/mattpocockuk/status/2138921198729719829",
+      "date_saved": "2027-01-02",
+      "summary": "Seven experiments from Matt Pocock's leave: decision reviews replace blocking code review, a 300K autocompaction window on Opus 5.6, spec-driven development backed by property tests, and a self-hosted board where agents and people share threads."
+    },
+    {
+      "id": "ozzyxs1a-map-of-what-agents-can-delete",
+      "concept_id": "design-systems/ozzyxs1a-map-of-what-agents-can-delete",
+      "path": "collected/design-systems/ozzyxs1a-map-of-what-agents-can-delete.md",
+      "type": "Collected Advice",
+      "title": "ozzy: Map every agent permission from the person who granted it to what it can delete",
+      "description": "A permissions screen that draws each grant as a flow from the person who gave it, to the agent, to the app, to the action (read, edit, send, delete), highlights destructive access that is allowed but never used, and lets you turn it off one path at a time or all at once with undo.",
+      "author": {
+        "display": "ozzy (@ozzyxs1a)",
+        "handle": "ozzyxs1a",
+        "x_user_id": "2061420038314192897",
+        "actor": "human:ozzyxs1a"
+      },
+      "category": "design-systems",
+      "tags": [
+        "agent-permissions",
+        "agent-native-ui",
+        "least-privilege",
+        "sankey",
+        "destructive-actions",
+        "undo"
+      ],
+      "posted_at": "2026-12-31T12:18:41.000Z",
+      "latest_source_at": "2026-12-31T12:18:41.000Z",
+      "saved_at": "2027-01-02",
+      "status": "stable",
+      "version": 1,
+      "why": "ozzy's design focuses on the gap between what agents are allowed to do and what they have actually used (240 allowed, 80 used, 150 not used). Inference: tracing each permission back to the person who granted it makes accountability visible, and surfacing unused delete and send access turns least privilege into a one-click cleanup instead of an audit.",
+      "apply_to": [
+        "code",
+        "plan-files"
+      ],
+      "source_urls": [
+        "https://x.com/ozzyxs1a/status/2138610794182922432"
+      ],
+      "post_ids": [
+        "2138610794182922432"
+      ],
+      "thumbnail": {
+        "resource": "/assets/thumbnails/ozzyxs1a-map-of-what-agents-can-delete.png",
+        "alt": "Dithered pegboard of keys on hooks with strings running to a row of padlocks and scissors, one padlock pink."
+      },
+      "entry_kind": "collected",
+      "source_url": "https://x.com/ozzyxs1a/status/2138610794182922432",
+      "date_saved": "2027-01-02",
+      "summary": "A permissions screen that draws each grant as a flow from the person who gave it, to the agent, to the app, to the action (read, edit, send, delete), highlights destructive access that is allowed but never used, and lets you turn it off one path at a time or all at once with undo."
+    },
     {
       "id": "ryanvogel-audit-unrequested-agent-interventions",
       "concept_id": "agent-evals/ryanvogel-audit-unrequested-agent-interventions",
@@ -1964,10 +2259,10 @@
         "tools"
       ],
       "posted_at": "2026-12-09T16:22:18.000Z",
-      "latest_source_at": "2026-12-26T23:21:55Z",
+      "latest_source_at": "2027-01-01T19:43:23.000Z",
       "saved_at": "2026-12-25",
       "status": "stable",
-      "version": 2,
+      "version": 3,
       "why": "Split UI taste into small composable skills, prune bloated prompts via /doctor audits as models improve, and build small disposable preview/verification tools.",
       "apply_to": [
         "skills",
@@ -1985,13 +2280,18 @@
         "https://x.com/emilkowalski/status/2130699568144863633",
         "https://github.com/emilkowalski/skills/pull/80",
         "https://github.com/emilkowalski/skills/pull/81",
-        "https://github.com/emilkowalski/skills/pull/79"
+        "https://github.com/emilkowalski/skills/pull/79",
+        "https://x.com/emilkowalski/status/2139034329032356136",
+        "https://x.com/emilkowalski/status/2139085093041778911",
+        "https://aiforui.dev/skills/changelog"
       ],
       "post_ids": [
         "2133541558259515411",
         "2131439559682777407",
         "2130796150353506634",
-        "2130699568144863633"
+        "2130699568144863633",
+        "2139034329032356136",
+        "2139085093041778911"
       ],
       "thumbnail": {
         "resource": "/assets/thumbnails/emil-kowalski-composable-ui-skills.png",

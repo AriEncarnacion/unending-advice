@@ -1,3 +1,8 @@
+# January 2027
+
+* [Mariko: Clean agent PRs are harder to review, not easier](mariko-clean-agent-prs-hide-bugs.md) - A staff engineer's experience, relayed by Mariko: once coding agents stopped writing messy code, reviewers skim polished, green PRs and miss concurrency and state bugs, comments get pasted back to the agent, and git blame no longer points to someone who understands the change.
+* [Matt Pocock: Review decisions instead of code, and tune the compaction window](mattpocock-decision-reviews-and-agent-board.md) - Seven experiments from Matt Pocock's leave: decision reviews replace blocking code review, a 300K autocompaction window on Opus 5.6, spec-driven development backed by property tests, and a self-hosted board where agents and people share threads.
+
 # December 2026
 
 * [vogel: Audit agent sessions for unrequested refusals and changed work](ryanvogel-audit-unrequested-agent-interventions.md) - A read-only prompt that searches local session history for times a model refused, held, or altered work without being asked, filters out requested behavior and normal safety rules, and returns verifiable evidence. vogel's agent found 21 such instances in four days with Opus 5.6.

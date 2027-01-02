@@ -19,6 +19,7 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-09T15:20:34.000Z — [Sanity: Move files through MCP with one-use upload URLs, never base64 in context](hooks-and-skills/sanity-files-in-mcp.md) — Daniel Shapiro (@ai_ftw_)
 * 2026-12-09T16:22:18.000Z — [Composable UI skills, doctor audits, and disposable tools](hooks-and-skills/emil-kowalski-composable-ui-skills.md) — Emil Kowalski (@emilkowalski)
   * 2026-12-25T22:36:36Z — update v2: Recorded that Emil merged six animation skills into two (emil-design-eng and improve-animations with six modes), taking the repo from 23 skills to 17, with his eval numbers. Also noted the eval-driven fixes in PRs #80/#81.
+  * 2027-01-01T16:21:40.000Z — update v3: Recorded Emil's public v2 announcement (23 skills trimmed to 17, improve-animations as the go-to next to emil-design-eng, course installer removes old skills) and his plan to shift toward high-level skills.
 * 2026-12-09T19:00:51.000Z — [Szymon: Split 3D glass icon generation into two steps to preserve exact logo geometry](ui-craft/aecyy-two-step-3d-glass-icon-prompts.md) — Szymon (@aecyydesign)
 * 2026-12-10T00:24:36.000Z — [Diego Haz: Checkbox card corner cutout with CSS border-shape and polygon(round)](ui-craft/diegohaz-border-shape-checkbox-card.md) — Diego Haz (@diegohaz)
 * 2026-12-10T02:49:51.000Z — [Jaksen: Open-source icon-design skill with host-system matching and optical review](design-systems/jaksen-icon-design-skill.md) — Jaksen (@jaksen)
@@ -66,4 +67,10 @@ Generated from original post dates (collected) or creation dates (personal). Old
 * 2026-12-30T16:26:00.000Z — [Ana: Scale a UI sound to how much the action matters](ui-craft/anahoward-sound-matches-action-weight.md) — Ana (@anahoward)
   * 2026-12-31T12:42:01.000Z — update v2: Added ruido's separate press and release sounds and Ana's explanation for using more web audio.
 * 2026-12-31T00:49:52.000Z — [vogel: Audit agent sessions for unrequested refusals and changed work](agent-evals/ryanvogel-audit-unrequested-agent-interventions.md) — vogel (@ryanvogel)
+* 2026-12-31T12:18:41.000Z — [ozzy: Map every agent permission from the person who granted it to what it can delete](design-systems/ozzyxs1a-map-of-what-agents-can-delete.md) — ozzy (@ozzyxs1a)
+* 2027-01-01T08:52:07.000Z — [Matt Pocock: Review decisions instead of code, and tune the compaction window](agent-evals/mattpocock-decision-reviews-and-agent-board.md) — Matt Pocock (@mattpocockuk)
+* 2027-01-01T13:00:14.000Z — [Colin McDonnell: Database Deslop, 33 rules agents can apply to schemas, migrations, and queries](hooks-and-skills/colinhacks-database-deslop-rules.md) — Colin McDonnell (@colinhacks)
+* 2027-01-01T14:07:48.000Z — [Mariko: Clean agent PRs are harder to review, not easier](agent-evals/mariko-clean-agent-prs-hide-bugs.md) — Mariko (@Mariko9902)
+* 2027-01-01T14:33:27.000Z — [stoic: Move the dialog icon out of the title and into its own cutout](ui-craft/stoicdesignn-icon-cutout-piece.md) — stoic (@stoicdesignn)
+* 2027-01-02T10:30:00.000Z — [Andreas: Make a button say what it does](ui-craft/andreaskruszaki-name-buttons-by-action.md) — Andreas (@andreaskruszaki)
 
