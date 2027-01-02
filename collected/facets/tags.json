@@ -1,16 +1,9 @@
 {
   "generated_from": "collected entries",
   "categories": {
-    "agent-evals": [
-      "ryanvogel-audit-unrequested-agent-interventions",
-      "karstenpalmer-speculative-prompt-prefetch",
-      "fin-rewrite-test-suite",
-      "claude-devs-eval-design-hillclimbing",
-      "claude-devs-approvals-outcome-based-review",
-      "poteto-determinism-over-software-factory",
-      "production-evals-and-infra"
-    ],
     "ui-craft": [
+      "andreaskruszaki-name-buttons-by-action",
+      "stoicdesignn-icon-cutout-piece",
       "anahoward-sound-matches-action-weight",
       "eduard-bodak-clip-path-and-history-lag-slider",
       "diegohaz-pure-css-squircles",
@@ -30,21 +23,19 @@
       "diegohaz-nav-link-gap-dead-zones",
       "diegohaz-folder-tab-outward-curves"
     ],
-    "design-systems": [
-      "ctatedev-tui-shared-behaviors",
-      "hewar-agent-design-process",
-      "serval-design-system-foundations",
-      "savannah-feder-decision-inbox-ux",
-      "faizintifada-sidebar-polish-skill",
-      "barsky-agent-spacing-decision-order",
-      "jaksen-icon-design-skill",
-      "raksha-ai-ui-motion-prompts",
-      "systomic-design-system-lint-rules",
-      "birep-llm-ui-smells",
-      "ibelick-extract-taste-skill",
-      "agent-native-ds-compliance-blueprint"
+    "agent-evals": [
+      "mariko-clean-agent-prs-hide-bugs",
+      "mattpocock-decision-reviews-and-agent-board",
+      "ryanvogel-audit-unrequested-agent-interventions",
+      "karstenpalmer-speculative-prompt-prefetch",
+      "fin-rewrite-test-suite",
+      "claude-devs-eval-design-hillclimbing",
+      "claude-devs-approvals-outcome-based-review",
+      "poteto-determinism-over-software-factory",
+      "production-evals-and-infra"
     ],
     "hooks-and-skills": [
+      "colinhacks-database-deslop-rules",
       "greggberry-mcp-is-your-website",
       "kostyniuk-derive-types-prompt",
       "thariq-taste-decisions-prompt",
@@ -62,11 +53,143 @@
       "mhenrixon-macos-spotlight-exclude-code",
       "eric-zakariasson-agent-harness-token-efficiency"
     ],
+    "design-systems": [
+      "ozzyxs1a-map-of-what-agents-can-delete",
+      "ctatedev-tui-shared-behaviors",
+      "hewar-agent-design-process",
+      "serval-design-system-foundations",
+      "savannah-feder-decision-inbox-ux",
+      "faizintifada-sidebar-polish-skill",
+      "barsky-agent-spacing-decision-order",
+      "jaksen-icon-design-skill",
+      "raksha-ai-ui-motion-prompts",
+      "systomic-design-system-lint-rules",
+      "birep-llm-ui-smells",
+      "ibelick-extract-taste-skill",
+      "agent-native-ds-compliance-blueprint"
+    ],
     "legal-tech": [
       "production-agent-patterns"
     ]
   },
   "tags": {
+    "buttons": [
+      "andreaskruszaki-name-buttons-by-action",
+      "diegohaz-oklch-tactile-buttons"
+    ],
+    "dialogs": [
+      "andreaskruszaki-name-buttons-by-action",
+      "stoicdesignn-icon-cutout-piece"
+    ],
+    "microcopy": [
+      "andreaskruszaki-name-buttons-by-action"
+    ],
+    "ux-writing": [
+      "andreaskruszaki-name-buttons-by-action"
+    ],
+    "destructive-actions": [
+      "andreaskruszaki-name-buttons-by-action",
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
+    "icons": [
+      "stoicdesignn-icon-cutout-piece",
+      "jaksen-icon-design-skill",
+      "aecyy-two-step-3d-glass-icon-prompts"
+    ],
+    "alignment": [
+      "stoicdesignn-icon-cutout-piece",
+      "faizintifada-sidebar-polish-skill"
+    ],
+    "spacing": [
+      "stoicdesignn-icon-cutout-piece",
+      "barsky-agent-spacing-decision-order"
+    ],
+    "shape": [
+      "stoicdesignn-icon-cutout-piece"
+    ],
+    "code-review": [
+      "mariko-clean-agent-prs-hide-bugs",
+      "mattpocock-decision-reviews-and-agent-board",
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "boris-cherny-how-i-use-claude-code",
+      "claude-devs-rethinking-long-session-best-practices",
+      "claude-devs-approvals-outcome-based-review"
+    ],
+    "coding-agents": [
+      "mariko-clean-agent-prs-hide-bugs"
+    ],
+    "review-fatigue": [
+      "mariko-clean-agent-prs-hide-bugs"
+    ],
+    "decision-records": [
+      "mariko-clean-agent-prs-hide-bugs",
+      "mattpocock-decision-reviews-and-agent-board"
+    ],
+    "git-blame": [
+      "mariko-clean-agent-prs-hide-bugs"
+    ],
+    "skills": [
+      "colinhacks-database-deslop-rules",
+      "mattpocock-decision-reviews-and-agent-board",
+      "addyosmani-delegate-bigger-work-to-claude-code",
+      "serval-design-system-foundations",
+      "claude-devs-ephemeral-vs-living-artifacts",
+      "faizintifada-sidebar-polish-skill",
+      "claude-devs-eval-design-hillclimbing",
+      "barsky-agent-spacing-decision-order",
+      "emil-kowalski-17-ui-prompts",
+      "pitus-auto-propose-skills-from-repetition",
+      "jaksen-icon-design-skill",
+      "emil-kowalski-composable-ui-skills",
+      "ibelick-extract-taste-skill"
+    ],
+    "databases": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "migrations": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "schema-design": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "sql": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "orm": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "rubrics": [
+      "colinhacks-database-deslop-rules"
+    ],
+    "context-compaction": [
+      "mattpocock-decision-reviews-and-agent-board"
+    ],
+    "spec-driven-development": [
+      "mattpocock-decision-reviews-and-agent-board"
+    ],
+    "property-testing": [
+      "mattpocock-decision-reviews-and-agent-board"
+    ],
+    "multi-agent": [
+      "mattpocock-decision-reviews-and-agent-board",
+      "hewar-agent-design-process",
+      "claude-devs-unhobbling-agent-harnesses"
+    ],
+    "agent-permissions": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
+    "agent-native-ui": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
+    "least-privilege": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
+    "sankey": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
+    "undo": [
+      "ozzyxs1a-map-of-what-agents-can-delete"
+    ],
     "prompts": [
       "ryanvogel-audit-unrequested-agent-interventions",
       "kostyniuk-derive-types-prompt",
@@ -186,10 +309,6 @@
     "shared-components": [
       "hewar-agent-design-process"
     ],
-    "multi-agent": [
-      "hewar-agent-design-process",
-      "claude-devs-unhobbling-agent-harnesses"
-    ],
     "mcp": [
       "greggberry-mcp-is-your-website",
       "boris-cherny-how-i-use-claude-code",
@@ -249,19 +368,6 @@
     "delegation": [
       "addyosmani-delegate-bigger-work-to-claude-code"
     ],
-    "skills": [
-      "addyosmani-delegate-bigger-work-to-claude-code",
-      "serval-design-system-foundations",
-      "claude-devs-ephemeral-vs-living-artifacts",
-      "faizintifada-sidebar-polish-skill",
-      "claude-devs-eval-design-hillclimbing",
-      "barsky-agent-spacing-decision-order",
-      "emil-kowalski-17-ui-prompts",
-      "pitus-auto-propose-skills-from-repetition",
-      "jaksen-icon-design-skill",
-      "emil-kowalski-composable-ui-skills",
-      "ibelick-extract-taste-skill"
-    ],
     "hooks": [
       "addyosmani-delegate-bigger-work-to-claude-code",
       "claude-devs-rethinking-long-session-best-practices",
@@ -269,12 +375,6 @@
     ],
     "cloud-sessions": [
       "addyosmani-delegate-bigger-work-to-claude-code"
-    ],
-    "code-review": [
-      "addyosmani-delegate-bigger-work-to-claude-code",
-      "boris-cherny-how-i-use-claude-code",
-      "claude-devs-rethinking-long-session-best-practices",
-      "claude-devs-approvals-outcome-based-review"
     ],
     "ui-craft": [
       "eduard-bodak-clip-path-and-history-lag-slider",
@@ -442,9 +542,6 @@
     "interaction-design": [
       "savannah-feder-decision-inbox-ux"
     ],
-    "buttons": [
-      "diegohaz-oklch-tactile-buttons"
-    ],
     "relative-colors": [
       "diegohaz-oklch-tactile-buttons"
     ],
@@ -476,9 +573,6 @@
       "faizintifada-sidebar-polish-skill",
       "diegohaz-nav-link-gap-dead-zones"
     ],
-    "alignment": [
-      "faizintifada-sidebar-polish-skill"
-    ],
     "hillclimbing": [
       "claude-devs-eval-design-hillclimbing"
     ],
@@ -487,9 +581,6 @@
     ],
     "cost-optimization": [
       "claude-devs-eval-design-hillclimbing"
-    ],
-    "spacing": [
-      "barsky-agent-spacing-decision-order"
     ],
     "layout": [
       "barsky-agent-spacing-decision-order"
@@ -578,10 +669,6 @@
     ],
     "slash-commands": [
       "pitus-auto-propose-skills-from-repetition"
-    ],
-    "icons": [
-      "jaksen-icon-design-skill",
-      "aecyy-two-step-3d-glass-icon-prompts"
     ],
     "optical-alignment": [
       "jaksen-icon-design-skill"

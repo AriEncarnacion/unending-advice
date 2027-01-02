@@ -1,3 +1,8 @@
+# January 2027
+
+* [Andreas: Make a button say what it does](andreaskruszaki-name-buttons-by-action.md) - Label dialog buttons with the action they take ("Cancel flight" / "Keep flight") instead of generic Cancel/OK, so a user never has to guess whether Cancel means the flight or the dialog.
+* [stoic: Move the dialog icon out of the title and into its own cutout](stoicdesignn-icon-cutout-piece.md) - Take the warning icon out of the title line and give it a separate corner piece cut into the dialog, so title and body share one clean left edge 16px in, with an even 4px gap around the curve.
+
 # December 2026
 
 * [Ana: Scale a UI sound to how much the action matters](anahoward-sound-matches-action-weight.md) - Group interactions into tiers and give each tier its own sound weight, so small frequent taps get a soft tick, normal steps a moderate tone, and big consequential wins a fuller, louder chime.

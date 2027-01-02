@@ -1,3 +1,7 @@
+# January 2027
+
+* [Colin McDonnell: Database Deslop, 33 rules agents can apply to schemas, migrations, and queries](colinhacks-database-deslop-rules.md) - An MIT-licensed rulebook, installable as a SKILL.md, with 33 core rules for schema modeling, migration safety, transactions, and query performance, plus extension packs that agents load only for the dialect, ORM, driver, and host a repo uses.
+
 # December 2026
 
 * [Gregg Berry: Treat your MCP as your company's website for agents](greggberry-mcp-is-your-website.md) - Agents take the path of least resistance and trust stale pretraining memory, so a company's MCP (or CLI) should carry everything an agent needs, like a website does for humans: deterministic cost-estimate tools, getting-started docs as on-demand skills, and a route for agents to file bug reports and feature requests with why and how.

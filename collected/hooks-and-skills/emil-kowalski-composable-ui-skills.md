@@ -79,6 +79,26 @@ sources:
     title: emilkowalski/skills PR 79
     author: human:emilkowalski
     x-ua-published-at: 2026-12-26
+  - id: x-2139034329032356136
+    resource: https://x.com/emilkowalski/status/2139034329032356136
+    title: "Emil Kowalski (@emilkowalski) on X: v2 of my skills"
+    author: human:emilkowalski
+    x-ua-post-id: "2139034329032356136"
+    x-ua-published-at: 2027-01-01T16:21:40.000Z
+    x-ua-author-id: "1255500442898964481"
+    x-ua-conversation-id: "2139034329032356136"
+  - id: x-2139085093041778911
+    resource: https://x.com/emilkowalski/status/2139085093041778911
+    title: "Emil Kowalski (@emilkowalski) on X: course skills updated"
+    author: human:emilkowalski
+    x-ua-post-id: "2139085093041778911"
+    x-ua-published-at: 2027-01-01T19:43:23.000Z
+    x-ua-author-id: "1255500442898964481"
+    x-ua-conversation-id: "2139034329032356136"
+  - id: aiforui-dev-skills-changelog
+    resource: https://aiforui.dev/skills/changelog
+    title: AI Skills for UI Changelog
+    author: human:emilkowalski
 x-ua-id: emil-kowalski-composable-ui-skills
 x-ua-entry-kind: collected
 x-ua-category: hooks-and-skills
@@ -89,7 +109,7 @@ x-ua-author:
   actor: human:emilkowalski
 x-ua-posted-at: 2026-12-09T16:22:18.000Z
 x-ua-posted-at-basis: x-2130699568144863633
-x-ua-latest-source-at: 2026-12-26T23:21:55Z
+x-ua-latest-source-at: 2027-01-01T19:43:23.000Z
 x-ua-saved-at: 2026-12-25
 x-ua-apply-to:
   - skills
@@ -104,7 +124,7 @@ x-ua-thumbnail:
   resource: /assets/thumbnails/emil-kowalski-composable-ui-skills.png
   alt: Dithered drawing of blue pens, a pink utility knife, a small flower, and a
     standing mirror.
-x-ua-version: 2
+x-ua-version: 3
 x-ua-revisions:
   - version: 1
     type: create
@@ -129,14 +149,30 @@ x-ua-revisions:
       request, so the agent had to guess which one to load. Narrow skills still
       help, but skills that overlap on the same request get merged and split by
       mode instead."
-x-ua-updated-at: 2026-12-28
+  - version: 3
+    date: 2027-01-02
+    type: update
+    cause: https://x.com/emilkowalski/status/2139034329032356136
+    source: x-2139034329032356136
+    posted-at: 2027-01-01T16:21:40.000Z
+    recorded-at: 2027-01-02
+    author: human:emilkowalski
+    change: Recorded Emil's public v2 announcement (23 skills trimmed to 17,
+      improve-animations as the go-to next to emil-design-eng, course installer
+      removes old skills) and his plan to shift toward high-level skills.
+    why: "Stated by Emil: making more implementation-detail skills \"does not yield
+      the greatest ROI since models will get better and better.\" Skills aren't
+      going away, but they need to adapt as models improve, so in 2027 he is
+      focusing on high-level skills like ui-research and on ways outside of
+      skills to make building easier."
+x-ua-updated-at: 2027-01-02
 ---
 
 # Composable UI skills, doctor audits, and disposable tools
 
-> Updated 2026-12-28 (v2)
+> Updated 2027-01-02 (v3)
 
-Sources: [AI for UI](https://aiforui.dev/) · [Skills repo](https://github.com/emilkowalski/skills) · [Prompts](https://aiforui.dev/prompts) · [`/ui-research`](https://x.com/emilkowalski/status/2133541558259515411) · [`/emil-design-eng`](https://x.com/emilkowalski/status/2131439559682777407) · [`/doctor` audit](https://x.com/emilkowalski/status/2130796150353506634) · [disposable tools](https://x.com/emilkowalski/status/2130699568144863633)
+Sources: [AI for UI](https://aiforui.dev/) · [Skills repo](https://github.com/emilkowalski/skills) · [Prompts](https://aiforui.dev/prompts) · [`/ui-research`](https://x.com/emilkowalski/status/2133541558259515411) · [`/emil-design-eng`](https://x.com/emilkowalski/status/2131439559682777407) · [`/doctor` audit](https://x.com/emilkowalski/status/2130796150353506634) · [disposable tools](https://x.com/emilkowalski/status/2130699568144863633) · [v2 announcement](https://x.com/emilkowalski/status/2139034329032356136) · [changelog](https://aiforui.dev/skills/changelog)
 
 ## Core Takeaway
 
@@ -182,16 +218,23 @@ Follow-up fixes: [PR #80](https://github.com/emilkowalski/skills/pull/80) and [P
 
 Related practice from the same body of work: encode design-system taste into tokens, component metadata (`whenNotToUse`, limits, aliases), and a linter that catches raw hex, one-off spacing, and duplicate primary buttons. Review loops can prototype several variations, then inspect the exact frame that feels wrong.
 
+### Update Jan 1, 2027: v2 of the skills, and a shift toward high-level skills
+
+**Why (stated by Emil):** "making more of these implementation detail type skills does not yield the greatest ROI since models will get better and better." He adds, "I don't think skills are going anywhere tbh, you just need to adapt them as the models improve." In 2027 he plans "to focus on more high-level skills like ui-research, and other ways outside of skills to make building great things easier."
+
+In his [v2 announcement](https://x.com/emilkowalski/status/2139034329032356136), Emil confirmed the merge recorded above: 23 skills trimmed to 17, with 6 collapsed into `improve-animations`, "which should probably be your go-to next to emil-design-eng." He still writes "use emil's skills" in his prompts "for better results, especially motion." The [changelog](https://aiforui.dev/skills/changelog) entry for Jan 1 says "nothing you could do is gone." In a [reply](https://x.com/emilkowalski/status/2139085093041778911) he notes the AI for UI course skills were updated too, and rerunning the install command deletes the old skills automatically.
+
 ## Caveats / Gotchas
 
 A skill that tries to cover typography, surfaces, motion, and product thinking becomes the bloated prompt it was meant to replace. The reverse also bites: several narrow skills that answer the same request make the agent guess which one to load, which is why Emil merged the animation skills (PR #78). Do not keep obsolete “always do X” rules after a model no longer needs them. Disposable tools should stay single-purpose; a Theme Lab is useful because it previews tokens, not because it is a second app. Prompts from [aiforui.dev/prompts](https://aiforui.dev/prompts) are starting points; frequent ones should graduate into skills.
 
 ## How to Apply
 
-- **Skills:** Split UI guidance into the narrow skills above. Keep each skill strict, focused, and reasoned. When several skills answer the same request, merge them into one skill with modes, as Emil did for animation.
+- **Skills:** Split UI guidance into the narrow skills above. Keep each skill strict, focused, and reasoned. When several skills answer the same request, merge them into one skill with modes, as Emil did for animation. Favor high-level skills (research, product judgment) over implementation-detail skills that newer models make unnecessary.
 - **Hooks:** After a model upgrade, run a `/doctor` pass over skill files and delete instructions the model now follows by default.
 - **Plan files:** For UI architecture work, list which skill owns each concern and which disposable tool will verify the result (token preview, animation scrubber, layout-shift recorder).
 
 ## Revision history
 
 - v2 · 2026-12-28 · update · cause: [emilkowalski/skills PR #78](https://github.com/emilkowalski/skills/pull/78). Recorded the merge of six animation skills into two, because several skills answered the same request and the agent had to guess which to load.
+- v3 · 2027-01-02 · update · cause: [Emil Kowalski (@emilkowalski) on X](https://x.com/emilkowalski/status/2139034329032356136). Recorded Emil's public v2 announcement (23 skills trimmed to 17, improve-animations as the go-to next to emil-design-eng, course installer removes old skills) and his plan to shift toward high-level skills. Why: Stated by Emil: making more implementation-detail skills "does not yield the greatest ROI since models will get better and better." Skills aren't going away, but they need to adapt as models improve, so in 2027 he is focusing on high-level skills like ui-research and on ways outside of skills to make building easier.

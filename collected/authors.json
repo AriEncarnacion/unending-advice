@@ -1,7 +1,7 @@
 {
   "generated_by": "Knowledge base daily sync",
   "note": "Cursors for the daily sync. last_seen_post_id is the newest post seen from that author, including replies and reposts. authors.json did not exist before Dec 28, 2026; watched authors were derived from collected entry frontmatter.",
-  "last_run": "2027-01-01",
+  "last_run": "2027-01-02",
   "authors": [
     {
       "handle": "diegohaz",
@@ -32,7 +32,7 @@
     {
       "handle": "emilkowalski",
       "name": "Emil Kowalski",
-      "last_seen_post_id": "2138971860847276368",
+      "last_seen_post_id": "2139318106095001914",
       "entries": [
         "emil-kowalski-composable-ui-skills"
       ]
@@ -40,7 +40,7 @@
     {
       "handle": "trq212",
       "name": "Thariq",
-      "last_seen_post_id": "2138520758695707130",
+      "last_seen_post_id": "2139156505916268610",
       "entries": [
         "thariq-taste-decisions-prompt"
       ]
@@ -48,7 +48,7 @@
     {
       "handle": "theo",
       "name": "Theo",
-      "last_seen_post_id": "2138935199866261871",
+      "last_seen_post_id": "2139302853927973105",
       "entries": [
         "theo-claude-codebase-prompts"
       ]
@@ -64,7 +64,7 @@
     {
       "handle": "greggberry_",
       "name": "Gregg Berry",
-      "last_seen_post_id": "2138515893110075439",
+      "last_seen_post_id": "2139147162047135850",
       "entries": [
         "greggberry-mcp-is-your-website"
       ]
@@ -72,7 +72,7 @@
     {
       "handle": "hewarsaber",
       "name": "Hewar",
-      "last_seen_post_id": "2138776962101346496",
+      "last_seen_post_id": "2139257100358336753",
       "entries": [
         "hewar-agent-design-process"
       ]
@@ -80,7 +80,7 @@
     {
       "handle": "anahoward",
       "name": "Ana",
-      "last_seen_post_id": "2138998491112161708",
+      "last_seen_post_id": "2139324148535226799",
       "entries": [
         "anahoward-sound-matches-action-weight"
       ]
@@ -88,7 +88,7 @@
     {
       "handle": "KarstenPalmer",
       "name": "Karsten Palmer",
-      "last_seen_post_id": "2138887037491318985",
+      "last_seen_post_id": "2139183112211083658",
       "entries": [
         "karstenpalmer-speculative-prompt-prefetch"
       ]
@@ -96,7 +96,7 @@
     {
       "handle": "ctatedev",
       "name": "Chris Tate",
-      "last_seen_post_id": "2139003697023627591",
+      "last_seen_post_id": "2139156764725760432",
       "entries": [
         "ctatedev-tui-shared-behaviors"
       ]
@@ -104,9 +104,57 @@
     {
       "handle": "ryanvogel",
       "name": "vogel",
-      "last_seen_post_id": "2138437449898471738",
+      "last_seen_post_id": "2139366101108830382",
       "entries": [
         "ryanvogel-audit-unrequested-agent-interventions"
+      ]
+    },
+    {
+      "handle": "mattpocockuk",
+      "name": "Matt Pocock",
+      "last_seen_post_id": "2138921198729719829",
+      "entries": [
+        "mattpocock-decision-reviews-and-agent-board"
+      ]
+    },
+    {
+      "handle": "Mariko9902",
+      "name": "Mariko",
+      "last_seen_post_id": "2139322701269643656",
+      "entries": [
+        "mariko-clean-agent-prs-hide-bugs"
+      ]
+    },
+    {
+      "handle": "andreaskruszaki",
+      "name": "Andreas",
+      "last_seen_post_id": "2139308220279861295",
+      "entries": [
+        "andreaskruszaki-name-buttons-by-action"
+      ]
+    },
+    {
+      "handle": "ozzyxs1a",
+      "name": "ozzy",
+      "last_seen_post_id": "2138610794182922432",
+      "entries": [
+        "ozzyxs1a-map-of-what-agents-can-delete"
+      ]
+    },
+    {
+      "handle": "colinhacks",
+      "name": "Colin McDonnell",
+      "last_seen_post_id": "2139214458060976292",
+      "entries": [
+        "colinhacks-database-deslop-rules"
+      ]
+    },
+    {
+      "handle": "stoicdesignn",
+      "name": "stoic",
+      "last_seen_post_id": "2139322480753861058",
+      "entries": [
+        "stoicdesignn-icon-cutout-piece"
       ]
     }
   ],
@@ -128,22 +176,22 @@
       "last_checked_merged_at": "2026-12-12T20:51:51Z",
       "last_seen_version": "0.1.0",
       "version_source": "package.json (no GitHub Releases or tags)",
-      "last_checked_version_at": "2027-01-01"
+      "last_checked_version_at": "2027-01-02"
     }
   ],
   "bookmarks": {
-    "newest_cataloged_bookmark_post_id": "2138437449898471738",
+    "newest_cataloged_bookmark_post_id": "2138921198729719829",
     "processed_bookmark_post_ids": [
-      "2138437449898471738",
-      "2138321325336780953",
-      "2137343237778018380",
-      "2137732748949516356",
-      "2137717905844519226",
-      "2135348590784442790",
-      "2137599712412787015",
-      "2137553458916151307",
-      "2136965333894443166",
-      "2136923689232855137"
+      "2138921198729719829",
+      "2139272807393689985",
+      "2139004024750031256",
+      "2139000642647806191",
+      "2138941385453547599",
+      "2139092311380537731",
+      "2139022885503037793",
+      "2139322287211897339",
+      "2138949567148433826",
+      "2139011674442994046"
     ],
     "note": "Daily sync stops only at newest_cataloged_bookmark_post_id, or a fallback id in processed_bookmark_post_ids."
   }
